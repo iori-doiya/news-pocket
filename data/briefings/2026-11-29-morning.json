@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "id": "2026-11-29-morning",
+  "issueDate": "2026-11-29",
+  "cutoffAt": "2026-11-28T22:57:22Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "taiwan-local-election-2026",
+      "theme": "国際情勢",
+      "title": "台湾の地方選、民進党は支配地域を増やし国民党は台北を維持",
+      "summary": "台湾で11月28日に地方選が行われ、ロイターによると与党・民進党は首長を務める地域を増やした。野党・国民党は台北市長職を維持した。",
+      "whyItMatters": "地域の交通や環境などが選挙戦の争点になった。地方での議席や首長職は各党が2028年の選挙へ向かう足がかりになる。",
+      "impact": "台北では国民党の市政が続く。台湾全体の対中政策は、今後の国政の動きと分けて見る必要がある。",
+      "caution": "地方選の結果から国政選の勝敗は判断できない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        },
+        {
+          "name": "台湾中央選挙委員会",
+          "url": "https://info.cec.gov.tw/vote2026/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-civilian-harm-nov28",
+      "theme": "国際情勢",
+      "title": "ウクライナ各地で民間人の被害、当局が少なくとも10人死亡と報告",
+      "summary": "ウクライナ当局は11月28日、ロシアによる攻撃で国内各地の民間人が少なくとも10人死亡したと報告した。APなどが伝えた。",
+      "whyItMatters": "冬を前に民間人の犠牲が続き、電力をはじめとする生活基盤への影響も懸念される。",
+      "impact": "被害地域での復旧と避難支援が当面の課題になる。被害規模は今後の当局発表でも確認したい。",
+      "caution": "死者数は当局の初期報告に基づき、変わる可能性がある。",
+      "references": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/7b90073462b64e1936285ec6bcf62cd2",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        },
+        {
+          "name": "France 24配信記事",
+          "url": "https://1-e8259.azureedge.net/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        }
+      ]
+    },
+    {
+      "id": "furusato-portal-fee-proposal",
+      "theme": "日本政治",
+      "title": "ふるさと納税サイトの手数料、政府・与党が上限を検討",
+      "summary": "共同通信などは11月27日、政府・与党がふるさと納税の仲介サイトに自治体が払う手数料の規制を検討していると報じた。段階的な引き下げが想定されている。",
+      "whyItMatters": "仲介費用が下がれば、寄付金のうち自治体の事業に回せる額が増える可能性がある。",
+      "impact": "自治体や運営会社は、上限の算定方法と適用時期が焦点になる。寄付者は利用中のサイトの案内も確認できる。",
+      "caution": "検討段階。上限や開始日は未確定。",
+      "references": [
+        {
+          "name": "共同通信・熊本日日新聞掲載",
+          "url": "https://kumanichi.com/articles/2062704",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        },
+        {
+          "name": "ふるさと納税総合研究所",
+          "url": "https://fstx-ri.co.jp/news/8108",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-logistics-acquisition-economics",
+      "theme": "株式投資",
+      "title": "三菱倉庫が阪急阪神エクスプレス買収の採算を追加説明",
+      "summary": "三菱倉庫は11月27日、10月に公表した阪急阪神エクスプレスの株式取得について、取得価格の考え方や投資採算を説明する資料を追加した。",
+      "whyItMatters": "買収の規模だけでなく、資金負担と統合後の利益がいつ見合うと会社が考えているかを確認できる。",
+      "impact": "今後の事業報告では、統合の進み方と財務への影響が実際にどう表れるかが焦点になる。",
+      "caution": "会社の試算は前提に依存する。取得完了や将来利益の確定を示す開示ではない。",
+      "references": [
+        {
+          "name": "三菱倉庫の適時開示",
+          "url": "https://tdnet-pdf.kabutan.jp/20261127/140120261126587108.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        }
+      ]
+    },
+    {
+      "id": "us-black-friday-online-spend",
+      "theme": "株式投資",
+      "title": "米ブラックフライデーのネット支出が131億ドル、前年より約11％増",
+      "summary": "米国の11月27日のブラックフライデーで、Adobe Analyticsが集計したオンライン支出は131億ドルだった。ロイターとAPは28日、前年を約11％上回ったと伝えた。",
+      "whyItMatters": "米小売の年末商戦の出足を測るデータ。売上高には、販売数量だけでなく価格や購入品目の変化も表れる。",
+      "impact": "米小売企業を見る際には、ネット販売の伸びに加え、各社の値引きと利益率も確認材料になる。",
+      "caution": "対象は米国のオンライン支出。店頭を含む全小売の売上額とは集計範囲が異なる。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        }
+      ]
+    },
+    {
+      "id": "qwen-audio-live-31",
+      "theme": "AI",
+      "title": "アリババのQwen音声モデル、会話しながら別の処理を呼び出せる構成に",
+      "summary": "アリババクラウドは11月23日付の案内で、リアルタイム音声を入出力するQwen-Audio-3.1-Liveを掲載した。音声で応答する部分と、複雑な処理を担当するモデルやアプリを組み合わせられる。",
+      "whyItMatters": "音声で話しながら、外部システムの情報確認などを行うアプリを設計する選択肢が増える。",
+      "impact": "開発者向けのModel Studioで案内されている。接続先の地域と、接続時間に応じた料金を事前に確認したい。",
+      "caution": "11月23日付の提供情報。一般向けチャットアプリでの提供は確認していない。",
+      "references": [
+        {
+          "name": "Alibaba Cloudモデル仕様",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        },
+        {
+          "name": "Alibaba Cloud音声モデル案内",
+          "url": "https://help.aliyun.com/en/model-studio/qwen-audio-live",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        }
+      ]
+    },
+    {
+      "id": "lala-arena-nagoya-name",
+      "theme": "日本経済",
+      "title": "名古屋港区の1万人規模アリーナ、名称と開業予定を公表",
+      "summary": "三井不動産は11月26日、名古屋市港区で開発する多目的施設の名称をLaLa arena NAGOYAと発表した。収容人数は1万人規模で、2028年1月の開業を予定する。",
+      "whyItMatters": "大型公演やスポーツを受け入れる施設が増えることで、名古屋での催事や周辺の人の流れに関わる。",
+      "impact": "利用者にとっては、具体的な催事や公共交通でのアクセス案内が次の確認点になる。",
+      "caution": "開業月は計画時点。個別公演の日程は未確認。",
+      "references": [
+        {
+          "name": "三井不動産",
+          "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1126_01/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        }
+      ]
+    },
+    {
+      "id": "lilo-scratch-first-footage",
+      "theme": "芸能ニュース",
+      "title": "スティッチが主役の新作短編、12月公開を前に本編映像を初公開",
+      "summary": "ウォルト・ディズニー・ジャパンは11月28日、短編『リロ＆スクラッチ』の本編映像の一部を公開した。12月4日に『ビリーと魔法のはじまり』と同時上映される。",
+      "whyItMatters": "日本で2003年に公開された『リロ＆スティッチ』以来、スティッチを主役にした劇場向けの新作アニメーションだと同社は説明している。",
+      "impact": "映画館では長編と同じ上映で短編を鑑賞できる。上映日時は各館の案内で確認できる。",
+      "caution": "今回公表されたのは一部の映像。配信予定は確認していない。",
+      "references": [
+        {
+          "name": "ディズニー公式",
+          "url": "https://www.disney.co.jp/movie/billie/news/20261128_01",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        },
+        {
+          "name": "アニメイトタイムズ",
+          "url": "https://www.animatetimes.com/news/details.php?id=1795841716",
+          "publishedAt": null,
+          "accessedAt": "2026-11-28T22:57:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または公開報道の表示範囲で掲載事実を確認。原文・画像は転載せず。"
+        }
+      ]
+    }
+  ]
+}
