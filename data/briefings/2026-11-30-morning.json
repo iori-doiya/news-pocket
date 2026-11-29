@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "id": "2026-11-30-morning",
+  "issueDate": "2026-11-30",
+  "cutoffAt": "2026-11-29T22:58:05Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "nhk-culture-leak-nov29",
+      "theme": "日本経済",
+      "title": "NHK文化センター、講座利用者ら約121万人分の情報流出を公表",
+      "summary": "NHK文化センターは11月29日、サイトへの不正アクセスで講座利用者らの情報が流出したと発表した。共同通信によると約121万人分とみられ、氏名や住所、電話番号などが含まれる。",
+      "whyItMatters": "過去にウェブで利用登録をした人や、過去5年間に電話・窓口で受講を申し込んだ人にも影響が及ぶとされる。",
+      "impact": "利用経験のある人は、センターを名乗る不審な連絡に注意し、案内は運営元が公表する窓口から確認できる。",
+      "caution": "人数は推計。同社の説明では口座番号やカード情報は含まれない。",
+      "references": [
+        {
+          "name": "共同通信・熊本日日新聞",
+          "url": "https://kumanichi.com/articles/2063198",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で対象と情報の種類を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "朝日新聞・公開表示",
+          "url": "https://smart.asahi.com/v/article/ASVCY40WVVCYUCVL01NM.php",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公開表示で発表日と規模を照合。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "spain-election-pp-vox",
+      "theme": "国際情勢",
+      "title": "スペイン総選挙で国民党が第1党、右派2党で過半数の見通し",
+      "summary": "11月29日付のロイター報道によると、スペイン総選挙で中道右派の国民党（PP）が第1党となった。開票率98％時点の推計はPPが135議席、右派Voxが52議席、与党の社会労働党が115議席だった。",
+      "whyItMatters": "下院350議席のうち過半数は176。PPとVoxが協力すれば、この推計では過半数を超える。",
+      "impact": "政府の構成は今後の協議で決まる。住宅政策など選挙の争点が新政権の方針にどう反映されるかが次の焦点だ。",
+      "caution": "議席数は開票途中の推計。連立の成立は未確認。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で推計と首相の反応を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/d441ffe5114eb065d18a2a90a4b3a19c",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公開表示で選挙結果の方向を照合。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-nuclear-referendum",
+      "theme": "国際情勢",
+      "title": "台湾の原発活用を問う住民投票が可決、再稼働の条件は今後の焦点",
+      "summary": "台湾では11月28日、原子力の活用と脱原発方針の見直しを問う住民投票が可決された。地方選と同日に行われたが、別の投票として結果が公表された。",
+      "whyItMatters": "産業や家庭向けの電力をどのように確保するかについて、政府に方針の見直しを求める結果となった。",
+      "impact": "再稼働を検討する場合は、どの施設が対象になり、安全性や運転許可をどう確認するかが次の論点となる。",
+      "caution": "投票で個別の原発の再稼働日が決まったわけではない。",
+      "references": [
+        {
+          "name": "中央通信社・Focus Taiwan",
+          "url": "https://focustaiwan.tw/politics/202611280030",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公開表示で設問と可決を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公開表示で地方選と別の投票結果を照合。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "subcapital-guidance-government-decision",
+      "theme": "日本政治",
+      "title": "政府の推進本部が副首都指定の考え方を決定",
+      "summary": "政府の副首都整備推進本部は11月27日、東京の機能を補う副首都の役割や指定までの進め方を示す文書を決定した。先に報じられた案に続き、自治体の検討に使える正式文書が公表された。",
+      "whyItMatters": "法律に基づく基本方針を作る前に、申出を検討する道府県が準備の目安を持てるようにする決定だ。",
+      "impact": "愛知など検討する自治体では、どんな機能を担えるか、地元でどう合意するかが焦点になる。",
+      "caution": "今回の決定は基本方針の策定に先立つもの。指定先は未決定。",
+      "references": [
+        {
+          "name": "内閣官房",
+          "url": "https://www.cas.go.jp/jp/seisaku/hukushuto/pdf/261127_fukushuto-kangaekata.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "決定文書で日付と法的な段階を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/tyoukanpress/202611/27_a.html",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公開会見情報で推進本部の決定を照合。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "world-dbj-mark-styler-investment",
+      "theme": "株式投資",
+      "title": "ワールドと政投銀の合弁会社がMARK STYLERの事業承継へ",
+      "summary": "日本政策投資銀行は11月27日、ワールドとの合弁会社に優先出資すると発表した。合弁会社を通じて、アパレル企業MARK STYLERの事業基盤を支える。",
+      "whyItMatters": "複数ブランドを展開する企業の事業承継に、小売の運営ノウハウと資金を組み合わせる取り組みだ。",
+      "impact": "今後は承継後のブランド運営や収益への影響が、それぞれの公表資料で確認点になる。",
+      "caution": "発表された出資と事業承継の枠組みを扱った。将来の収益は未確定。",
+      "references": [
+        {
+          "name": "日本政策投資銀行",
+          "url": "https://www.dbj.jp/news/20261127_7528.html",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表で優先出資と対象事業を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "vivant-nino-special-announced",
+      "theme": "芸能ニュース",
+      "title": "映画『VIVANT』公開後に二宮和也の番組で特別企画",
+      "summary": "日刊スポーツによると、TBSは11月29日、映画『VIVANT』にちなんだ企画を含む『ニノなのにSP』を12月6日午後9時から放送すると告知した。映画は同月4日に全国公開される。",
+      "whyItMatters": "ドラマから続く劇場版の公開直後に、出演者が参加する関連企画をテレビで見られる。",
+      "impact": "映画とテレビ企画では日程が異なるため、視聴する場合は番組表と上映案内を個別に確認できる。",
+      "caution": "特番の告知時点の情報。映画の内容や興行成績は扱っていない。",
+      "references": [
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/entertainment/news/202611290000432.html",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で特番日時と企画を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "東宝・映画公式サイト",
+          "url": "https://vivant.toho-movie.jp/news.html",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公式情報で映画公開日を照合。本文・画像の転載なし。"
+        },
+        {
+          "name": "TBS番組表",
+          "url": "https://www.tbs.co.jp/tv/20261206_C84F.html",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公式番組表で放送日時を照合。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "sand-magi2-video-higgsfield",
+      "theme": "AI",
+      "title": "Sand.aiのMAGI-2、音声付き動画をHiggsfieldで先行提供",
+      "summary": "Higgsfieldは11月24日付の更新情報で、Sand.aiの動画モデルMAGI-2の先行提供を案内した。画像や音声などを参照に使い、音声付きで最大30秒の動画を生成できるとしている。",
+      "whyItMatters": "複数の素材を使う動画制作で、映像と音声を一緒に試作できる。",
+      "impact": "制作担当者は動画の長さや出力条件に加え、入力素材の権利とサービスの利用条件を確認するとよい。",
+      "caution": "最大時間は提供元の仕様。モデルの重みの公開は今後の予定。",
+      "references": [
+        {
+          "name": "Higgsfield更新情報",
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "提供開始日と配信先を公式表示で確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "Higgsfieldモデル発表",
+          "url": "https://higgsfield.ai/announcing-magi-2",
+          "publishedAt": null,
+          "accessedAt": "2026-11-29T22:58:05Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で最大時間と重みの公開段階を確認。本文・画像の転載なし。"
+        }
+      ]
+    }
+  ]
+}
