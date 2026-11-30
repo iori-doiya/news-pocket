@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "id": "2026-12-01-morning",
+  "issueDate": "2026-12-01",
+  "cutoffAt": "2026-11-30T23:03:45Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "boj-ueda-nagoya-nov30",
+      "theme": "日本経済",
+      "title": "日銀・植田総裁、名古屋で金利判断の考え方を説明",
+      "summary": "植田和男日銀総裁は11月30日、名古屋で経済界と懇談した。NHKによると、利上げは次回を含め各会合で判断する考えを示した。",
+      "whyItMatters": "日銀の金利判断は、企業の借入費用や家計の預金・変動金利ローンに関わる。",
+      "impact": "次の金融政策決定会合では、賃金と物価の見通しを日銀がどう評価するかが焦点になる。",
+      "caution": "総裁の発言で、次回会合の決定はまだ出ていない。",
+      "references": [
+        {
+          "name": "日本銀行",
+          "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "NHKラジオニュースの公開番組情報",
+          "url": "https://podwise.ai/ja/episodes/9680666",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "food-price-revisions-december",
+      "theme": "日本経済",
+      "title": "12月の食品値上げは167品目、来春までに4千品目超が判明",
+      "summary": "帝国データバンクが11月30日に公表した主要食品メーカーの調査では、12月の値上げ予定は167品目だった。2027年1〜4月分は判明分で4144品目に上る。",
+      "whyItMatters": "12月の件数は前年同月より少ない一方、来春に向けた改定の予告はすでに積み上がっている。",
+      "impact": "家計への影響は購入する商品や店によって異なるため、よく買う食品の価格がいつ変わるかが確認点になる。",
+      "caution": "対象企業の発表を集計した品目数。2027年分は今後増減しうる。",
+      "references": [
+        {
+          "name": "帝国データバンク",
+          "url": "https://www.tdb.co.jp/resource/files/assets/d4b8e8ee91d1489c9a2abd23a4bb5219/8734a53a905d43f0ae39cedce614f574/20261130_%E4%BE%A1%E6%A0%BC%E6%94%B9%E5%AE%9A%E5%8B%95%E5%90%91%E8%AA%BF%E6%9F%BB%EF%BC%882026%E5%B9%B412%E6%9C%88%EF%BC%89.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_economy/articles/000551537.html",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "mufg-karte-scope-nov30",
+      "theme": "日本経済",
+      "title": "三菱UFJ銀行が委託先の情報流出で追加調査結果を公表",
+      "summary": "三菱UFJ銀行は11月30日、委託先プレイドのサービスへの11月13日の不正アクセスについて、新たに顧客情報が漏えいした可能性があると公表した。",
+      "whyItMatters": "委託先で起きた事案について、銀行が追加分の対象範囲を調べ終えたことが今回の進展だ。",
+      "impact": "銀行は今回の追加分に、第三者が顧客を特定したり連絡したりできる情報は含まれないと説明している。",
+      "caution": "追加分は漏えいの可能性として公表。初回発表分と区別する。",
+      "references": [
+        {
+          "name": "三菱UFJ銀行",
+          "url": "https://www.bk.mufg.jp/news/news2026/pdf/news1130.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "consumption-tax-deliberation-resumption",
+      "theme": "日本政治",
+      "title": "食料品の消費税減税法案、参院で12月2日の審議再開に合意",
+      "summary": "自民・立憲民主両党の参院国会対策委員長は11月30日、消費税減税と就業者向け支援金の法案の審議を12月2日に再開し、4時間の質疑を行うことで合意したと読売新聞が報じた。",
+      "whyItMatters": "家計への負担軽減策を扱う法案で、止まっていた参院審議の再開日が固まった。",
+      "impact": "次は参院特別委員会の質疑と採決の日程が焦点になる。実際の税率や支援金は法案の扱いに左右される。",
+      "caution": "合意は審議日程について。法案の成立や実施開始は未決定。",
+      "references": [
+        {
+          "name": "読売新聞・ライブドア掲載",
+          "url": "https://news.livedoor.com/article/detail/32941167/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "衆議院財務金融委員会",
+          "url": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/News/Honbun/zaimu22220261106008.pdf/%24File/zaimu22220261106008.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "japan-post-basic-services-start",
+      "theme": "日本政治",
+      "title": "郵便局が行政手続きなどを支える業務を12月1日に開始",
+      "summary": "日本郵便は12月1日から、自治体や地域事業者のサービスを郵便局で補う業務を中核業務に加える。対象には証明書交付などがある。",
+      "whyItMatters": "役所などから離れた地域に、身近な郵便局を通じて手続きを届ける手段が加わる。",
+      "impact": "利用できる手続きや窓口は、自治体との取り決めや局によって異なる。",
+      "caution": "開始日は制度上のもの。全郵便局で同じサービスが始まるわけではない。",
+      "references": [
+        {
+          "name": "日本郵便",
+          "url": "https://www.post.japanpost.jp/newsrelease/pressrelease/698846770.html",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/general/news/202611300001415.html",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "kim-china-state-visit-departure",
+      "theme": "国際情勢",
+      "title": "金正恩氏が国賓訪中へ出発、中朝首脳会談が焦点",
+      "summary": "北朝鮮と中国の国営メディアは11月30日、金正恩氏が国賓として中国を訪れると報じた。ロイターは北朝鮮メディアを引用し、同日夜に平壌を出発したと伝えた。",
+      "whyItMatters": "訪問の発表に続いて出発が報じられ、中朝間で首脳レベルの外交が動いた。",
+      "impact": "日本を含む周辺国にとっては、会談後に双方が朝鮮半島の安全保障について何を公表するかが確認点になる。",
+      "caution": "訪問と出発の報道。首脳会談の結果や対米協議の合意は未確認。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "AFP",
+          "url": "https://www.afpbb.com/articles/biz/3664788?ctm_campaign=biz_news",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "us-china-business-advisory-nov30",
+      "theme": "国際情勢",
+      "title": "米政権、中国で事業を行う米企業への注意情報を更新",
+      "summary": "米政権は11月30日、中国で活動する米企業などに向けて注意情報を出した。APとロイターによると、中国の新たな規制を踏まえ、事業上のリスクが高まる可能性を指摘した。",
+      "whyItMatters": "米企業にとって、中国での法令順守と取引継続の判断に関わる行政からの注意喚起だ。",
+      "impact": "中国で米企業と取引する会社も、取引先の対応と対象となる制度を確認する材料にできる。",
+      "caution": "注意喚起の公表。米企業への一律の取引禁止が決まったわけではない。",
+      "references": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/15c8a251dd64e1de31eb6e3f72e9b8a0",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us-issues-advisory-saying-china-is-riskier-business-2026-11-30/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "gaza-stabilization-pilot-consent",
+      "theme": "国際情勢",
+      "title": "イスラエルがガザ安定化部隊の試験受け入れを認める",
+      "summary": "APによると、イスラエル外務省は11月29日、ガザへの国際安定化部隊の試験的な受け入れを認めると表明した。30日には停戦計画を監督する組織の責任者が国連安全保障理事会で進展を報告した。",
+      "whyItMatters": "停戦後の治安と復興を巡る計画で、受け入れに向けた具体的な進展があった。",
+      "impact": "次は部隊の展開時期と人道支援・復興への影響が焦点になる。",
+      "caution": "受け入れ方針の表明。現地への展開開始は確認していない。",
+      "references": [
+        {
+          "name": "AP・安保理報告",
+          "url": "https://apnews.com/article/ad677780bf755628174b988c788afc92",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "AP・中東情勢",
+          "url": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-nov30-close",
+      "theme": "株式投資",
+      "title": "日経平均が1359円高、終値で6万円台に",
+      "summary": "11月30日の東京株式市場で日経平均は前営業日比1359円64銭高の6万70円75銭で終えた。上昇率は2.32％だった。",
+      "whyItMatters": "前週から続く反発で、終値が6万円を上回った。",
+      "impact": "指数に連動する商品を見るときは、組み入れ銘柄や指数の違いで同日の値動きが変わる点にも注意したい。",
+      "caution": "11月30日の取引結果。今後の株価を示すものではない。",
+      "references": [
+        {
+          "name": "日経平均プロフィル",
+          "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261130&idx=nk225",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "OANDA",
+          "url": "https://www.oanda.jp/lab-education/market_news/mn_1046414_202611301751/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "us-index-close-nov30",
+      "theme": "株式投資",
+      "title": "米株は月末に上昇、ナスダックは1.4％高",
+      "summary": "11月30日の米株式市場では、APによるとS&P500が約0.6％、ナスダック総合が約1.4％、ダウが約0.1％上昇した。",
+      "whyItMatters": "主要指数の中でハイテク株の比重が高いナスダックの上昇が目立った。",
+      "impact": "円建てで米株に投資する商品では、指数の値動きに加えて為替も評価額に影響する。",
+      "caution": "1営業日の騰落率。月全体や今後の成績とは区別する。",
+      "references": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-01d37d1c7da807972b4c6e288369340b",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "kirin-jamieson-acquisition-close",
+      "theme": "株式投資",
+      "title": "キリンがカナダの健康食品企業の買収完了を発表",
+      "summary": "キリンホールディングスは11月30日、カナダのJamieson Wellnessの株式取得を完了し、完全子会社化したと発表した。",
+      "whyItMatters": "8月に公表した取得計画が、実際の買収完了まで進んだ。健康関連事業の海外展開に関わる。",
+      "impact": "今後の決算では連結業績への反映や、買収後の事業運営が確認点になる。",
+      "caution": "買収完了の報告。将来の利益や成長率は確定していない。",
+      "references": [
+        {
+          "name": "キリンホールディングス",
+          "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1130_01.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-next-model-training-delay",
+      "theme": "AI",
+      "title": "Anthropic、次期モデルの事前学習を少なくとも6週間延期",
+      "summary": "AnthropicのアモデイCEOは11月30日、次期モデルの事前学習を11月から2027年1月へ少なくとも6週間延期したと説明した。ロイターとAPによると、安全対策の強化に時間を充てるという。",
+      "whyItMatters": "モデルを作る工程そのものを遅らせ、安全対策の進捗を次の判断材料にする方針を示した。",
+      "impact": "Claude利用者にとっては今後の提供計画を読む材料になる。既存モデルの提供条件を変更するという発表は確認していない。",
+      "caution": "延期の対象は事前学習。次期モデルの公開日や料金は未発表。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "openai-nov30-developer-tool-retirements",
+      "theme": "AI",
+      "title": "OpenAIの開発者向け評価・試作ツールが終了予定日を迎える",
+      "summary": "OpenAIの公式資料では、EvalsのダッシュボードとAPI、Agent Builder、再利用可能なプロンプト用APIの終了予定日は11月30日だった。",
+      "whyItMatters": "評価やAIエージェントの試作を既存ツールに頼っている開発者は、後継の手段への移行が必要になる。",
+      "impact": "公式資料はEvalsの移行先にPromptfooを案内し、Agent BuilderにはAgents SDKなどを挙げている。",
+      "caution": "既告知の終了予定。各機能の停止時刻や個別の動作は未検証。",
+      "references": [
+        {
+          "name": "OpenAI公式の廃止予定",
+          "url": "https://developers.openai.com/api/docs/deprecations",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "OpenAI公式の評価ガイド",
+          "url": "https://developers.openai.com/api/docs/guides/evals",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "godzilla-four-week-box-office",
+      "theme": "芸能ニュース",
+      "title": "『ゴジラ-0.0』が国内週末動員で4週連続首位",
+      "summary": "興行通信社の集計を伝えたオリコンによると、11月27〜29日の国内映画動員で『ゴジラ-0.0』が4週連続で首位だった。3日間の動員は23万1000人だった。",
+      "whyItMatters": "公開直後から続く上位を維持し、週末の映画館で観客を集めた。",
+      "impact": "今週以降の上映回や上映館は、各映画館の案内で確認できる。",
+      "caution": "数字は対象の週末3日間。累計動員とは異なる。",
+      "references": [
+        {
+          "name": "オリコンニュース・NACK5掲載",
+          "url": "https://www.nack5.co.jp/oricon/2496241/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "映画.com",
+          "url": "https://eiga.com/ranking/jp/?cid=news_20220517_8_1",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "mori-ni-nemuru-sakana-drama",
+      "theme": "芸能ニュース",
+      "title": "角田光代『森に眠る魚』をテレ東がドラマ化、黒島結菜が主演",
+      "summary": "テレビ東京は11月30日、角田光代の小説を原作とするドラマ『森に眠る魚～ママ友だった女たち～』を2027年1月7日深夜から放送すると発表した。主演は黒島結菜。",
+      "whyItMatters": "母親同士の関係を描く小説を、同局が深夜の60分枠で映像化する。",
+      "impact": "視聴者は放送開始日を確認でき、配信や放送地域の詳細は番組案内が確認先になる。",
+      "caution": "深夜24時は暦の上では翌日午前0時。地域別の放送条件は未確認。",
+      "references": [
+        {
+          "name": "テレビ東京",
+          "url": "https://www.tv-tokyo.co.jp/information/202611/5957.html",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        },
+        {
+          "name": "スターダストプロモーション",
+          "url": "https://www.stardust.co.jp/news/item-61742/",
+          "publishedAt": null,
+          "accessedAt": "2026-11-30T23:03:45Z",
+          "usage": "facts-only",
+          "reviewNote": "公式資料または報道の公開表示で掲載事実を確認。本文・画像の転載なし。"
+        }
+      ]
+    }
+  ]
+}
