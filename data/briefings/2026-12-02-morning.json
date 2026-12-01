@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "id": "2026-12-02-morning",
+  "issueDate": "2026-12-02",
+  "cutoffAt": "2026-12-01T23:00:16Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "house-proportional-seat-cut",
+      "theme": "日本政治",
+      "title": "衆院が比例31議席減の法案を可決、審議は参院へ",
+      "summary": "12月1日、衆院本会議は比例代表の議席を31減らす選挙制度改正案を、自民、維新、国民民主などの賛成で可決した。比例の議席配分方法も変更する内容で、法案は参院に送られた。",
+      "whyItMatters": "議席の総数と、政党の得票を議席に換える方法の両方が変わる法案だ。",
+      "impact": "成立すれば、同じ得票でも政党ごとの議席数が変わり得る。削減の必要性は衆院審議でも争点になった。",
+      "caution": "参院の審議と採決が次の焦点。",
+      "references": [
+        {
+          "name": "TBS",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3125709?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000551805.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "japan-dbs-system-rebuild",
+      "theme": "日本政治",
+      "title": "日本版DBS、照会システムを作り直しへ",
+      "summary": "こども家庭庁は12月1日、子どもと接する仕事に就く人の性犯罪歴を確認する日本版DBSについて、照会システムを新規開発する方針を示した。稼働目標は2028年4月で、法律は12月25日に施行される。",
+      "whyItMatters": "子どもの安全を守る制度が、当面は書類を使う運用で始まる。",
+      "impact": "採用する事業者には、業務開始後半年以内に新規従事者の確認を行う暫定手順が示された。",
+      "caution": "対象業種と必要書類はこども家庭庁の案内を確認したい。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_society/articles/000551830.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "TBS",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3123377?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "china-north-korea-summit-dec1",
+      "theme": "国際情勢",
+      "title": "習近平氏と金正恩氏が北京で会談、関係強化を確認",
+      "summary": "中国の習近平国家主席と北朝鮮の金正恩総書記は12月1日、北京で会談した。前便で伝えた訪中出発に続き、会談では北朝鮮側が対中関係の強化を外交の優先課題に位置づけた。",
+      "whyItMatters": "訪問が実際の首脳会談に進み、両国の協力を深める意思が示された。",
+      "impact": "日本や韓国にとって、朝鮮半島を巡る外交で中国がどのような立場を取るかを見極める材料になる。",
+      "caution": "今後は具体的な協力の内容や実施時期に注目したい。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-2026-12-01/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "聯合ニュース",
+          "url": "https://en.yna.co.kr/view/AEN20261201000358315?section=national/diplomacy",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "japan-capex-jul-sep-2026",
+      "theme": "日本経済",
+      "title": "企業の設備投資が5.4％増、7四半期連続で前年超え",
+      "summary": "財務省が12月1日に公表した7〜9月期の法人企業統計で、金融・保険業を除く企業の設備投資が前年同期比5.4％増えた。製造業は7.4％増だった。",
+      "whyItMatters": "企業が工場や設備などにどれだけ資金を振り向けたかが分かる。",
+      "impact": "投資動向は関連する設備メーカーや工事の受注を見る手がかりになり、GDP改定の材料にもなる。",
+      "caution": "前年同期との比較。家計の消費や物価とは別の指標。",
+      "references": [
+        {
+          "name": "e-Stat",
+          "url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&page=1&toukei=00350600&tstat=000001047744",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "Reuters（ニューズウィーク日本版）",
+          "url": "https://www.newsweekjapan.jp/articles/-/341843",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "movable-type-dec1-update",
+      "theme": "日本経済",
+      "title": "ウェブ管理ソフトMovable Typeに修正版、運営元が更新を要請",
+      "summary": "シックス・アパートは12月1日、ウェブサイト管理ソフトMovable Typeのセキュリティ修正版を公開した。情報処理推進機構も同日、利用組織に対応を呼びかけた。",
+      "whyItMatters": "企業や団体のウェブサイトで使われる製品で、運営を外注している組織にも確認が必要になる。",
+      "impact": "利用組織は製品とバージョンを確認し、保守事業者と更新日程や対象範囲を確認できる。",
+      "caution": "製品・契約形態ごとにベンダーの案内を確認したい。",
+      "references": [
+        {
+          "name": "シックス・アパート",
+          "url": "https://www.sixapart.jp/press_releases/2026/12/01-1100.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "IPA",
+          "url": "https://www.ipa.go.jp/security/security-alert/index.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "narita-almaty-first-flight",
+      "theme": "日本経済",
+      "title": "成田とカザフスタンを結ぶ初の定期直行便が就航",
+      "summary": "12月1日、エアアスタナの成田・アルマティ線が就航した。日本とカザフスタンを定期直行便で結ぶ初の路線で、週2往復を予定している。",
+      "whyItMatters": "中央アジアへの出張や観光で乗り継ぎを省ける選択肢が増える。",
+      "impact": "日本と現地を往来する企業や旅行者は、曜日が合えば直行便を利用できる。",
+      "caution": "運航曜日や空席は予約時に確認したい。",
+      "references": [
+        {
+          "name": "成田国際空港",
+          "url": "https://www.narita-airport.jp/ja/topics/20261130_KC/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_society/articles/000552000.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec1-close",
+      "theme": "株式投資",
+      "title": "日経平均は285円高、東証プライムの上昇銘柄が千超",
+      "summary": "12月1日の東京市場で日経平均は前日比285円10銭高の6万355円85銭で終了し、4営業日続伸した。東証プライムでは値上がり銘柄が1000を超えた。",
+      "whyItMatters": "終値の変化に加え、上昇の広がりも確認できる取引日だった。",
+      "impact": "国内株の指数連動商品や個別株の値動きを振り返る際の比較材料になる。",
+      "caution": "日経平均と個々の銘柄の動きは異なる。",
+      "references": [
+        {
+          "name": "株探",
+          "url": "https://news.livedoor.com/article/detail/32948977/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "松井証券",
+          "url": "https://finance.matsui.co.jp/news/645126/index",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "mistral-clipstral",
+      "theme": "AI",
+      "title": "Mistral、文章で画像や動画を探せるモデルを公開",
+      "summary": "Mistralは11月30日、文章・画像・動画を共通の数値表現に変換するモデルClipstralを公開した。モデルの重みと推論コードはApache 2.0で入手できる。",
+      "whyItMatters": "画像や動画のファイル名に頼らず、自然な文章を使って検索する仕組みを開発できる。",
+      "impact": "制作チームは素材検索や動画アーカイブの検索に組み込み、自社の素材で精度を検証できる。",
+      "caution": "性能の比較は開発元の測定。素材や検索語で結果は変わり得る。",
+      "references": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "m1-evers-wildcard-2026",
+      "theme": "芸能ニュース",
+      "title": "エバース、視聴者投票でM-1準決勝へ復活",
+      "summary": "M-1グランプリ2026のワイルドカードに、11月30日発表でエバースが選ばれた。準々決勝で敗れた組のうち、視聴者投票で選ばれた1組が準決勝に進める仕組みだ。",
+      "whyItMatters": "視聴者の投票が準決勝の顔ぶれを変える大会の節目となった。",
+      "impact": "決勝進出を争う準決勝にエバースが加わり、ファンは続く審査結果に注目できる。",
+      "caution": "今回決まったのは準決勝への進出。",
+      "references": [
+        {
+          "name": "M-1グランプリ",
+          "url": "https://www.m-1gp.com/news/detail.html?id=648",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "ORICON NEWS（NACK5掲載）",
+          "url": "https://www.nack5.co.jp/oricon/2496469/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "buzzword-award-rikuryu",
+      "theme": "芸能ニュース",
+      "title": "2026年の流行語大賞はフィギュアペアの愛称「りくりゅう」",
+      "summary": "12月1日発表の新語・流行語大賞で、三浦璃来・木原龍一組の愛称「りくりゅう」が年間大賞に選ばれた。「好きすぎて滅！」や「ちいかわ（現象）」も選出された。",
+      "whyItMatters": "五輪で注目された愛称のほか、音楽やキャラクターなど今年の大衆文化を映す言葉が並んだ。",
+      "impact": "年末に、スポーツ中継やネットなどを通じて広まった言葉を振り返る材料になる。",
+      "caution": "主催者による選考結果。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_geinou/articles/900205576.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "FNN",
+          "url": "https://www.fnn.jp/articles/-/1163227",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T22:57:54Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "amazon-ergo-launch",
+      "theme": "AI",
+      "title": "Amazonが開発・業務エージェント向けモデルErgoを発表",
+      "summary": "Amazonは12月1日、ソフト開発や企業内の自動処理を想定したAIモデルErgoを発表した。モデルの重みを公開し、自社の環境で動かしたり調整したりできる選択肢を示した。",
+      "whyItMatters": "AIをどこで動かし、社内データをどう管理するかを企業が選びやすくなる。",
+      "impact": "開発チームは既存モデルと比べ、コード修正や業務の自動化に使えるかを評価できる。",
+      "caution": "速度や精度は発表元の評価と実際の利用環境を分けて見る必要がある。",
+      "references": [
+        {
+          "name": "Amazon",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T23:00:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T23:00:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "openai-aws-reinvent-preview",
+      "theme": "AI",
+      "title": "AWSでOpenAIのエージェント実行環境を公開プレビュー",
+      "summary": "OpenAIとAWSは12月1日、企業向けAIの連携を発表した。AWSのAmazon Bedrockでは、長い作業で文脈を保持するOpenAI向けのマネージドエージェント機能を公開プレビューとして案内している。",
+      "whyItMatters": "AWS上で業務システムを運用する企業が、複数工程にわたるAI処理を試す選択肢になる。",
+      "impact": "開発担当者は業務への導入前に、試験環境で動作や運用条件を検証できる。",
+      "caution": "AWSの開発者向け機能。ChatGPT本体での新モデル提供開始とは別の発表。",
+      "references": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T23:00:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://www.aboutamazon.com/aws-reinvent-news-updates",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T23:00:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "schumer-next-senate-leader",
+      "theme": "国際情勢",
+      "title": "米上院民主党、次期議会の指導役にシューマー氏を再選",
+      "summary": "米上院の民主党議員団は12月1日、次の議会で党を率いる役にチャック・シューマー氏を再選した。クリス・バンホーレン議員が対抗し、党内投票でシューマー氏が勝った。",
+      "whyItMatters": "中間選挙で議席を伸ばした民主党が、トランプ政権にどう向き合うかに関わる。",
+      "impact": "多数党の指導役は、上院の法案審議や採決の日程調整に影響を持つ。",
+      "caution": "今回決まったのは党内の指導役で、今後の法案や予算の採否は個別に決まる。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/cd7901af20eab71fd9a282c3a7d665c4",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T23:00:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T23:00:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "us-equities-dec1-close",
+      "theme": "株式投資",
+      "title": "米主要3指数が上昇、半導体株が反発",
+      "summary": "米国時間12月1日の株式市場では主要3指数がそろって上昇した。S&P500は0.81％高、ナスダック総合は1.31％高だった。エヌビディアなどの半導体関連株も値上がりした。",
+      "whyItMatters": "月初の上昇で、直近に大きく動いたAI関連株の戻りを確認できる。",
+      "impact": "米国株の指数連動商品では、指数ごとの組入比率によって値動きの大きさが異なる。",
+      "caution": "米国市場の終値。円換算の成績は為替でも変わる。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T23:00:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        },
+        {
+          "name": "Investor’s Business Daily",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-01T23:00:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページで発表内容または報道の事実を確認。数値や決定の事実を用い、記事の表現や画像は転載していません。"
+        }
+      ]
+    }
+  ]
+}
