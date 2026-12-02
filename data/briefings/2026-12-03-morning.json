@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "id": "2026-12-03-morning",
+  "issueDate": "2026-12-03",
+  "cutoffAt": "2026-12-02T23:04:37Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "tax-support-estimate",
+      "theme": "日本政治",
+      "title": "参院で消費減税法案の審議再開、支援金の本格導入時の試算を説明",
+      "summary": "参院特別委員会は12月2日、食料品の消費税減税に関連する法案の審議を再開した。片山財務相は共働き夫婦と子ども2人の世帯を例に、就業者負担軽減支援金の本格導入時には年27万円超となり得るとの試算に言及した。",
+      "whyItMatters": "前便で伝えた審議再開の合意から進み、家計への効果を考える具体例が示された。",
+      "impact": "給付額は所得や世帯構成で変わる。先行導入期と2029年度からの本格導入時でも制度設計が異なる。",
+      "caution": "27万円超は参考試算。対象や支給額の確定は法案と今後の制度設計を確認したい。",
+      "references": [
+        {
+          "name": "読売新聞",
+          "url": "https://news.livedoor.com/article/detail/32963040/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        },
+        {
+          "name": "時事通信",
+          "url": "https://news.mixi.jp/view_news.pl?id=9051944&media_id=4",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "oil-supply-laws-pass",
+      "theme": "日本政治",
+      "title": "原油の調達先と輸送経路を分散する関連法が成立",
+      "summary": "参院本会議は12月2日、原油の調達先や輸送経路の分散を促す法案と、輸送に関わる保険の履行を支える法案を可決した。両法は成立した。",
+      "whyItMatters": "中東情勢の悪化で特定の海峡に頼る輸送が難しくなった場合に、燃料の供給を維持するための制度だ。",
+      "impact": "輸入や輸送を担う企業の選択肢を増やし、国内の燃料供給が滞るリスクを抑える狙いがある。",
+      "caution": "今後は施行時期や支援の運用が焦点。店頭価格は原油相場などでも変わる。",
+      "references": [
+        {
+          "name": "衆議院",
+          "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE34F6.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        },
+        {
+          "name": "商事法務CODE",
+          "url": "https://code.shojihomu.jp/document/01a2357f8c080697317785f2",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "epstein-files-senate-passage",
+      "theme": "国際情勢",
+      "title": "米議会がエプスタイン関連資料の追加開示法案を可決",
+      "summary": "米上院は12月2日、エプスタイン事件の捜査資料の追加公開を求める法案を全会一致で可決した。下院も通過済みで、法案はトランプ大統領に送られた。",
+      "whyItMatters": "司法省が保有する資料へのアクセスを巡り、議会が追加の手段を設ける段階に進んだ。",
+      "impact": "法案には州の司法当局や被害者が資料の開示を求めて提訴できる仕組みが含まれる。",
+      "caution": "議会の可決時点。大統領の対応と実際の公開範囲は今後確認が必要。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-senate-democrats-seek-swift-move-force-release-more-epstein-files-2026-12-02/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/epstein-files-senate-passes-bill-justice-department/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "china-japan-visa-extension-2028",
+      "theme": "国際情勢",
+      "title": "中国、日本の一般旅券の短期ビザ免除を2028年末まで延長",
+      "summary": "中国政府は12月1日、日本を含む49カ国の一般旅券保持者に対する短期ビザ免除を2028年末まで延長すると発表した。在福岡中国総領事館も12月2日に案内を公表した。",
+      "whyItMatters": "来年以降も観光や短期出張で中国へ渡航する際の手続きが軽くなる。",
+      "impact": "対象目的で中国に30日以内滞在する日本の一般旅券保持者はビザ免除を利用できる。",
+      "caution": "就労や留学など対象外の目的では必要な査証を確認したい。",
+      "references": [
+        {
+          "name": "在中国日本国大使館",
+          "url": "https://www.cn.emb-japan.go.jp/itpr_ja/consul_service_tianjin_06_00013.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        },
+        {
+          "name": "在福岡中国総領事館",
+          "url": "https://fukuoka.china-consulate.gov.cn/jpn/xwdt/202612/t20261202_12071777.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "view-card-notice-dec2",
+      "theme": "日本経済",
+      "title": "ビューカードが会員サイトの情報漏えい4838件を公表",
+      "summary": "ビューカードは12月2日、会員サイトVIEW’s NETが11月30日に不正アクセスを受け、一部会員の氏名や住所など4838件の漏えいを確認したと発表した。",
+      "whyItMatters": "カード会社の会員を装った連絡に備えるうえで、対象者への案内が重要になる。",
+      "impact": "会員は不審な連絡に反応せず、会社の公式サイトやカード記載の窓口から案内を確認できる。",
+      "caution": "漏えい件数は12月2日の発表時点。対象範囲やサービスの状況は公式発表で確認したい。",
+      "references": [
+        {
+          "name": "ビューカード",
+          "url": "https://www.jreast.co.jp/card/news/pdf/20261202.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "consumer-confidence-nov-dec2",
+      "theme": "日本経済",
+      "title": "11月の消費者心理が悪化、態度指数は34.5",
+      "summary": "内閣府は12月2日、11月の消費動向調査を公表した。2人以上の世帯の消費者態度指数は季節調整値で34.5となり、3カ月連続で前月を下回った。",
+      "whyItMatters": "生活や雇用、買い物の先行きに対する世帯の見方を把握できる。",
+      "impact": "小売やサービス業では、家計が大きな支出を控えるかを考える際の判断材料になる。",
+      "caution": "調査は世帯の意識を測る。実際の消費額は別の統計で見る必要がある。",
+      "references": [
+        {
+          "name": "内閣府",
+          "url": "https://www.esri.cao.go.jp/jp/stat/shouhi/shouhi.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        },
+        {
+          "name": "共同通信（熊本日日新聞）",
+          "url": "https://www.kumanichi.com/news/zenkoku/main?page=11",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "fuel-support-step-dec3",
+      "theme": "日本経済",
+      "title": "燃料油の支援単価が12月3日から変更、直近のガソリン平均は170円",
+      "summary": "資源エネルギー庁が12月2日に公表した11月30日調査では、レギュラーガソリンの全国平均は1リットル170円だった。燃料油価格の高騰対策に使う補助金は12月3日から段階的に縮小する。",
+      "whyItMatters": "車を使う世帯や燃料費を負担する事業者にとって、給油費用の見通しに関わる。",
+      "impact": "店頭価格には仕入れや在庫の時期の違いがあり、補助の変更が反映される時期も店舗ごとに異なり得る。",
+      "caution": "170円は補助変更前の調査価格。個々の店の価格は別途確認したい。",
+      "references": [
+        {
+          "name": "資源エネルギー庁",
+          "url": "https://nenryo-teigakuhikisage.go.jp/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        },
+        {
+          "name": "中国放送",
+          "url": "https://iraw.rcc.jp/topics/articles/38202",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec2-close",
+      "theme": "株式投資",
+      "title": "日経平均は276円88銭高、朝の高値からは上げ幅を縮小",
+      "summary": "12月2日の日経平均は6万632円73銭で取引を終え、前日比276円88銭上昇した。午前の高値は6万1764円47銭だった。",
+      "whyItMatters": "終値では上昇した一方、朝につけた高値からは千円以上下げて引けた。",
+      "impact": "国内株の指数に連動する商品を持つ場合、取引時間中の値動きと終値では見え方が異なる。",
+      "caution": "指数の動きは個別株すべてに共通するものではない。",
+      "references": [
+        {
+          "name": "日経平均プロフィル",
+          "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261202&idx=nk225",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "us-market-dec2-close",
+      "theme": "株式投資",
+      "title": "米株はダウ上昇、ナスダック下落と方向分かれる",
+      "summary": "米国時間12月2日、ダウ工業株30種平均は約0.6％上昇し、ナスダック総合指数は約0.4％下落した。S&P500は小幅安で、指数内では上昇銘柄の方が多かった。",
+      "whyItMatters": "同じ米国株でも指数の構成により市場の見え方が異なる日だった。",
+      "impact": "指数連動型の投資信託を比べる場合、値動きに寄与した業種や構成銘柄の違いが参考になる。",
+      "caution": "米国市場の終値ベース。円で見た投資成果は為替にも左右される。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "sakana-ai-mobile-app",
+      "theme": "AI",
+      "title": "Sakana AIが公式チャットアプリを公開、日本でも利用可能",
+      "summary": "Sakana AIは12月2日付の発表で、ブラウザで提供してきたSakana ChatをiPhoneとAndroidの公式アプリでも使えるようにしたと明らかにした。日本を含む8つの国・地域が対象で、現在の機能は無料で利用できる。",
+      "whyItMatters": "日本語で調べ物やアイデア整理に使えるチャットの選択肢がスマートフォンに増えた。",
+      "impact": "利用者はアプリストアから入手し、移動中などにもチャットを使える。",
+      "caution": "有料プランは発表時点で今後の予定。",
+      "references": [
+        {
+          "name": "Sakana AI",
+          "url": "https://sakana.ai/sakana-ai-app/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "mercari0-beta-launch",
+      "theme": "AI",
+      "title": "メルカリが新しいAIサービスの公開を始め、初回は2種類",
+      "summary": "メルカリは12月2日、新しいAIサービスの公開窓口mercari0を始動した。利用履歴から商品を提案するQと、売買実績を基にトレーディングカードの相場を調べられるTを、どちらもベータ版で公開した。",
+      "whyItMatters": "国内の大手フリマ事業者が、新しいAIサービスを利用者が試せる形で提供し始めた。",
+      "impact": "利用者は公開された試験サービスを使い、実際の使い勝手を確かめられる。",
+      "caution": "ベータ版のため、機能や条件は今後変わる可能性がある。",
+      "references": [
+        {
+          "name": "メルカリ",
+          "url": "https://about.mercari.com/press/news/articles/20261202_mercari0/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-movie-showtimes",
+      "theme": "AI",
+      "title": "ChatGPTで近くの映画館と上映時間を検索、米国で順次提供",
+      "summary": "OpenAIは12月1日付の更新情報で、ChatGPTから近隣の映画や上映時間を探し、映画館を比較できる新機能を案内した。米国のFree、Go、Plusと未ログイン利用者に段階的に提供する。",
+      "whyItMatters": "作品名や場所を会話で伝えて、鑑賞できる時間と映画館を絞り込める。",
+      "impact": "検索結果からチケット販売サイトに移動できる。検索だけなら販売元のアカウントとの連携は不要。",
+      "caution": "購入と座席確保は販売元で行う。日本での提供時期は確認できていない。",
+      "references": [
+        {
+          "name": "OpenAI リリースノート",
+          "url": "https://help.openai.com/am-et/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        },
+        {
+          "name": "OpenAI ヘルプ",
+          "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "fns-2026-first-night",
+      "theme": "芸能ニュース",
+      "title": "FNS歌謡祭の第1夜が放送、出演と歌唱曲を当日公表",
+      "summary": "フジテレビは12月2日に2026 FNS歌謡祭の第1夜を放送した。相葉雅紀と井上清華が司会を務め、AKB48などの出演時間帯と歌唱曲が同日までに案内された。",
+      "whyItMatters": "年末の大型音楽特番で、普段の番組とは異なる組み合わせの出演も楽しめる。",
+      "impact": "視聴者は第1夜の内容を振り返り、翌週12月9日の第2夜の出演情報を確認できる。",
+      "caution": "第2夜の出演者や放送内容は番組の最新情報を確認したい。",
+      "references": [
+        {
+          "name": "フジテレビ",
+          "url": "https://www.fujitv.co.jp/fujitv/news/20269003.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        },
+        {
+          "name": "ORICON NEWS",
+          "url": "https://www.oricon.co.jp/news/2496864/full/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "watanabe-ny-film-premiere",
+      "theme": "芸能ニュース",
+      "title": "渡辺直美がニューヨークで新作映画のプレミアに招待参加",
+      "summary": "渡辺直美は現地時間12月1日、ニューヨークのリンカーン・センターで開かれたPrime Original映画『サンタクロースと魔法の袋』のワールドプレミアに登場した。",
+      "whyItMatters": "海外を拠点に活動する渡辺が、現地の映画イベントに招かれた。",
+      "impact": "会場には主演俳優や監督も出席。作品は12月2日からPrime Videoで独占配信される。",
+      "caution": "現地の初上映と一般向けの配信開始日は別。",
+      "references": [
+        {
+          "name": "ORICON NEWS（NACK5掲載）",
+          "url": "https://www.nack5.co.jp/oricon/2496952/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "m1-takuro-main-visual",
+      "theme": "芸能ニュース",
+      "title": "M-1の今年のメインビジュアルに前年王者たくろう",
+      "summary": "朝日放送テレビは12月2日、M-1グランプリ2026のメインビジュアルを発表した。前年優勝のたくろうが起用され、決勝は12月20日に行われる。",
+      "whyItMatters": "前年の王者が今年の大会の顔を務めるという、決勝に向けた新しい発表だ。",
+      "impact": "大会を追う視聴者は、準決勝を経て決まる今年の決勝出場組にも注目できる。",
+      "caution": "ポスター出演は今年の決勝出場を示すものではない。",
+      "references": [
+        {
+          "name": "ABCマガジン",
+          "url": "https://abc-magazine.asahi.co.jp/post-94033/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        },
+        {
+          "name": "ORICON NEWS（NACK5掲載）",
+          "url": "https://www.nack5.co.jp/oricon/2496922/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-02T23:02:42Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ページから日付や決定、提供条件など記事に必要な事実を確認。本文の表現や画像は転載していません。"
+        }
+      ]
+    }
+  ]
+}
