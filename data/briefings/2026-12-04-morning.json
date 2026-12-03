@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "id": "2026-12-04-morning",
+  "issueDate": "2026-12-04",
+  "cutoffAt": "2026-12-03T23:03:19Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "gemini-4-live-audio",
+      "theme": "AI",
+      "title": "GoogleがGemini 4の音声対話・同時通訳モデルを発表",
+      "summary": "Googleは12月2日、音声で対話するGemini 4 Liveと、リアルタイム翻訳向けのGemini 4 Live Translateを発表した。両モデルはGoogle AI StudioとGemini Live APIで順次提供される。",
+      "whyItMatters": "通話中の応答や音声通訳を、自社の製品や業務に組み込む選択肢が増える。",
+      "impact": "対話モデルはGeminiアプリなどに入り、翻訳モデルはGoogle翻訳とMeetに順次展開される。",
+      "caution": "開発者向けはプレビュー。製品・地域ごとの提供時期は個別に確認したい。",
+      "references": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "grok-build-openai-access",
+      "theme": "AI",
+      "title": "OpenAIとSpaceXが合意、Grok Buildでモデル提供を継続",
+      "summary": "OpenAIは12月2日付の追記で旧Cursorの開発ツールGrok BuildにOpenAIのモデルを提供し続けると公表した。新合意では開発者や企業へのAstraモデルの提供範囲も広げるとしている。",
+      "whyItMatters": "供給終了の方針が変わり、同ツールを使う開発チームのモデル選びに影響する。",
+      "impact": "既存の開発環境でOpenAIのモデルを引き続き使える見通しが立った。",
+      "caution": "Grok Buildでの提供に関する合意。拡大の時期や契約条件は別途確認が必要。",
+      "references": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-dots-plus-expansion",
+      "theme": "AI",
+      "title": "ChatGPTのdotが対象地域のPlusにも拡大",
+      "summary": "OpenAIは12月2日付の更新情報で、対象地域の18歳以上のChatGPT Plus利用者にも、会話の合間に作業を続けるアシスタント機能dotを提供すると案内した。欧州経済領域、英国、スイスではProにも対象を拡大する。",
+      "whyItMatters": "継続的な作業を頼んだ際に、何を進めているかを確認できる画面も順次提供される。",
+      "impact": "対象利用者はアクティビティ画面で進行中の作業や完了した内容を把握できる。",
+      "caution": "対象地域・プラン・提供状況は公式の更新情報を確認したい。",
+      "references": [
+        {
+          "name": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "ldp-fund-returns-tax-financing",
+      "theme": "日本政治",
+      "title": "自民が基金の未使用資金の返納を提言、減税財源を検討",
+      "summary": "自民党の行政改革推進本部は12月3日、短期に使う見込みのない基金資金は国庫に返すよう高市首相に提言した。提言では13省庁の201基金に計16兆円超の現金があると指摘した。",
+      "whyItMatters": "食料品の消費減税に伴う財源をどこから確保するかという議論が、具体的な歳出見直し案に進んだ。",
+      "impact": "返納が実施されれば、減税の財源の検討とともに、基金が支援してきた事業の精査が必要になる。",
+      "caution": "16兆円超は基金の現金残高。返納できる額や具体的な対象は決まっていない。",
+      "references": [
+        {
+          "name": "自民党",
+          "url": "https://www.jimin.jp/news/policy/214765.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        },
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000552470.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "important-land-senate-committee",
+      "theme": "日本政治",
+      "title": "重要施設周辺の土地取引を巡る改正案、参院委で質疑",
+      "summary": "12月3日の参院内閣委員会で、重要土地等調査法の改正案が審議された。安全保障上重要な施設の周辺などの土地の取引を巡り、外国政府などへの所有権移転に関する仕組みが議論された。",
+      "whyItMatters": "安全保障上の懸念への対応と、土地所有者が取引の可否を予測できることの両方が問われる。",
+      "impact": "対象区域で売買を検討する所有者や事業者には、対象となる取引と審査基準が重要になる。",
+      "caution": "参院での審議段階。実際の適用には成立と施行が必要。",
+      "references": [
+        {
+          "name": "立憲民主党",
+          "url": "https://cdp-japan.jp/news/20261203_0822",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        },
+        {
+          "name": "FNN",
+          "url": "https://www.fnn.jp/articles/-/1163622",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "raksul-cloud-incident-dec2",
+      "theme": "日本経済",
+      "title": "ラクスル、外部サービス経由で顧客情報流出の可能性を公表",
+      "summary": "ラクスルは12月2日、外部サービスへの不正アクセスを受け、同社が連携した情報に漏えいの可能性があると発表した。KARTEに関連する対象は、ラクスルなど3サービスで延べ約511万件としている。",
+      "whyItMatters": "ネット印刷などの利用者や企業に影響し、取引先を装う不審な連絡にも注意が必要になる。",
+      "impact": "注文や請求に触れる連絡を受けた場合も、公式サイトを直接開いて確認できる。",
+      "caution": "延べ件数であり、被害者の実人数や漏えい確定件数を示すものではない。",
+      "references": [
+        {
+          "name": "ラクスル",
+          "url": "https://corp.raksul.com/news/press/20261202_raksul_karte_notion/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        },
+        {
+          "name": "サイバーセキュリティ.com",
+          "url": "https://cybersecurity-jp.com/news/119274",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "chrome-158-stable-update",
+      "theme": "日本経済",
+      "title": "GoogleがChrome 158のデスクトップ向け修正版を段階配布",
+      "summary": "Googleは米国時間12月1日、Windows、Mac、Linux向けにChromeの安定版を更新したと公表した。修正版は各環境へ段階的に配布するとしている。",
+      "whyItMatters": "企業の業務システムやネット取引で日常的に使われるブラウザーの修正が進む。",
+      "impact": "利用者はChromeのバージョン情報から更新の状況を確認し、適用後は再起動できる。",
+      "caution": "OSにより末尾のバージョン番号や配布時期が異なる。",
+      "references": [
+        {
+          "name": "Google Chrome Releases",
+          "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "uber-eats-jftc-hearing",
+      "theme": "日本経済",
+      "title": "ウーバーイーツの飲食店向け契約、公取委が聞き取りと報道",
+      "summary": "12月3日、テレビ各社は、公正取引委員会がウーバーイーツジャパンの飲食店向け契約について聞き取りを行ったと報じた。店頭価格と同じ価格で提供する仕組みを巡り、他社を使わない条件と手数料の関係が焦点となっている。",
+      "whyItMatters": "飲食店が複数の配達サービスを使えるかどうかは、店の販路や利用者の選択に関わる。",
+      "impact": "飲食店にとっては手数料の負担と、他の配達先を選べるかの両方が重要になる。",
+      "caution": "報道で確認できたのは聞き取りの段階。違反認定や処分は確認できていない。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552466.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        },
+        {
+          "name": "FNN",
+          "url": "https://www.fnn.jp/articles/-/1164640?display=full",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "east-china-sea-patrol-response",
+      "theme": "国際情勢",
+      "title": "中国軍の東シナ海での巡視発表に日本政府が反論",
+      "summary": "中国軍は12月2日、東シナ海で行った巡視は日本側の行動への対応だと発表した。木原官房長官は3日、自衛隊は法に沿って行動しているとして中国側の指摘を退けた。",
+      "whyItMatters": "日中が周辺空域での活動の正当性を巡り異なる説明をしている。",
+      "impact": "双方の航空活動が続くなか、政府間の意思疎通や偶発的な接触を防ぐ取り組みが焦点になる。",
+      "caution": "巡視を行った背景については両国の発表を区別して見る必要がある。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000552405.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        },
+        {
+          "name": "TBS",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3131165",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "us-house-democrats-agenda",
+      "theme": "国際情勢",
+      "title": "米下院民主党、次期議会で議員の株取引禁止などを優先へ",
+      "summary": "Reutersは12月3日、次期米下院で民主党が議員の株取引禁止、幼少期に入国した移民への対応、食料支援を主要課題に位置づけていると報じた。",
+      "whyItMatters": "中間選挙後に下院で何を優先するかが見え、トランプ政権との政策上の争点にもなる。",
+      "impact": "移民や食費支援の対象者に影響し得るが、具体的な変更は法案の文言と審議次第となる。",
+      "caution": "民主党側の方針の段階。法律や支援制度の変更は確定していない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/stock-trade-ban-dreamer-migrants-food-stamp-benefits-topping-us-house-democrats-2026-12-03/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "us-saudi-nuclear-congress-scrutiny",
+      "theme": "国際情勢",
+      "title": "米サウジ原子力協定、米上院で阻止決議を巡る攻防",
+      "summary": "12月3日、米国とサウジアラビアの民生原子力協力協定を巡り、米上院で反対決議案の採決が焦点になった。議会では核拡散を防ぐための協定上の歯止めが十分かが争点となっている。",
+      "whyItMatters": "民間の原子力協力を進める政権の外交方針と、核拡散の防止を重視する議員の懸念が交わる。",
+      "impact": "決議案が可決された場合も、下院の対応や大統領の判断が協定の行方に関わる。",
+      "caution": "確認時点で採決結果は未確認。協定の発効とは区別したい。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/trump-saudi-nuclear-deal-senate-vote-420c5fa79d04ff0c8256aff3fc808800",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        },
+        {
+          "name": "米政府出版局",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sjres221is/pdf/BILLS-119sjres221is.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec3-close",
+      "theme": "株式投資",
+      "title": "日経平均が6日続伸、終値は6万1609円90銭",
+      "summary": "12月3日の東京市場で日経平均は前日比977円17銭高の6万1609円90銭で引けた。上昇率は1.61％で、上昇は6営業日連続となった。",
+      "whyItMatters": "12月2日までの上昇に続き、この日は値幅が大きくなった。",
+      "impact": "国内株の指数に連動する商品を持つ人は、相場全体の変化を確認する目安にできる。",
+      "caution": "指数の上昇率はすべての個別銘柄の成績を表すわけではない。",
+      "references": [
+        {
+          "name": "日経平均プロフィル",
+          "url": "https://indexes.nikkei.co.jp/nkave/archives/data/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        },
+        {
+          "name": "岩井コスモ証券",
+          "url": "https://www.iwaicosmo.co.jp/investment/market/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "us-equities-dec3-close",
+      "theme": "株式投資",
+      "title": "米株はS&P500とナスダックが小幅高、ダウは反落",
+      "summary": "米国時間12月3日の取引でS&P500は約0.1％高、ナスダック総合は約0.3％高だった。ダウ工業株30種平均は約0.2％下落した。",
+      "whyItMatters": "取引時間中に方向が変わる場面があり、終値でも主要指数の動きはそろわなかった。",
+      "impact": "米国株の指数連動商品では、組み入れ銘柄の違いが日々の値動きに表れる。",
+      "caution": "現地通貨ベースの指数。円換算には為替も影響する。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "m1-2026-nine-finalists",
+      "theme": "芸能ニュース",
+      "title": "M-1決勝へ9組、ミキやアインシュタインが進出",
+      "summary": "12月3日にM-1グランプリ2026の準決勝があり、決勝へ進む9組が決まった。真空ジェシカ、ヤーレンズ、ミキ、アインシュタインらが進出した。",
+      "whyItMatters": "前便の大会ビジュアル発表に続き、今年の王者を争う顔ぶれが具体化した。",
+      "impact": "12月20日の決勝では、準決勝通過の9組に敗者復活戦を勝ち上がる1組が加わる。",
+      "caution": "決勝の最後の1枠は敗者復活戦で決まる。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_geinou/articles/900205845.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        },
+        {
+          "name": "MANTANWEB",
+          "url": "https://mantan-web.jp/article/20261203dog00m200111000a.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    },
+    {
+      "id": "hochi-film-awards-51",
+      "theme": "芸能ニュース",
+      "title": "報知映画賞、松村北斗と広瀬すずが主演賞",
+      "summary": "報知新聞社は12月1日、第51回報知映画賞の各賞を発表した。主演男優賞は『白鳥とコウモリ』の松村北斗、主演女優賞は『汝、星のごとく』の広瀬すずで、アニメ部門の作品賞は『映画ちいかわ』だった。",
+      "whyItMatters": "年末の国内映画賞で、実写とアニメの話題作に評価が集まった。",
+      "impact": "未見の作品を選んだり、俳優の今年の出演作を振り返ったりする手がかりになる。",
+      "caution": "12月1日発表の未掲載案件。ほかの映画賞とは選考基準が異なる。",
+      "references": [
+        {
+          "name": "報知新聞社",
+          "url": "https://prtimes.jp/main/html/rd/p/000001059.000071317.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        },
+        {
+          "name": "モデルプレス",
+          "url": "https://news.livedoor.com/article/detail/32943511/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-03T23:03:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または閲覧可能な報道から日付、数値、決定や提供条件を確認。表現や画像を転載せず事実に限り使用。"
+        }
+      ]
+    }
+  ]
+}
