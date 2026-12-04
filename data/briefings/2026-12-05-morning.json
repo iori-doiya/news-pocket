@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "id": "2026-12-05-morning",
+  "issueDate": "2026-12-05",
+  "cutoffAt": "2026-12-04T22:59:28Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "budget-fy2027-basic-policy",
+      "theme": "日本政治",
+      "title": "政府が2027年度予算編成の基本方針を決定",
+      "summary": "政府は12月4日、2027年度予算の編成方針を閣議決定した。片山財務相によると、高市首相は経済の強化と財政の持続可能性を両立させるよう指示した。",
+      "whyItMatters": "今後の各省庁との折衝で、どの分野に予算を振り向けるかの基準になる。",
+      "impact": "家計支援や行政サービスに影響する個別事業の規模は、今後の政府予算案で具体化する。",
+      "caution": "今回決まったのは編成方針。予算案の決定と国会での審議が続く。",
+      "references": [
+        {
+          "name": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026120401.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "財務省",
+          "url": "https://www.mof.go.jp/public_relations/conference/my20261204.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "tax-bill-pm-hearing-agreement",
+      "theme": "日本政治",
+      "title": "消費減税法案、高市首相が参院質疑に出席へ",
+      "summary": "自民党と立憲民主党は12月4日、食料品の消費税減税を含む法案を審議する参院特別委員会で、7日に高市首相が出席する質疑を行うことで合意した。",
+      "whyItMatters": "参院で法案の審議が続く中、首相が説明する機会が設けられることになった。",
+      "impact": "野党は減税法案に加え、政治資金を巡る関文科相の問題と首相の任命責任を追及する構え。",
+      "caution": "合意は質疑の日程について。採決日や成立時期は確認できていない。",
+      "references": [
+        {
+          "name": "FNN",
+          "url": "https://www.fnn.jp/articles/-/1165069",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "共同通信（熊本日日新聞）",
+          "url": "https://kumanichi.com/articles/2065064",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "rakuten-securities-third-report",
+      "theme": "日本経済",
+      "title": "楽天証券が情報漏えいの調査結果、試験環境の管理不備を公表",
+      "summary": "楽天証券は12月4日、11月17日に初公表した顧客情報漏えいについて第3報を出した。試験用の環境に本番の顧客データを置いていたことや、保護設定の不備を説明した。",
+      "whyItMatters": "金融機関が試験のために使う顧客データをどう管理するかという課題が具体化した。",
+      "impact": "同社はログイン用パスワードや取引暗証番号の流出、口座への不正アクセスは現時点で確認されていないとしている。",
+      "caution": "対象の情報や今後の対応は同社の案内で確認したい。",
+      "references": [
+        {
+          "name": "楽天証券",
+          "url": "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "INTERNET Watch",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2162186.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "zozo-vendor-bank-details",
+      "theme": "日本経済",
+      "title": "ZOZO、取引先1506社の振込口座情報も漏えいのおそれ",
+      "summary": "ZOZOは12月4日の第2報で、ZOZOTOWNの開発環境に保存していた取引先情報の被害を公表した。1506社の振込口座情報も漏えいした可能性がある。",
+      "whyItMatters": "消費者への影響に加え、取引先の経理や決済に関係する情報にも被害が及んだ。",
+      "impact": "取引先は同社からの案内を確認し、振込先変更などを求める不審な連絡は正規の窓口で確かめる必要がある。",
+      "caution": "発表で明らかになった件数は取引先の口座情報に関するもの。",
+      "references": [
+        {
+          "name": "ZOZO",
+          "url": "https://corp.zozo.com/information/20261204-742162/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "109-cinemas-dec7-closure",
+      "theme": "日本経済",
+      "title": "109シネマズ、調査のため12月7日は一部上映を除き休館",
+      "summary": "東急レクリエーションは12月4日、ウェブサイトへの不正アクセスと情報漏えいの可能性を受け、12月7日に109シネマズを一部上映を除き休館すると発表した。",
+      "whyItMatters": "オンラインの被害が、全国の映画館の営業とチケット販売に波及した。",
+      "impact": "鑑賞を予定している人は、劇場ごとの上映予定やチケットの案内を確認する必要がある。",
+      "caution": "12月8日以降の営業や販売は、方針決定後に案内される。",
+      "references": [
+        {
+          "name": "東急レクリエーション",
+          "url": "https://www.tokyu-rec.co.jp/news/6083/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552731.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec4-close",
+      "theme": "株式投資",
+      "title": "日経平均が1665円安、6営業日続伸の後に反落",
+      "summary": "12月4日の東京市場で日経平均は前日比1665円17銭安の5万9944円73銭で取引を終えた。下落率は2.70％だった。",
+      "whyItMatters": "直前までの上昇から一転し、終値で6万円を割った。",
+      "impact": "国内株を組み入れる投資信託などでは、指数や構成銘柄の違いによって値動きに差が出る。",
+      "caution": "数値は12月4日の終値。日経平均は日本株全銘柄の平均ではない。",
+      "references": [
+        {
+          "name": "日経平均プロフィル",
+          "url": "https://indexes.nikkei.co.jp/nkave/archives/data",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "野村證券",
+          "url": "https://advance.quote.nomura.co.jp/meigara/nomura2/qsearch.exe?F=users%2Fnomura%2Ftse",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "us-equities-dec4-close",
+      "theme": "株式投資",
+      "title": "米株が下落、ナスダック総合は2.4％安",
+      "summary": "米国時間12月4日の取引でS&P500は約1.5％、ナスダック総合は約2.4％、ダウ工業株30種平均は約0.8％下落した。",
+      "whyItMatters": "S&P500では上昇銘柄の方が多かった一方、大型AI関連株の下げが指数全体に響いた。",
+      "impact": "指数に連動する商品でも、大型テック株の比重によって値動きの大きさが異なる。",
+      "caution": "米ドル建て終値の比較で、円換算では為替も影響する。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+          "publishedAt": "2026-12-04T21:18:29Z",
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "us-payrolls-nov26",
+      "theme": "国際情勢",
+      "title": "米11月雇用は6000人減、失業率4.0％",
+      "summary": "米労働統計局は12月4日、11月の非農業部門の雇用者数が前月から6000人減ったと発表した。失業率は4.0％だった。",
+      "whyItMatters": "雇用の伸びがほぼ止まったことは、米景気や今後の金融政策を見る材料になる。",
+      "impact": "米金利や為替を通じて日本の輸出企業や外貨建て資産にも波及し得る。",
+      "caution": "雇用者数と失業率は別々の調査で集計される。雇用者数は後日改定され得る。",
+      "references": [
+        {
+          "name": "米労働統計局",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf",
+          "publishedAt": "2026-12-04T13:30:00Z",
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/economy-news/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-40-5067429",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "yoon-drone-appeal-dec4",
+      "theme": "国際情勢",
+      "title": "韓国の控訴審、尹前大統領の無人機事件で懲役23年",
+      "summary": "韓国の控訴裁判所は12月4日、北朝鮮への無人機進入を巡る事件で、尹錫悦前大統領に懲役23年を言い渡した。一審の懲役30年より短い。",
+      "whyItMatters": "南北間の緊張につながったとされる政府の行動について、控訴審が刑事責任を判断した。",
+      "impact": "韓国内では当時の意思決定と情報公開が引き続き問われる。",
+      "caution": "この事件の控訴審判決。別事件の判決や今後の上訴とは区別が必要。",
+      "references": [
+        {
+          "name": "聯合ニュース",
+          "url": "https://en.yna.co.kr/view/AEN20261204006951315",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/korea/court-cuts-yoons-sentence-to-23-years-in-case-over-alleged-plot-to-provoke-north-korea-with-drones/13007193",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "tsmc-arizona-trump-visit",
+      "theme": "国際情勢",
+      "title": "トランプ氏がTSMCのアリゾナ拠点を訪問、米国内生産を強調",
+      "summary": "トランプ米大統領は12月4日、台湾の半導体大手TSMCの米アリゾナ州の拠点を訪れた。AI需要を背景に、米国内で半導体を生産する投資と雇用を強調した。",
+      "whyItMatters": "米政権が先端半導体の製造を国内に呼び込む政策を重視していることが表れた。",
+      "impact": "工場の拡張は関連する設備や材料、現地の雇用にも関わる。",
+      "caution": "拠点の訪問や建設計画と、工場の稼働や量産開始はそれぞれ別の段階。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push-5066896",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "aws-ai-factories-on-prem",
+      "theme": "AI",
+      "title": "AWS、自社データセンターでClaudeやOpenAIモデルを動かす選択肢",
+      "summary": "AWSは12月2日、企業のデータセンターに設置するAWS AI Factoriesで、AnthropicとOpenAIのモデルをAmazon Bedrock経由で利用できるようにしたと発表した。",
+      "whyItMatters": "自社施設でAIを運用したい企業に、モデルを選ぶ余地が広がる。",
+      "impact": "データを置く場所や設備の条件が厳しい企業は、導入候補として比較できる。",
+      "caution": "利用できるモデルは地域によって異なる。ChatGPTやClaudeの一般向けアプリとは提供経路が異なる。",
+      "references": [
+        {
+          "name": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-us-tax-checkup",
+      "theme": "AI",
+      "title": "ChatGPT、米国で確定申告の準備を手伝う機能を順次提供",
+      "summary": "OpenAIは12月3日付のリリースノートで、米国の対象ユーザー向けにTax Checkupを順次提供すると案内した。入力した情報を整理し、税額や還付額の概算を出す機能だ。",
+      "whyItMatters": "会話の中で申告前の資料整理や、不足情報の洗い出しを進められる。",
+      "impact": "米国の対象Free、Go、Plus、Pro利用者は銀行口座をつながずに使い始められる。",
+      "caution": "税額は概算で、申告書の提出や納税は利用者が別に行う。",
+      "references": [
+        {
+          "name": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "chiikawa-kohaku-special",
+      "theme": "芸能ニュース",
+      "title": "紅白に「ちいかわ」の特別企画、映画の曲を披露へ",
+      "summary": "NHKは12月4日、大みそかの第77回NHK紅白歌合戦で「ちいかわ」の特別企画を行うと発表した。ちいかわ、ハチワレ、うさぎが登場し、映画で使われた楽曲を披露する予定。",
+      "whyItMatters": "映画の楽曲が年末の全国放送で披露され、作品のファン以外にも届く機会になる。",
+      "impact": "視聴者は紅白の番組内で3キャラクターが登場する企画を見られる。",
+      "caution": "放送中の登場時刻などは番組の最新案内で確認したい。",
+      "references": [
+        {
+          "name": "ORICON NEWS（NACK5掲載）",
+          "url": "https://www.nack5.co.jp/oricon/2497312/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "AV Watch",
+          "url": "https://av.watch.impress.co.jp/docs/news/2161926.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    },
+    {
+      "id": "kokuho-tv-expanded-cut",
+      "theme": "芸能ニュース",
+      "title": "映画『国宝』の新春テレビ放送に劇場未公開場面を追加",
+      "summary": "日本テレビは12月4日、映画『国宝』の地上波初放送を、劇場未公開の場面を加えた拡大版とすることを発表した。2027年1月2日と3日の2夜に分けて放送する。",
+      "whyItMatters": "放送日程の既報に加え、劇場では見られなかった場面が前後編に入ることが分かった。",
+      "impact": "初めて見る人に加え、劇場で鑑賞した人にも新しい場面を見る機会になる。",
+      "caution": "放送開始は両日とも午後9時予定。",
+      "references": [
+        {
+          "name": "日本テレビ",
+          "url": "https://kinro.ntv.co.jp/article/detail/2026120402",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        },
+        {
+          "name": "シネマトゥデイ",
+          "url": "https://www.cinematoday.jp/news/N0158350",
+          "publishedAt": null,
+          "accessedAt": "2026-12-04T22:58:59Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で確認できた日付・数値・決定などの事実のみを使用し、本文表現や画像は転載していません。"
+        }
+      ]
+    }
+  ]
+}
