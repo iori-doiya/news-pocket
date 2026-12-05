@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "id": "2026-12-06-morning",
+  "issueDate": "2026-12-06",
+  "cutoffAt": "2026-12-05T23:00:19Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "worker-support-2029",
+      "theme": "日本政治",
+      "title": "働く人への新給付、年最大10万円を軸に政府調整",
+      "summary": "12月4日、政府が2029年度から本格化を目指す就業者向け支援金について、本人に年最大10万円程度、子ども1人につき4万円程度を加える方向で調整していると報じられた。対象となる年収の上限は480万円程度が検討されている。",
+      "whyItMatters": "食料品の消費税減税に続く家計支援で、収入に応じて給付する制度の具体像が見えてきた。",
+      "impact": "対象年収や扶養の条件によって、同じ年収でも家族構成で受け取れる金額が変わりうる。",
+      "caution": "政府の調整段階。参院審議で対象や計算方法の説明を確認したい。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000552732.html",
+          "publishedAt": "2026-12-04T14:41:00+09:00",
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で調整中の額と所得条件を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        },
+        {
+          "name": "時事通信（TheNews掲載）",
+          "url": "https://www.thenews.ne.jp/detail/4051882/",
+          "publishedAt": "2026-12-05T08:02:00+09:00",
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開配信文から政府の検討段階と今後の説明を照合。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "tonga-seawall-grant",
+      "theme": "日本政治",
+      "title": "日本とトンガが首都の堤防改修で合意、上限42億円余り",
+      "summary": "茂木敏充外相は12月5日にトンガを訪れ、ファカファヌア首相と首都ヌクアロファの堤防改善を支援する書簡を交わした。日本の無償資金協力の上限は42億4300万円で、日本の外相によるトンガ訪問は今回が初めて。",
+      "whyItMatters": "太平洋の島しょ国との外交が、首都の災害対策という具体的な協力に進んだ。",
+      "impact": "海沿いの首都で高潮などによる被害を抑えるためのインフラ整備を支える。",
+      "caution": "署名は資金協力の段階。工事の完了時期は別途確認が必要。",
+      "references": [
+        {
+          "name": "外務省・資金協力発表",
+          "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04574.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で署名日と供与限度額を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        },
+        {
+          "name": "外務省・訪問記録",
+          "url": "https://www.mofa.go.jp/mofaj/a_o/ocn/to/pageit_000001_03388.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開記録で初訪問と会談を照合。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "holiday-travel-budget-jtb",
+      "theme": "日本経済",
+      "title": "年末年始の国内旅行は減少見通し、1人当たり費用は上昇",
+      "summary": "JTBが12月3日に発表し、5日にも報じられた調査では、12月20日から1月5日に宿泊を伴う国内旅行に出かける人は延べ3808万人と、前年より2％少なくなる見通し。旅行者数は減る一方で、1人当たりの平均費用は上昇を見込む。",
+      "whyItMatters": "帰省や観光の需要と、宿泊や移動にかかる家計負担の両方を見渡せる。",
+      "impact": "観光地や交通事業者にとっては、旅行者数と一人ひとりの支出の動きが異なる可能性がある。",
+      "caution": "アンケートなどに基づく旅行前の推計。実際の人数や支出は後日判明する。",
+      "references": [
+        {
+          "name": "JTB",
+          "url": "https://www.jtbcorp.jp/jp/newsroom/2026/12/03_jtb_2026-2027_New-year-holiday.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開調査の対象期間、人数と費用の見通しを確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        },
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552968.html",
+          "publishedAt": "2026-12-05T12:27:00+09:00",
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文をJTBの発表と突き合わせ、数値を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "kioxia-repurchase-ads",
+      "theme": "株式投資",
+      "title": "キオクシアが最大2.2兆円の自社株取得枠、米預託証券にも活用へ",
+      "summary": "キオクシアホールディングスは12月4日、自社株を最大4億株、総額2兆2000億円まで取得する枠を取締役会で決議した。取得予定期間は12月21日から2027年3月31日で、取得分の全部または一部を米国預託株式の売り出しに使う予定。",
+      "whyItMatters": "会社が株主還元と米国での証券発行をどのように進めるかを示す大規模な資本政策だ。",
+      "impact": "取得の進捗や、取得した株式が米国預託株式にどの程度使われるかが、流通株式への影響を読む材料になる。",
+      "caution": "金額と株数は上限。米国での売り出しの条件も今後の開示で確認が必要。",
+      "references": [
+        {
+          "name": "キオクシアホールディングス",
+          "url": "https://ssl4.eir-parts.net/doc/285A/tdnet/2926371/00.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "適時開示の金額、期間、米預託株式への利用計画を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-quarterly-filing-delay",
+      "theme": "株式投資",
+      "title": "NVIDIA、財務報告の管理に重大な不備を開示し四半期報告書を延期",
+      "summary": "NVIDIAは12月4日に米証券取引委員会へ提出した書類で、財務報告の内部統制に重大な不備が見つかり、10月25日までの四半期の正式な報告書の提出が遅れると知らせた。同社は従来公表した財務諸表にこの不備による誤りは生じていないと説明した。",
+      "whyItMatters": "AI半導体大手の決算を参照する投資家にとって、数字を裏づける社内の確認手続きも重要な情報になる。",
+      "impact": "正式な四半期報告書の提出と、管理体制の見直しに関する説明が次の確認点になる。",
+      "caution": "過去の財務諸表に誤りが生じていないという説明は会社による。",
+      "references": [
+        {
+          "name": "米証券取引委員会・NVIDIA提出書類",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "提出書類で延期理由と会社の財務諸表に関する説明を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "ichibanya-kkr-tender-plan",
+      "theme": "株式投資",
+      "title": "ココイチ運営会社にKKRが買収計画、ハウス食品は保有株を手放す方針",
+      "summary": "11月30日、KKR傘下の会社が壱番屋の完全子会社化を目指すと公表した。ハウス食品グループ本社は、公開買い付けが成立した後の手続きで保有株すべてを手放す契約を締結。公開買い付けは2027年1月下旬の開始を目指す。",
+      "whyItMatters": "全国に店舗を持つ外食チェーンの資本関係が変わりうるため、発表から1週間以内の重要案件として点検した。",
+      "impact": "取引が完了すれば壱番屋はハウス食品グループの連結対象から外れる。",
+      "caution": "公開買い付けは開始予定の段階で、取引は成立条件を伴う。",
+      "references": [
+        {
+          "name": "ハウス食品グループ本社",
+          "url": "https://elb.housefoods-group.com/newsrelease/pdf/261130_oshirase.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "開示本文で保有株の処理と公開買い付け成立の条件を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "hormuz-us-pilot-rescue",
+      "theme": "国際情勢",
+      "title": "ホルムズ海峡付近で米軍機墜落、パイロットは救助",
+      "summary": "12月4日、ホルムズ海峡付近で米軍のF-16戦闘機が墜落し、パイロットは救助されたとABCニュースとAxiosが報じた。米国とイランの交渉が停滞する中で起き、墜落の原因は確認されていない。",
+      "whyItMatters": "原油輸送の要所での軍事事案で、米イラン双方の今後の対応が航行の安全に関わる。",
+      "impact": "日本への影響を追う際は、タンカーの運航や原油の調達に具体的な変化が出るかが焦点になる。",
+      "caution": "墜落原因については当局の調査結果を待つ必要がある。",
+      "references": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?entryId=138511901&id=138525913",
+          "publishedAt": "2026-12-05T08:38:00-05:00",
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開速報で発生日、救助と原因の確認状況を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/world/2026/12/05",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開主要面の記事欄で同じ事案の発生と救助を照合。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "nuclear-ban-first-review",
+      "theme": "国際情勢",
+      "title": "核兵器禁止条約の初の再検討会議、AI利用への懸念を宣言に",
+      "summary": "核兵器禁止条約の初の再検討会議は現地時間12月4日、政治宣言を採択して閉幕した。宣言では核兵器とAIの組み合わせがもたらす危険に懸念を示し、兵器の使用に人間の関与を確保するよう促した。",
+      "whyItMatters": "条約参加国が核軍縮に加え、兵器の使用判断にAIが入る問題を国際会議の論点に据えた。",
+      "impact": "核保有国などに判断の仕組みや事故防止策について説明を求める外交上の材料になる。",
+      "caution": "会議の政治宣言によって核保有国の運用規則が自動的に変わるわけではない。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000552952.html",
+          "publishedAt": "2026-12-05T08:47:00+09:00",
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で採択、会議の閉幕、AIへの懸念を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/d3b6c35dd40218e99e65eb033b72aeb4",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開報道の範囲で宣言の趣旨を照合。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "minimax-m4-api",
+      "theme": "AI",
+      "title": "MiniMaxの新モデルM4、まず開発者向けAPIで提供",
+      "summary": "MiniMaxは12月3日から新モデルM4を開発者向けAPIで提供し、4日付の公式情報でも告知した。外部のアプリから呼び出して使える段階で、モデルを動かすための重みデータは後日公開する方針としている。",
+      "whyItMatters": "既存のAIに加えて、開発者がコード作成などで試せるモデルの選択肢が増えた。",
+      "impact": "導入を検討するチームはAPI利用料を確認し、自分たちの課題で精度や運用コストを比較できる。",
+      "caution": "重みの公開時期やライセンス、API以外での提供条件は別途確認が必要。",
+      "references": [
+        {
+          "name": "MiniMax投資家向け情報",
+          "url": "https://ir.minimax.io/news-events/new-releases",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公式の公開告知とモデル名を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        },
+        {
+          "name": "BetaNews",
+          "url": "https://betanews.com/article/minimax-m4-model-api-launch/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事でAPI先行と重みの後日公開方針を照合。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "openai-anthropic-cryptography",
+      "theme": "AI",
+      "title": "OpenAIとAnthropicが暗号の研究結果を共同公表、移行の加速を支持",
+      "summary": "OpenAIとAnthropicは12月5日、未公開のAIモデルの試験中に、それぞれが既存の暗号方式の基礎に弱点を見つけたと共同で公表した。両社によると、米国の標準機関が定める耐量子暗号の規格には今回の発見の影響はない。",
+      "whyItMatters": "AIの研究能力の向上に伴い、通信や業務データを守る暗号の見直しが現実の課題になっている。",
+      "impact": "サービス運営者にとって、利用中の事業者がどの時期に耐量子暗号へ移行するかが確認事項になる。",
+      "caution": "両社は今回の発見について、一般利用者に差し迫った脅威はないと説明している。",
+      "references": [
+        {
+          "name": "OpenAI・Anthropic共同声明",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "共同声明本文で影響範囲と移行方針を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        },
+        {
+          "name": "Cloudflare",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/?ref=adjacent.media",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開解説で耐量子暗号への影響に関する説明を照合。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt56-retirement-plan",
+      "theme": "AI",
+      "title": "ChatGPTなどのGPT-5.6、一部モデルを12月23日に提供終了へ",
+      "summary": "OpenAIは12月3日付の更新情報で、通常のChatGPTではGPT-5.6 Solを、ChatGPT WorkとCodexではSolとTerraを12月23日を目標に提供終了すると案内した。WorkとCodexではGPT-5.6 Lunaの提供を続ける。",
+      "whyItMatters": "モデルを指定している業務や開発の手順では、切り替え前に出力や動作を確認する時間が必要になる。",
+      "impact": "チームのテンプレートや作業手順で対象モデルを使っている場合は、別のモデルで同じ作業を試せる。",
+      "caution": "予定日で、Daybreak Blueや一部のデータ所在地設定には例外がある。",
+      "references": [
+        {
+          "name": "OpenAI・ChatGPTリリースノート",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "12月3日欄で予定日、提供場所ごとの対象と例外を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "critics-choice-japanese-films",
+      "theme": "芸能ニュース",
+      "title": "米批評家賞で『ゴジラ-0.0』と濱口竜介監督作品が候補に",
+      "summary": "クリティクス・チョイス協会は現地時間12月4日に次回の映画・テレビ賞の候補を発表した。山崎貴監督の『ゴジラ-0.0』は視覚効果や作曲など4部門、濱口竜介監督の『急に具合が悪くなる』も3部門で候補に入った。",
+      "whyItMatters": "日本の映画制作陣が、海外の批評家による賞で複数の技術・作品部門から注目を集めた。",
+      "impact": "作品の海外展開や、今後の映画賞での評価を追う手がかりになる。",
+      "caution": "今回は候補発表。授賞式は米現地時間2027年1月3日の予定。",
+      "references": [
+        {
+          "name": "クリティクス・チョイス協会",
+          "url": "https://www.criticschoice.com/nominations-announced-for-the-32nd-annual-critics-choice-awards-hosted-by-janelle-james/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公式候補一覧でゴジラ作品の各部門と授賞式日程を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        },
+        {
+          "name": "シネマトゥデイ",
+          "url": "https://www.cinematoday.jp/news/N0158378?g_clk=trend_pages",
+          "publishedAt": "2026-12-05T13:57:00+09:00",
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開記事で国内作品の候補部門数を照合。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "zenketsu-films-dates",
+      "theme": "芸能ニュース",
+      "title": "『全領域異常解決室』映画2作、来春の公開日が決定",
+      "summary": "12月5日、藤原竜也と広瀬アリスが出演するドラマ『全領域異常解決室』の劇場版2作の公開日が発表された。第1作は2027年4月23日、第2作は5月21日。ドラマの最終回から2年後が舞台になる。",
+      "whyItMatters": "連続ドラマから続く企画の公開順と、各作品を見られる時期が具体化した。",
+      "impact": "視聴者は春の上映予定を立てやすくなり、今後は各劇場の上映情報を確認できる。",
+      "caution": "公開日は発表時点の予定。上映館や上映回は劇場ごとに異なる。",
+      "references": [
+        {
+          "name": "シネマトゥデイ",
+          "url": "https://www.cinematoday.jp/news/N0158366",
+          "publishedAt": "2026-12-05T08:00:00+09:00",
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で2作の日程とドラマからの時系列を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        },
+        {
+          "name": "映画.com",
+          "url": "https://eiga.com/news/20261205/4/",
+          "publishedAt": "2026-12-05T08:00:00+09:00",
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で公開順と出演者を照合。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "vivant-theatrical-opening",
+      "theme": "芸能ニュース",
+      "title": "堺雅人主演の映画『VIVANT』、全国で上映開始",
+      "summary": "TBSの日曜劇場から生まれた映画『VIVANT』が12月4日に全国公開された。主演はテレビ版に続き堺雅人。TBSはドラマの映像を再編集した企画ではなく、新たに制作した映画として案内している。",
+      "whyItMatters": "テレビで広く話題になったシリーズを劇場で見られる段階に進んだ。",
+      "impact": "ドラマを見ていた人は、東宝や各劇場の作品情報で近隣の上映を確認できる。",
+      "caution": "上映館や上映時刻は地域で異なる。興行成績は公開後の集計を待つ。",
+      "references": [
+        {
+          "name": "TBSテレビ",
+          "url": "https://www.tbs.co.jp/VIVANT_tbs/news/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "番組の公開案内で全国公開日と新作映画であることを確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        },
+        {
+          "name": "東宝",
+          "url": "https://www.toho.co.jp/movie/lineup/?modal_open=tinmoku-parade",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ラインナップで劇場公開日を照合。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    },
+    {
+      "id": "fujian-tunnel-fire",
+      "theme": "国際情勢",
+      "title": "中国・福建省の高速道路トンネル火災、死者26人に",
+      "summary": "中国福建省の高速道路トンネルで12月5日未明にかけて大型車が燃え、地元当局によると死者は26人に増えた。新華社とAP通信はトンネル内に煙が広がり、車や人が閉じ込められたと報じた。",
+      "whyItMatters": "高速道路のトンネル内で多数の犠牲者が出た事故で、避難と救助の経緯が今後の検証対象になる。",
+      "impact": "火災の原因や現場の対応が解明されれば、同様の道路施設の防災対策を検討する材料になる。",
+      "caution": "死者数は12月5日の当局発表に基づく。出火の詳しい経緯は調査を待つ。",
+      "references": [
+        {
+          "name": "新華社（NAMPA掲載）",
+          "url": "https://www.nampa.org/text/23082859",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開配信文で当局発表の死者数と発生場所を確認。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/087df308d73958ecebf6ac71479e2f51",
+          "publishedAt": null,
+          "accessedAt": "2026-12-05T23:00:19Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開報道で死者数とトンネル内の状況を照合。 日付・数値などの事実のみを使用し、本文表現・画像の転載は行っていません。"
+        }
+      ]
+    }
+  ]
+}
