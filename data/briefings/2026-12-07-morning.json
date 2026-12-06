@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "id": "2026-12-07-morning",
+  "issueDate": "2026-12-07",
+  "cutoffAt": "2026-12-06T23:01:35Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "hormuz-f16-centcom-finding",
+      "theme": "国際情勢",
+      "title": "米軍機墜落、米中央軍が別の米軍機の誤認を公表",
+      "summary": "米中央軍は現地時間12月6日、4日にホルムズ海峡付近で米軍のF-16が墜落した事案について、別の米軍機が誤って標的としたと明らかにした。救助された操縦士の容体は良好だという。",
+      "whyItMatters": "前便の救助報道以降、墜落に至った経緯について米軍が初めて説明した。",
+      "impact": "原油輸送の要所で米軍が活動を続けるなか、調査結果と当局の再発防止策が焦点となる。",
+      "caution": "米軍は調査を継続している。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/e422e4a81b3ca927623fa991d94f8b6c",
+          "publishedAt": "2026-12-06T20:44:15Z",
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で米中央軍の説明と調査状況を確認。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/?intcid=CNR-01-0623",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で発表の要点を照合。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "fukuoka-rain-marathon-cancellation",
+      "theme": "日本経済",
+      "title": "福岡国際マラソン、大雨と道路冠水で当日中止",
+      "summary": "12月6日の福岡国際マラソンは、大雨の影響で開催当日に中止された。大会事務局は、コースや周辺の道路が冠水し、交通機関の乱れで大会スタッフの配置にも支障が出たと説明した。",
+      "whyItMatters": "大雨が道路や公共交通に影響し、大規模イベントの運営にも波及した。",
+      "impact": "参加者や観戦客は予定変更を迫られ、地域の交通や観光にも影響が及んだ。",
+      "caution": "大会の中止理由と、地域ごとの現在の交通状況は別途確認が必要。",
+      "references": [
+        {
+          "name": "福岡国際マラソン大会事務局",
+          "url": "https://www.fukuoka-international-marathon.jp/?p=4593",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で中止理由を確認。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        },
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/sports/athletics/news/202612060001457.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で得た公開報道で主催者の説明を照合。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-japan-defense-spending-forum",
+      "theme": "国際情勢",
+      "title": "米国防長官、日本の防衛費の積み増しを求める",
+      "summary": "ヘグセス米国防長官は現地時間12月5日、カリフォルニア州での講演で、日本に防衛支出のさらなる拡大を期待する考えを示した。米国防当局の幹部が日本を訪問して協議する予定も報じられた。",
+      "whyItMatters": "日本の予算編成が進む時期に、同盟国の負担について米側が公の場で立場を示した。",
+      "impact": "今後の日米協議と日本政府の予算案で、日本側が要請をどう扱うかを確認できる。",
+      "caution": "米側の要請であり、日本政府の予算額や財源が決まった段階ではない。",
+      "references": [
+        {
+          "name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/politics/us-hegseth-japan-defense-spending/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "公開表示範囲で発言と訪日の予定を確認。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        },
+        {
+          "name": "時事通信（nippon.com掲載）",
+          "url": "https://www.nippon.com/en/articles/-/58467",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で講演での要請を照合。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "maebashi-bear-capture-safety",
+      "theme": "日本政治",
+      "title": "前橋のクマ対応で2人けが、市長が謝罪",
+      "summary": "前橋市で捕獲用のわなを抜けたクマに襲われ、2人がけがをした事故を受け、12月6日に市長が謝罪した。市は翌7日の市立学校・園について、通常どおり授業を行うと案内した。",
+      "whyItMatters": "住宅地に近い場所での捕獲をめぐり、現場の安全確保と住民への連絡が問われている。",
+      "impact": "近隣の住民や通学する人は、学校の案内に加えて市の出没情報を確認できる。",
+      "caution": "対応の検証結果や具体的な変更は今後の市の発表を確認したい。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_society/articles/000553208.html",
+          "publishedAt": "2026-12-06T23:50:00+09:00",
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "公開ニュースで事故と謝罪を確認。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        },
+        {
+          "name": "前橋市",
+          "url": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/gakkokyoiku/oshirase/51964.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "市の公開案内の検索取得範囲で学校運営を照合。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "vivant-opening-day-tickets",
+      "theme": "芸能ニュース",
+      "title": "映画『VIVANT』、初日分のチケット売上が17億円に",
+      "summary": "12月4日公開の映画『VIVANT』について、配給の東宝は公開当日、初日分のチケット売上が17億円、動員が100万人に達したと明らかにした。公開後の反響を示す数字として、興行通信社は初日興収が国内歴代1位だったとしている。",
+      "whyItMatters": "テレビドラマを劇場向け新作に展開した際の、観客の反応を測る材料になる。",
+      "impact": "劇場によって販売状況が異なり、鑑賞予定の人は上映回ごとの空席を確認できる。",
+      "caution": "公表時点の初日分の数字。週末3日間の確定興収とは集計範囲が異なる。",
+      "references": [
+        {
+          "name": "MANTANWEB",
+          "url": "https://mantan-web.jp/article/20261204dog00m200067000a.html",
+          "publishedAt": "2026-12-04T16:46:00+09:00",
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で東宝調べの初日分の興収と動員を確認。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "google-medgemma-two",
+      "theme": "AI",
+      "title": "Googleが医療AI研究向けのMedGemma 2を発表",
+      "summary": "Googleは12月3日、医療分野のAI開発や研究に向けたモデルMedGemma 2を発表した。モデルの重みを公開する方式で、開発者や研究者が用途に合わせて評価するための選択肢が増えた。",
+      "whyItMatters": "個別の医療データや業務条件に合わせ、研究者がモデルの出力を検証できる。",
+      "impact": "開発チームは公開モデルを候補に加え、導入前に対象データで精度や制約を調べられる。",
+      "caution": "患者の診断に利用できることを保証する発表ではない。実際の用途に応じた検証が必要。",
+      "references": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表で公開日、モデル名と用途を確認。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-congress-iran-spending-debate",
+      "theme": "国際情勢",
+      "title": "米議会の民主党、予算審議で対イラン戦争への制約を模索",
+      "summary": "AP通信は12月6日、米議会の民主党議員らが、政府機関の閉鎖を避けるための予算審議を機に、トランプ政権の対イラン戦争を制約する手段を探っていると報じた。軍事行動を巡る大統領と議会の権限が争点になっている。",
+      "whyItMatters": "政府の資金を手当てする審議に、戦争の継続をどこまで議会が制約できるかという争いが重なった。",
+      "impact": "予算協議の結果は米政府機関の運営と、対イラン政策の議会による監督に関わる。",
+      "caution": "民主党側が選択肢を検討している段階。予算成立や戦争権限の変更は未確定。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/eeccad52e4d6cdebb884339ee8b438ba",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開配信文から予算協議と民主党側の動きを確認。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "109-cinemas-closure-extension",
+      "theme": "日本経済",
+      "title": "109シネマズ、全館休館を12月9日まで延長",
+      "summary": "東急レクリエーションは12月5日、109シネマズ全館を12月8日と9日も休館すると発表した。不正アクセス後の調査で新たな情報漏えいの可能性が分かり、安全確認と復旧に時間がかかると説明している。",
+      "whyItMatters": "従来案内されていた7日の休館に続き、全国の上映とチケット販売への影響が広がった。",
+      "impact": "8、9日に予定していた12月10日以降の回のチケット発売も見合わせとなる。",
+      "caution": "12月10日以降の営業・販売は会社が方針を決め次第案内する。",
+      "references": [
+        {
+          "name": "東急レクリエーション",
+          "url": "https://www.tokyu-rec.co.jp/news/6106/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06T23:01:35Z",
+          "usage": "facts-only",
+          "reviewNote": "公開告知で追加の休館日と販売停止の範囲を確認。 確認した事実のみに基づき、見出し・本文表現・画像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
