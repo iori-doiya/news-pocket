@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "id": "2026-12-08-morning",
+  "issueDate": "2026-12-08",
+  "cutoffAt": "2026-12-07T22:59:50Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "tax-cut-forex-account-diet",
+      "theme": "日本政治",
+      "title": "食料品減税の財源に外為特会の剰余金案、高市首相が答弁",
+      "summary": "高市首相は12月7日の参院特別委員会で、食料品の消費税減税の財源候補として、為替介入などに使う資金を管理する外国為替資金特別会計の剰余金を挙げた。2〜3年に限り、その全額を一般会計に入れる案を示した。",
+      "whyItMatters": "減税の負担をどう賄うかについて、首相が財源候補を具体的に示した。",
+      "impact": "剰余金を充てられる額や期間によって、ほかに必要になる財源が変わってくる。",
+      "caution": "国会答弁で示した案の段階。予算や恒久財源は確定していない。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000553346.html",
+          "publishedAt": "2026-12-07T16:49:00+09:00",
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で参院答弁と期間を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        },
+        {
+          "name": "時事通信（mixi掲載）",
+          "url": "https://news.mixi.jp/view_news.pl?id=9058133&media_id=4",
+          "publishedAt": null,
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で答弁の論点を照合。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "israel-eisenkot-government-formation",
+      "theme": "国際情勢",
+      "title": "イスラエル野党のアイゼンコット氏が組閣合意を報告、議会信任が次の焦点",
+      "summary": "イスラエルでガディ・アイゼンコット氏は12月7日、連立交渉をまとめたと大統領に報告した。議会で信任を得れば、2022年から続くネタニヤフ政権は交代する。",
+      "whyItMatters": "イランとの戦闘やガザを巡る政策を担う政権が変わる可能性が高まった。",
+      "impact": "連立に加わらない政党からどこまで支持を得られるかが、新政権の発足と運営を左右する。",
+      "caution": "信任投票前の段階で、政策変更の内容も確定していない。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/900206149.html",
+          "publishedAt": "2026-12-08T00:26:00+09:00",
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で組閣手続きと信任の条件を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/israels-netanyahu-closer-losing-power-rival-eisenkot-still-faces-hurdles-2026-12-07/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で政権交代に残る手続きの論点を照合。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "fukuoka-concrete-public-works",
+      "theme": "日本経済",
+      "title": "福岡市の発注工事13件で規格外の生コンを使用、市が強度確認",
+      "summary": "福岡市は12月7日、日本産業規格に適合しない麻生コンクリート工業の生コンクリートが、市発注の13件に使われたと発表した。学校の校舎増築も含まれ、市は強度の基準を満たしていると説明した。",
+      "whyItMatters": "建設資材の品質管理の問題が、学校や公共施設の発注・検査にも及んだ。",
+      "impact": "施設を利用する人にとっては、強度検査に続き、耐久性の確認や対象工事の公表が焦点となる。",
+      "caution": "現時点の安全性は市の説明に基づく。",
+      "references": [
+        {
+          "name": "福岡県",
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/kenchikushidou20261207.html",
+          "publishedAt": "2026-12-07T15:00:00+09:00",
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "県の公開資料で県内の調査を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        },
+        {
+          "name": "FNN",
+          "url": "https://www.fnn.jp/articles/-/1166499",
+          "publishedAt": "2026-12-07T15:20:00+09:00",
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で福岡市の件数と説明を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "tesla-spacex-merger-talks-ended",
+      "theme": "株式投資",
+      "title": "テスラとスペースX、合併協議を打ち切り",
+      "summary": "テスラとスペースXは現地時間12月7日、条件で合意に至らず、合併協議を終えたことを明らかにした。企業価値の評価が折り合わなかったとロイターは報じた。",
+      "whyItMatters": "大型の企業再編につながり得た交渉が終了し、両社の経営を巡る前提が変わった。",
+      "impact": "株主が今後の事業や資本政策を評価する際、今回の合併を前提にする必要はなくなった。",
+      "caution": "評価を巡る詳細は報道に基づく。今後の別個の取引については今回の発表の範囲外。",
+      "references": [
+        {
+          "name": "Teslaの提出書類",
+          "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026077532/tsla-20261207-gen.pdf#page=3",
+          "publishedAt": null,
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開開示の検索取得範囲で協議終了を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で評価条件の論点を照合。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "ai-interoperable-context-pledge",
+      "theme": "AI",
+      "title": "OpenAI、NVIDIAなどがAIエージェント間の互換性向上で共同声明",
+      "summary": "12月7日、OpenAI、NVIDIA、Microsoft、Notionなどは、異なるAIエージェントで作業上の指示や拡張機能を使い回しやすくするため、共通規格への対応を広げる方針を公表した。既存規格を活用し、必要な規格は共同で整える。",
+      "whyItMatters": "AIを切り替えるたびに手順や連携を作り直す負担を減らすことを目指す取り組みだ。",
+      "impact": "企業や開発者が複数のAIを併用する際、どの設定や機能を持ち運べるかが選定の材料になる。",
+      "caution": "共同方針の発表。利用できる製品や機能、時期は個別発表で確認が必要。",
+      "references": [
+        {
+          "name": "Interoperable Context共同声明",
+          "url": "https://interoperable-context.org/letter",
+          "publishedAt": null,
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開声明で参加企業と規格の方針を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "publishedAt": "2026-12-07T13:26:12-05:00",
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で想定用途と発表日を照合。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "vivant-opening-weekend-official",
+      "theme": "芸能ニュース",
+      "title": "映画『VIVANT』、公開3日間で興収58億円を突破",
+      "summary": "東宝は12月7日、映画『VIVANT』が4〜6日の3日間で観客動員358万人、興行収入58億円を超えたと公表した。公式集計では初日も約19億円で、前便で触れた公開当日の途中集計約17億円から増えた。",
+      "whyItMatters": "公開初日の速報に続いて最初の週末全体の数字が出て、観客の反応の規模が分かった。",
+      "impact": "興行通信社の集計では、日本で公開された映画の初日と公開3日間の興収でそれぞれ最高を記録した。",
+      "caution": "ここでの記録は初日と公開3日間の区切り。累計興収の歴代順位とは別。",
+      "references": [
+        {
+          "name": "映画『VIVANT』公式サイト",
+          "url": "https://vivant.toho-movie.jp/news.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "12月7日付の公開発表で初日と3日間の数字を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        },
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/entertainment/news/202612070000393.html",
+          "publishedAt": "2026-12-07T12:10:00+09:00",
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で公式集計と対象期間を照合。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "golden-globes-hamaguchi-godzilla",
+      "theme": "芸能ニュース",
+      "title": "濱口竜介監督作品がゴールデングローブ賞5部門の候補に",
+      "summary": "第84回ゴールデングローブ賞の候補が米現地時間12月7日に発表された。濱口竜介監督の『急に具合が悪くなる』はドラマ映画作品賞、非英語映画賞、脚本賞など5部門に入り、『ゴジラ-0.0』も興行成績を評価する部門で候補になった。",
+      "whyItMatters": "両作品が先に候補入りした米批評家協会賞に続き、別の主要映画賞でも評価された。",
+      "impact": "作品や演技が評価された部門を通じて、日本の監督作品の海外での反響が分かる。",
+      "caution": "候補発表の段階で、受賞は授賞式で決まる。",
+      "references": [
+        {
+          "name": "Golden Globes",
+          "url": "https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "主催者発表で候補一覧を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        },
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000553463.html",
+          "publishedAt": "2026-12-08T07:14:00+09:00",
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で日本関連作品の候補部門を照合。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "japan-october-coincident-index",
+      "theme": "日本経済",
+      "title": "10月の景気一致指数が119.2に上昇、内閣府は判断を維持",
+      "summary": "内閣府が12月7日に発表した10月の速報で、生産や雇用などから景気の現状を示す一致指数は119.2となった。前月比0.4ポイント上昇で、上昇は2カ月続いた。基調判断は改善を維持した。",
+      "whyItMatters": "景気の現状を複数の統計で捉える指標で、単月の動きと数カ月の流れを比較できる。",
+      "impact": "企業の生産計画や雇用環境を考える材料になる一方、直近3カ月の平均は前月を下回った。",
+      "caution": "10月分の速報で、今後改定されることがある。",
+      "references": [
+        {
+          "name": "内閣府",
+          "url": "https://www.esri.cao.go.jp/jp/stat/di/202610psummary.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "速報資料で指数、前月差、移動平均と基調判断を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec7-close",
+      "theme": "株式投資",
+      "title": "日経平均は321円安、終値で2営業日続けて6万円割れ",
+      "summary": "12月7日の東京株式市場で日経平均株価は5万9623円36銭で取引を終えた。前週末から321円37銭、率にして0.54％の下落で、終値が6万円を下回るのは2営業日連続。",
+      "whyItMatters": "朝方は6万円台に戻る場面があったものの、終値では前週末より値を下げた。",
+      "impact": "指数に連動する投資信託などでは、この日の値動きが評価額に反映される。",
+      "caution": "日経平均は225銘柄の指数で、日本の全上場株の値動きを示すものではない。",
+      "references": [
+        {
+          "name": "StockWeather",
+          "url": "https://finance.stockweather.co.jp/contents/marketdetail.aspx?cntcode=JP&contents=2&exctype=02&ptype=D&skubun=0&stkcode=54",
+          "publishedAt": null,
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開時系列で始値と終値を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        },
+        {
+          "name": "読売新聞（ライブドア掲載）",
+          "url": "https://news.livedoor.com/article/detail/33000071/",
+          "publishedAt": "2026-12-07T15:41:00+09:00",
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で終値と前日差を照合。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-dec7-close",
+      "theme": "株式投資",
+      "title": "米主要3指数が下落、ナスダック総合は1.5％安",
+      "summary": "現地時間12月7日の米株式市場ではS&P500が7222.54で引け、前営業日比約1％下落した。ダウ工業株30種平均は0.7％安、ナスダック総合指数は1.5％安だった。",
+      "whyItMatters": "大型テクノロジー株が重しとなり、ナスダックの下落率が主要3指数の中で最も大きかった。",
+      "impact": "米株指数に連動する投資信託でも、構成銘柄や為替によって円建ての値動きは異なる。",
+      "caution": "数字は12月7日の現地終値。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b",
+          "publishedAt": "2026-12-07T21:26:55Z",
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で各指数の終値と騰落率を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "icc-us-sanctions-dialogue",
+      "theme": "国際情勢",
+      "title": "ICC締約国、米制裁の撤回を求める対話グループの設置を決議",
+      "summary": "国際刑事裁判所（ICC）の締約国会議は12月7日、裁判所や幹部に対する米政権の制裁について、撤回を求めて対話するグループの設置を決議した。会議では翌年の予算も採択された。",
+      "whyItMatters": "銀行が取引を見合わせるなど裁判所の運営にも影響が出ており、締約国が共同で対応する。",
+      "impact": "日本などは裁判所の資金繰りを支えるため、翌年分の分担金を前払いする方針を示した。",
+      "caution": "締約国側の決議で、米国の制裁撤回は決まっていない。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000553466.html",
+          "publishedAt": "2026-12-08T03:24:00+09:00",
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で決議・予算と日本の対応を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        },
+        {
+          "name": "国際刑事裁判所",
+          "url": "https://www.icc-cpi.int/news/assembly-states-parties-concludes-its-twenty-fifth-session",
+          "publishedAt": null,
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開会議資料の検索取得範囲で会期の終了を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "line-agent-i-group-chat",
+      "theme": "AI",
+      "title": "LINEのトーク内でAgent iを呼び出せる新機能が提供開始",
+      "summary": "LINEヤフーは12月7日、LINEのトークルームでAIのAgent iを呼び出す「お願い」機能を提供し始めた。AIが直近の会話を踏まえて回答や提案を出し、その結果をルーム内で参加者と共有できる。",
+      "whyItMatters": "複数人で予定を決める際、別の画面で調べてから結果を貼り付ける手間を減らせる。",
+      "impact": "旅行先や集合場所を相談している途中で、参加者が同じ提案を見ながら検討できる。",
+      "caution": "AIの回答に含まれる営業時間や料金などは、必要に応じて公式情報で確かめたい。",
+      "references": [
+        {
+          "name": "LINEヤフー",
+          "url": "https://www.lycorp.co.jp/ja/news/release/021041/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-07T22:59:50Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表の検索取得範囲で開始日、利用場所と回答の共有範囲を確認。 必要な事実のみを使い、見出し・本文表現・画像の転載なし。"
+        }
+      ]
+    }
+  ]
+}
