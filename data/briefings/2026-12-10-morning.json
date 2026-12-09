@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "id": "2026-12-10-morning",
+  "issueDate": "2026-12-10",
+  "cutoffAt": "2026-12-09T23:07:30Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "jal-ana-airport-system-recovery",
+      "theme": "日本経済",
+      "title": "JAL・ANAの空港システムが復旧、JALは国内線116便欠航",
+      "summary": "12月9日、JALとANAで空港の搭乗手続きなどに使うシステムに障害が発生した。システムは同日に復旧したが、JALでは国内線116便が欠航し、1万4000人を超える利用客に影響した。",
+      "whyItMatters": "複数の航空会社が使う空港のシステムに不具合が起き、全国の移動に影響が広がった。",
+      "impact": "搭乗予定の人にとって、システムの復旧後も個別便の運航状況が確認事項になる。",
+      "caution": "116便はJALの集計。ANAなどを含む合計とは異なる。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_society/articles/900206254.html",
+          "publishedAt": "2026-12-10T07:15:00+09:00",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で欠航便数と影響人数を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/09/news078.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で両社の復旧と欠航便数を照合。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "fed-december-rate-increase",
+      "theme": "国際情勢",
+      "title": "FRBが0.25ポイント利上げ、政策金利は4〜4.25％に",
+      "summary": "米連邦準備制度理事会（FRB）は現地時間12月9日、政策金利の誘導目標を0.25ポイント引き上げ、4.00〜4.25％とした。声明ではインフレ率がなお高く、物価を2％目標に戻すための措置と説明した。",
+      "whyItMatters": "米国の金融政策が、物価上昇を抑える方向に一段と引き締められた。",
+      "impact": "日米の金利差や為替を通じて、日本の輸入価格や外貨建て資産の評価にも波及し得る。",
+      "caution": "今後の金利の見通しは次回以降の決定を約束するものではない。",
+      "references": [
+        {
+          "name": "FRB",
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf#page=1",
+          "publishedAt": "2026-12-09T14:00:00-05:00",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "取得した公式声明で決定幅と目標レンジを確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        },
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000554016.html",
+          "publishedAt": "2026-12-10T07:08:00+09:00",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で利上げと判断の背景を照合。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "food-tax-bill-opposition-vote-policy",
+      "theme": "日本政治",
+      "title": "参院野党5党、食料品の消費減税法案に反対する方針を確認",
+      "summary": "立憲民主党など参院の野党5党は12月9日、政府・与党が今国会での成立を目指す消費減税法案について、否決を目指す方針で一致した。特別委員会で否決された場合に、与党が同日の本会議で採決する進め方も認めない構え。",
+      "whyItMatters": "財源などを巡る審議に加え、政府案を会期内に採決できるかが争点になった。",
+      "impact": "食料品の税率がいつ変わるかは、今後の採決と法案の成否次第となる。",
+      "caution": "野党の方針確認の段階。採決結果や会期延長は確定していない。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000553857.html",
+          "publishedAt": "2026-12-09T13:54:00+09:00",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で与野党の方針と採決段階を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        },
+        {
+          "name": "埼玉新聞",
+          "url": "https://www.saitama-np.co.jp/articles/226971/postDetail",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で野党側の方針を照合。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-house-stopgap-march-passage",
+      "theme": "国際情勢",
+      "title": "米下院がつなぎ予算案を可決、政府閉鎖回避は上院審議へ",
+      "summary": "米下院は現地時間12月9日、連邦政府の大半の資金を2027年3月19日まで手当てする法案を可決した。上院では別の政策も含む案が協議されている。",
+      "whyItMatters": "前便で伝えた採決準備から下院通過へ進んだ。政府機関の業務を継続するには期限前の成立が必要になる。",
+      "impact": "予算が成立するかどうかは、連邦職員や行政サービスを利用する人に影響する。",
+      "caution": "下院可決の段階。上院の対応を経る必要がある。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/5d2a74b96dc631f635f292c504b1c45b",
+          "publishedAt": "2026-12-09T17:29:56Z",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で下院通過と資金延長期限を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で上院の協議状況を照合。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "hokkaido-reporter-moscow-detention-extension",
+      "theme": "国際情勢",
+      "title": "モスクワの裁判所、北海道新聞記者の勾留を3月13日まで延長",
+      "summary": "ロシアで拘束されている北海道新聞の記者について、モスクワの裁判所は現地時間12月9日、勾留期限を2027年3月13日まで延長することを決めた。記者は容疑を否定していると報じられている。",
+      "whyItMatters": "日本の報道機関の記者に対する身柄拘束が長期化し、司法手続きと取材の自由が問題になっている。",
+      "impact": "記者への領事支援や今後の審理が引き続き焦点になる。",
+      "caution": "勾留延長の判断であり、有罪を認定したものではない。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000554018.html",
+          "publishedAt": "2026-12-10T04:03:00+09:00",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で裁判所の決定と延長後の日付を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        },
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/general/news/202612100000007.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で勾留延長と記者の立場を照合。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-business-agent-expansion",
+      "theme": "AI",
+      "title": "Googleが企業向けGeminiエージェントを世界展開、専門機能も試験提供",
+      "summary": "Googleは12月9日、企業向けGeminiエージェントをウェブとモバイルで世界に広げると発表した。業務に合わせて使う専門エージェントの「minis」もプレビューで提供する。",
+      "whyItMatters": "企業が社内の情報を使い、文書作成など複数の作業をAIに頼める範囲が広がる。",
+      "impact": "導入企業は、作業ごとの利用権限や社内データとの連携条件を確認できる。",
+      "caution": "企業向けの展開。minisは試験提供で、利用条件は契約や管理者設定による。",
+      "references": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表で対象環境とminisの提供段階を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で展開と新機能を照合。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-health-us-lab-results",
+      "theme": "AI",
+      "title": "米国のChatGPTで検査結果の連携と受診先の検索が順次開始",
+      "summary": "OpenAIは12月9日、米国向けのChatGPTで、LabcorpとQuest Diagnosticsの検査結果をHealthに連携できると案内した。提携先の受診・検査予約の空きも検索できる。対象は米国のFree、Go、Plus、Proで、順次提供する。",
+      "whyItMatters": "検査結果の変化を振り返り、受診時に確認したい質問を整理する用途が広がる。",
+      "impact": "対象者は検索結果から提携先の予約ページに進める。",
+      "caution": "予約は提携先のサイトで行う。発表された対象地域は米国。",
+      "references": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "12月9日欄で対象事業者、プラン、地域を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-december-security-updates",
+      "theme": "日本経済",
+      "title": "IPAがMicrosoft製品の12月修正を案内、悪用確認済みの問題に早期対応を",
+      "summary": "IPAは12月9日、Microsoft製品のセキュリティ更新を案内した。Microsoftによると、今回の対象のうちAzure API ManagementとExchange Serverに関する2件で悪用が確認されている。",
+      "whyItMatters": "業務システムやメールサーバーにも関わる更新で、組織側の早期対応が求められる。",
+      "impact": "更新を管理する組織は、使用製品の対象範囲を確認して修正版の適用を進められる。",
+      "caution": "製品ごとに適用方法が異なる。IPAとメーカーの更新案内を参照したい。",
+      "references": [
+        {
+          "name": "IPA",
+          "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開注意情報で公表日、悪用確認の範囲と更新案内を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "109-cinemas-staged-reopening",
+      "theme": "日本経済",
+      "title": "109シネマズ、10日に窓口販売を再開し11日から上映へ",
+      "summary": "東急レクリエーションは12月9日、不正アクセスの影響で休館していた109シネマズの段階的な営業再開を発表した。10日は主に窓口と券売機での販売を行い、通常の上映は11日から再開する。",
+      "whyItMatters": "前便で伝えた休館延長から進展し、鑑賞できる日と当面の購入方法が示された。",
+      "impact": "11〜13日の上映回は原則、10日と各上映日の当日に劇場で購入できる。",
+      "caution": "オンライン販売の再開日は未定。一部作品には販売方法の例外がある。",
+      "references": [
+        {
+          "name": "東急レクリエーション",
+          "url": "https://www.tokyu-rec.co.jp/news/6125/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開告知で再開順序と販売条件を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        },
+        {
+          "name": "Impress Watch",
+          "url": "https://www.watch.impress.co.jp/docs/news/2163334.html",
+          "publishedAt": "2026-12-09T18:16:00+09:00",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で上映とオンライン販売の扱いを照合。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec9-close",
+      "theme": "株式投資",
+      "title": "日経平均が657円下落、終値は再び6万円を下回る",
+      "summary": "12月9日の東京市場で日経平均は前日比657円34銭安の5万9354円99銭で取引を終えた。下落率は1.10％で、半導体関連株の一角が軟調だった。",
+      "whyItMatters": "前日に回復した6万円台を維持できず、指数の変動幅が大きかった。",
+      "impact": "日経平均に連動する商品には指数の下落が反映されるが、銘柄構成の異なる指数の動きは異なる。",
+      "caution": "12月9日の終値に基づく。",
+      "references": [
+        {
+          "name": "NIKKEI LAB",
+          "url": "https://note.com/nikkei_lab/n/n619b24a90da1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "指数運営元の公開日報で終値を照合。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        },
+        {
+          "name": "株探",
+          "url": "https://s.kabutan.jp/news/n202612091115/",
+          "publishedAt": "2026-12-09T18:13:00+09:00",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で前日差と市場の動きを確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "anycolor-fy2027-outlook-revised",
+      "theme": "株式投資",
+      "title": "ANYCOLORが通期経常益の見通しを230億円に引き上げ",
+      "summary": "ANYCOLORは12月9日、2027年4月期の通期経常利益予想を従来の180〜200億円から230億円に引き上げた。年配当の見通しも1株62円から80円に変更した。",
+      "whyItMatters": "中間決算に合わせ、利益と株主還元の会社計画がそろって更新された。",
+      "impact": "決算を読む際は、コマースやイベントなどの事業実績が今後の通期計画にどう結びつくかが焦点となる。",
+      "caution": "利益と配当はいずれも会社予想で、実績ではない。",
+      "references": [
+        {
+          "name": "ANYCOLOR決算短信（株探掲載）",
+          "url": "https://tdnet-pdf.kabutan.jp/20261209/140120261209593705.pdf#page=5",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開開示の取得範囲で修正の理由を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        },
+        {
+          "name": "株探",
+          "url": "https://s.kabutan.jp/news/k202612090008/",
+          "publishedAt": "2026-12-09T15:30:00+09:00",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で利益と配当の修正額を照合。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-dec9-close",
+      "theme": "株式投資",
+      "title": "FRBの利上げ後に米株が上下、S&P500はほぼ横ばい",
+      "summary": "現地時間12月9日の米株式市場で、S&P500は利上げ発表後に一時1.4％下落した後、前日比ほぼ横ばいで終了した。ダウ平均もほぼ横ばい、ナスダック総合は0.2％高だった。",
+      "whyItMatters": "終値の変化は小さかった一方、金融政策の発表を挟んで日中の売買は大きく振れた。",
+      "impact": "米株に連動する投資信託の円建て評価には、株価に加えて為替も影響する。",
+      "caution": "騰落率は9日の現地取引に基づく。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca",
+          "publishedAt": "2026-12-09T21:19:12Z",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で日中の下落幅と各指数の終値を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "abema-mattan-okada-kudo",
+      "theme": "芸能ニュース",
+      "title": "岡田将生主演、宮藤官九郎が脚本・監督の『末端』を発表",
+      "summary": "12月9日、ABEMAの開局10周年記念ドラマ『末端』の制作発表が行われた。岡田将生が大衆演劇の座長を演じ、宮藤官九郎が脚本・監督を担当する。2027年春に配信予定。",
+      "whyItMatters": "岡田と宮藤が主演と監督として初めて組む連続ドラマの内容が公表された。",
+      "impact": "配信作品のため、視聴者はABEMAで公開日などの続報を確認できる。",
+      "caution": "正確な配信開始日は発表時点で未確認。",
+      "references": [
+        {
+          "name": "ORICON NEWS",
+          "url": "https://www.oricon.co.jp/news/2498371/full/",
+          "publishedAt": "2026-12-09T12:10:00+09:00",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で制作発表と役柄を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        },
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_geinou/articles/000554026.html",
+          "publishedAt": "2026-12-10T05:00:00+09:00",
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で主演と作品の概要を照合。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "fns-2026-second-night",
+      "theme": "芸能ニュース",
+      "title": "FNS歌謡祭の第2夜が放送、出演者と歌唱曲を当日発表",
+      "summary": "フジテレビは12月9日に「2026 FNS歌謡祭」の第2夜を放送した。当日は時間帯別の出演予定と歌唱曲が公表され、AdoやSixTONESなどが番組のラインアップに入った。",
+      "whyItMatters": "12月2日の第1夜に続く別の放送回で、出演や楽曲の内容が具体化した。",
+      "impact": "放送された企画や出演者を確認する際は、第2夜の公式番組情報が参照先になる。",
+      "caution": "見逃し配信の期間や対象は公式案内で確認が必要。",
+      "references": [
+        {
+          "name": "フジテレビ",
+          "url": "https://www.fujitv.co.jp/FNS/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公式ページで放送日と第2夜の構成を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        },
+        {
+          "name": "MANTANWEB",
+          "url": "https://mantan-web.jp/article/20261209dog00m200001000a.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で当日公表のタイムテーブルを照合。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "mazda-astra-design-collaboration",
+      "theme": "AI",
+      "title": "マツダとOpenAI、車両設計でのAstra活用事例を公表",
+      "summary": "OpenAIは12月9日、マツダとの協業でAIのAstraを車両の空力や衝突安全の設計工程に適用した事例を公表した。既存の設計ツールや制約の中で、複数の設計候補を検討する作業への活用を調べた。",
+      "whyItMatters": "文章作成に加え、製造業の設計やシミュレーションにもAIがどう組み込まれるかを示す事例となる。",
+      "impact": "製造業の開発チームにとって、既存の工程にAIを組み込む際の検討材料になる。",
+      "caution": "協業事例の公表であり、マツダの設計ツールが一般向けに提供される発表ではない。",
+      "references": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-09T23:07:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表で参加した部門と協業の範囲を確認。 日付・数値等の事実のみを使用し、本文、見出し、画像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
