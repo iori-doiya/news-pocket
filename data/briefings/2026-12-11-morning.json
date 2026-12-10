@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "id": "2026-12-11-morning",
+  "issueDate": "2026-12-11",
+  "cutoffAt": "2026-12-10T23:06:23Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "eisenkot-government-confidence",
+      "theme": "国際情勢",
+      "title": "イスラエル議会が新内閣を信任、アイゼンコット氏が首相に",
+      "summary": "イスラエル議会は現地時間12月10日、ガディ・アイゼンコット氏が率いる内閣を58対50で信任した。同氏は宣誓し、ベンヤミン・ネタニヤフ氏が退任した。",
+      "whyItMatters": "組閣合意を報じた前便から、議会の信任と首相就任まで進んだ。",
+      "impact": "ガザの停戦や復興を巡って、新内閣がどの政策を引き継ぎ、何を変えるかが焦点になる。",
+      "caution": "政権交代の時点で、個別の外交・安全保障政策の変更は確認されていない。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-gaza-parliament-1c3b9f1c064a12c1201854726bd83789",
+          "publishedAt": null,
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で信任票と就任を確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "zenginkyo-credit-center-dec10",
+      "theme": "日本経済",
+      "title": "全銀協のオンライン手続きに不正アクセス、最大約12万4千人に影響のおそれ",
+      "summary": "全国銀行協会は12月10日、信用情報センターのオンライン本人申告・開示システムで、約12万4千人の情報が流出した可能性を公表した。このうち約8千人は借り入れ情報も対象になり得る。",
+      "whyItMatters": "本人確認や借り入れに関わる情報を含み、申込者にとってはなりすましへの注意が必要になる。",
+      "impact": "対象のオンライン手続きは休止中。利用者は協会の公式案内で手続きや問い合わせ先の最新情報を確認できる。",
+      "caution": "人数は調査段階の推計で、流出が確定した人数とは異なる。",
+      "references": [
+        {
+          "name": "全国銀行協会",
+          "url": "https://www.zenginkyo.or.jp/news/2026/n121001/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公式告知で対象手続き、影響の可能性がある人数、休止を確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-dec10-close",
+      "theme": "株式投資",
+      "title": "米株は主要3指数がそろって急落、ダウは約1587ポイント安",
+      "summary": "米国の12月10日の取引で、ダウ工業株30種平均は1586.58ポイント安の4万9148.59で終了した。S&P500は2.9％安、ナスダック総合は3.0％安だった。",
+      "whyItMatters": "S&P500の構成銘柄の大半が値下がりし、売りが一部の業種にとどまらなかった。",
+      "impact": "米株連動の投資信託でも、円建ての評価額には為替やファンドの評価時刻が影響する。",
+      "caution": "数値は12月10日の米国市場の終値。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8",
+          "publishedAt": "2026-12-10T21:46:33Z",
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開の終値集計で主要指数の動きと値下がりの広がりを確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "us-stopgap-senate-narrower-bill",
+      "theme": "国際情勢",
+      "title": "米上院、独自の予算案を進められず下院案へ",
+      "summary": "米上院では、農業などの政策も盛り込んだ独自案が審議を進めるための票数を得られなかった。現地12月10日、上院共和党のジョン・スーン院内総務は、下院が可決した資金延長案を11日に採決する見通しを示した。",
+      "whyItMatters": "政府の資金が切れる直前に、幅広い法案をまとめる方針から政府閉鎖を避ける暫定予算へと軸足が移った。",
+      "impact": "下院案は大半の連邦機関の資金を2027年3月19日まで確保する内容で、職員や行政サービスの利用者に関わる。",
+      "caution": "確認時点では上院の採決と大統領の署名が残っている。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
+          "publishedAt": "2026-12-10T20:02:46Z",
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で上院の方針、採決見通し、予算案の対象を確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/",
+          "publishedAt": "2026-12-10T00:04:53Z",
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で上院独自案の手続き投票の結果を照合。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "food-tax-diet-extension-plan",
+      "theme": "日本政治",
+      "title": "食料品の消費減税、与野党が採決で折り合わず国会延長を調整",
+      "summary": "12月10日、食料品の消費減税に関する法案を巡り、自民党と立憲民主党は首相が出席する参院特別委員会の審議では一致したが、採決では合意できなかった。与党は会期延長の手続きに入る方針を示した。",
+      "whyItMatters": "前便の野党の反対方針に加え、採決日程でも折り合えず、現会期末までに成立させる道筋が立っていない。",
+      "impact": "家計の食費や小売店の実務が変わるかは、法案の審議・成立と施行時期が決まるかにかかる。",
+      "caution": "会期延長は調整段階。委員会や本会議の議決を確認する必要がある。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000554224.html",
+          "publishedAt": "2026-12-10T08:53:00Z",
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で両党が合意した審議と折り合えなかった採決を確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "boj-november-cgpi",
+      "theme": "日本経済",
+      "title": "国内企業物価が前年比7.7％上昇、円建て輸入物価は28％高",
+      "summary": "日銀が12月10日に発表した11月速報では、国内企業間で取引する財の価格が前年同月比7.7％、前月比0.6％上昇した。円建て輸入物価は前年同月比28.0％上昇した。",
+      "whyItMatters": "材料や燃料を仕入れる企業が直面する価格の変化を、家計向けの物価とは別の段階で把握できる。",
+      "impact": "仕入れ価格を販売価格へ移せる割合は業種や契約によって異なり、翌月の家計負担が同じ幅で変わるわけではない。",
+      "caution": "速報値。輸入物価は円換算で、為替の変動も反映する。",
+      "references": [
+        {
+          "name": "日本銀行",
+          "url": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf#page=1",
+          "publishedAt": "2026-12-09T23:50:00Z",
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公式速報表で国内と輸入の比較基準および公表時刻を確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "ishin-defense-spending-request",
+      "theme": "日本政治",
+      "title": "維新が5年間で防衛費70兆円程度を要請、政府は次期計画を調整",
+      "summary": "日本維新の会は12月10日、安全保障に関する政府の基本文書の改定に向け、2027年度から5年間の防衛力整備計画の対象経費を70兆円程度とするよう高市首相に要望した。現行計画は約43兆円を見込む。",
+      "whyItMatters": "連立与党の一角が金額を示し、どこまで増額し、どう財源を確保するかが具体的な争点になった。",
+      "impact": "政府が整備計画と財源を決めれば、今後の予算配分や調達計画に影響する。",
+      "caution": "70兆円程度は維新の要望。関連経費を含めた安全保障費の総額とは対象が異なる。",
+      "references": [
+        {
+          "name": "日本維新の会",
+          "url": "https://note.com/nippon_ishin/n/n02e0d05e5f47",
+          "publishedAt": null,
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "党の公開要望の取得範囲で金額と経費の対象を確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000554244.html",
+          "publishedAt": "2026-12-10T11:42:00Z",
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で首相への要請と政府の調整段階を照合。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "us-china-trade-truce-extension-intent",
+      "theme": "国際情勢",
+      "title": "トランプ氏、米中の関税休戦を延長する意向",
+      "summary": "トランプ米大統領は現地12月10日、中国の習近平国家主席との会談を前に、両国の関税を巡る休戦を延長する意向を表明した。",
+      "whyItMatters": "米中が追加関税の応酬を抑えられるかは、世界の貿易と企業の生産計画に関わる。",
+      "impact": "米中で製造・販売する日本企業も、部材調達や輸出入の費用を見るうえで協議の条件に注目することになる。",
+      "caution": "米大統領の発言の段階で、延長期間や双方の正式な合意文書は確認できていない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-2026-12-10/",
+          "publishedAt": "2026-12-10T14:41:17Z",
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で発言と首脳会談前の時点を確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "gasoline-subsidy-dec10",
+      "theme": "日本経済",
+      "title": "ガソリン補助、10日から1リットル23.2円に調整",
+      "summary": "政府の公表資料では、12月7日に調査したレギュラーガソリンの全国平均は1リットル171.8円で、前週より1.8円高かった。12月10日から適用する補助額は1リットル23.2円となった。",
+      "whyItMatters": "燃料価格の動きと、価格上昇を抑えるための支給単価を同じ資料で確認できる。",
+      "impact": "自家用車を使う世帯や運送事業者にとっては、給油費を見直す際の目安になる。",
+      "caution": "店頭価格は地域や店舗で異なり、補助額分が給油時に直接差し引かれる仕組みではない。",
+      "references": [
+        {
+          "name": "燃料油価格支援の政府案内",
+          "url": "https://nenryo-teigakuhikisage.go.jp/current_graph.pdf?8233b818=#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で価格の調査日と補助単価の適用日を確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "cohere-transcribe-two-models",
+      "theme": "AI",
+      "title": "Cohereが文字起こしモデルを刷新、端末向けの軽量版も公開",
+      "summary": "Cohereは12月7日、音声認識モデルTranscribe 2と軽量版のTranscribe 2 Nanoを発表した。両モデルの重みを公開し、同社の文字起こしAPIでも利用できるようにした。",
+      "whyItMatters": "会議や取材の音声を文字にする業務で、クラウドAPIと自社環境での処理を比較できる選択肢が増えた。",
+      "impact": "開発者は通常版と軽量版を、必要な言語や実行環境に合わせて検証できる。",
+      "caution": "精度や速度は提供元の評価。実際に使う音声や構成での検証が必要。",
+      "references": [
+        {
+          "name": "Cohere",
+          "url": "https://docs.cohere.com/v2/changelog/transcribe-2",
+          "publishedAt": null,
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公式の更新情報で発表日、両モデルの名称、提供方法を確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "akutagawa-176-shortlist",
+      "theme": "芸能ニュース",
+      "title": "第176回芥川賞に5作が候補入り、選考は1月20日",
+      "summary": "12月11日、第176回芥川賞の候補5作が発表された。有賀未来、小池水音、村雲菜月の3氏は初候補。選考会は直木賞と同じ2027年1月20日に開かれる。",
+      "whyItMatters": "新しい書き手の作品を含め、年明けの選考を前に注目する作品が出そろった。",
+      "impact": "読者は受賞発表に先立ち、候補作を掲載した文芸誌などで作品を探せる。",
+      "caution": "受賞作の決定は選考会後。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_society/articles/000554314.html",
+          "publishedAt": "2026-12-10T20:00:00Z",
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で候補数、初候補者、選考日を確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "日本文学振興会",
+          "url": "https://bungakushinko.or.jp/media/index.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "主催団体の案内で選考会の日程を照合。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "kawaei-sawagashii-rakuen",
+      "theme": "芸能ニュース",
+      "title": "川栄李奈が『騒がしい楽園』主演、1月16日から土曜夜に",
+      "summary": "テレビ朝日は12月11日、川栄李奈が連続ドラマ『騒がしい楽園』に主演すると発表した。中山七里の小説を原作とし、風間俊介が共演する。2027年1月16日から毎週土曜午後10時に放送予定。",
+      "whyItMatters": "川栄にとってテレビ朝日の連続ドラマでは初の主演で、幼稚園の主任教諭を演じる。",
+      "impact": "視聴者は新年の番組編成に向けて、放送枠と初回の日程を確認できる。",
+      "caution": "放送予定は局の発表時点。配信の詳細は今後の案内を参照。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_geinou/articles/900206364.html",
+          "publishedAt": "2026-12-10T20:00:00Z",
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "放送局の公開発表で主演、共演、放送開始日を確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec10-close",
+      "theme": "株式投資",
+      "title": "東京株は反発、日経平均は終値で6万円に届かず",
+      "summary": "12月10日の東京株式市場では、日経平均株価が前日より459円05銭上昇し、5万9814円04銭で取引を終えた。取引時間中は6万円を上回る場面があった。",
+      "whyItMatters": "前日の大幅安から値を戻した一方、朝方に乗せた6万円台は引けまで維持できなかった。",
+      "impact": "日本株を保有する人が市場全体の方向を見る際の目安になるが、業種や銘柄によって値動きは異なる。",
+      "caution": "12月10日の東京市場の終値。",
+      "references": [
+        {
+          "name": "日本経済新聞社",
+          "url": "https://note.com/nikkei_lab/n/n6ecd4239de6e",
+          "publishedAt": null,
+          "accessedAt": "2026-12-10T23:04:49Z",
+          "usage": "facts-only",
+          "reviewNote": "指数算出元の公開日報で終値、前日差と日中の動きを確認。 日付・数値など確認した事実に限って使用し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    }
+  ]
+}
