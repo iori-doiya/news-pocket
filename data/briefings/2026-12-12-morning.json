@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "id": "2026-12-12-morning",
+  "issueDate": "2026-12-12",
+  "cutoffAt": "2026-12-11T23:07:23Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "gpt-63-astra-release",
+      "theme": "AI",
+      "title": "GPT-6.3 Astraが登場、WorkとCodexで動画・音声も分析可能に",
+      "summary": "OpenAIは現地時間12月11日、新しい主力モデルGPT-6.3 Astraを発表した。コーディング、視覚的なデザイン、分析などを強化し、ChatGPT WorkとCodexで対象契約のユーザーに段階的に提供する。APIでもgpt-6.3-astraとして利用でき、100万トークン当たり入力8ドル、出力40ドルと前モデルと同額。",
+      "whyItMatters": "Web制作では画面録画から不具合の起きた箇所を調べたり、既存プロジェクトの規則に沿って変更・テストしたりする用途が広がる。動画や音声をファイルとして渡せるようになることも大きな変化だ。",
+      "impact": "Plus、Pro、Business、Enterprise、Eduがモデル提供対象。Workのモデル選択やCodexのモデル設定から利用できるか確認したい。動画・音声の対応範囲は契約やクライアントによって異なる。",
+      "caution": "段階提供のため全員同時に使えるとは限らない。性能は発表元の評価であり、実際の成果物の動作確認は必要。",
+      "references": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表でモデル名、API価格、提供方式を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "OpenAIリリースノート",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "12月11日の更新で対象プラン、利用場所、動画と音声の機能を照合。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "suntory-shipping-cyber-dec11",
+      "theme": "日本経済",
+      "title": "サントリーがサイバー攻撃で酒類・飲料の出荷を一時停止",
+      "summary": "サントリーは12月11日、前日に判明した出荷関連システムの障害がサイバー攻撃によるものだと説明した。11日の全国的な出荷を停止し、代替システムを使って12日に再開する予定を示した。工場での生産は続けている。",
+      "whyItMatters": "年末の飲食需要が高まる時期に物流の仕組みが止まった。製造設備が稼働していても受注や配送を管理できなければ商品が店まで届かない。",
+      "impact": "飲食店や小売店は納品日を確認する必要がある。消費者への影響は店舗の在庫によって異なる。",
+      "caution": "再開予定の段階。情報流出の有無は調査中。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554407.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で出荷停止と生産継続を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "TBS",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3151977?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で代替システムと流出調査を照合。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "gmo-wadax-wordpress-breach",
+      "theme": "日本経済",
+      "title": "WordPress向けWADAXのサーバーで情報流出が判明",
+      "summary": "GMOグローバルサイン・ホールディングスは12月10日、レンタルサーバーWADAX byGMOの「あんしんWPサーバー」で不正アクセスがあり、顧客情報が漏れたことを公表した。7日から障害として案内していた事案を調べた結果という。",
+      "whyItMatters": "WordPressの運営ではCMS本体やプラグインに加え、ホスティング側のセキュリティも重要になる。管理者権限が奪われるとサイトの設定やデータに影響が及ぶ可能性がある。",
+      "impact": "該当サービスの運営者は契約サーバーが対象か、登録連絡先への個別案内と公式窓口で確認できる。影響範囲に応じて事業者の案内に従って対応する。",
+      "caution": "他のGMOサービスやWordPress全体で同じ被害が生じたとの発表ではない。",
+      "references": [
+        {
+          "name": "GMOグローバルサインHD",
+          "url": "https://www.gmogshd.com/news/news-17676",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開告知でサービス名と流出判明を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "INTERNET Watch",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2163869.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で障害発覚と権限取得の経緯を照合。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "rakuten-compensation-dec11",
+      "theme": "日本経済",
+      "title": "楽天証券、情報流出の対象顧客に2000円相当を支払う方針",
+      "summary": "楽天証券は12月11日の第4報で、氏名などの個人情報に加えて資産や年収などの情報が流出した対象約271万件について、1人当たり2000円の現金相当を支払うと公表した。実際に損害が生じた場合の補償は個別の事情に応じて検討するとした。",
+      "whyItMatters": "11月の漏えい公表と調査報告から、利用者への支払い対応が具体化した。金融情報の管理に加え、事故発生後の顧客対応も問われる。",
+      "impact": "対象顧客への支払い方法は詳細が決まり次第個別に案内される。通知を装う不審な連絡には注意し、公式サイトの案内を確認したい。",
+      "caution": "2000円の支払いは対象条件があり、実損への個別補償とは別。",
+      "references": [
+        {
+          "name": "楽天証券",
+          "url": "https://www.rakuten-sec.co.jp/web/company/newsrelease/pdf/press2026121101.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公式第4報で支払い条件と補償方針を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "food-tax-committee-rejection-diet-extension",
+      "theme": "日本政治",
+      "title": "消費減税法案を参院特別委が否決、本会議採決は14日へ",
+      "summary": "12月11日、食料品の消費減税と就業者負担軽減支援金に関する法案は参院特別委員会で否決された。臨時国会の会期は23日まで延長され、参院本会議で14日に採決する日程が決まったと共同通信が報じた。",
+      "whyItMatters": "委員会は法案を詳しく審査する場で、本会議では議員全体が採決する。与党は本会議での可決を目指す一方、野党は委員会で反対多数を形成した。",
+      "impact": "家計の食費や働く人への給付制度に関わる。成立すれば施行日や対象条件、事業者の準備が次の焦点になる。",
+      "caution": "委員会での否決と会期延長が確定した段階。本会議の結果は確認時点で未確定。",
+      "references": [
+        {
+          "name": "共同通信（ライブドア掲載）",
+          "url": "https://news.livedoor.com/topics/detail/33038053/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で否決、会期延長、採決予定を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "共同通信（熊本日日新聞掲載）",
+          "url": "https://www.kumanichi.com/news/zenkoku/politics?page=8",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開一覧の延長議決と採決日を確認（同じ配信元）。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "defense-66-trillion-pm-direction",
+      "theme": "日本政治",
+      "title": "高市首相、次期5年間の防衛費を66.3兆円程度とする方針",
+      "summary": "高市首相は12月11日、2027〜31年度の防衛力整備計画に計上する額を約66兆3000億円とする考えを表明した。現行の約43兆円を上回る。防衛費と周辺の安全保障関連経費を合わせると5年間で約90兆円の規模になるという。",
+      "whyItMatters": "前日には維新から増額要請が出ていたが、首相が具体額と財源方針を示した。政策の規模が明確になり、今後の財政配分が焦点になる。",
+      "impact": "追加財源の一部については法人課税を含めて検討する方針。企業にとっては税制の具体化が、家計にとっては公共支出の配分が関心事になる。",
+      "caution": "基本文書の改定に向けた方針であり、増税や各年度の予算が成立した段階ではない。",
+      "references": [
+        {
+          "name": "時事通信（nippon.com掲載）",
+          "url": "https://www.nippon.com/ja/articles/-/58816",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で首相表明と財源方針を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "広島ホームテレビ",
+          "url": "https://www.home-tv.co.jp/news/content/?news_id=000554630",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で計画額、関連費と法人課税の検討を照合。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "beneficial-owner-law-passed",
+      "theme": "日本政治",
+      "title": "法人を実質的に支配する人の届け出を義務化する法律が成立",
+      "summary": "12月11日、法人の実質的支配者の情報に関する法案が参院本会議で可決され成立した。法人の名義を使って資金洗浄などを行うことへの対策を強化するため、実質的支配者の情報を把握・記録する制度を整備する。",
+      "whyItMatters": "会社の登記上の代表者とは別に、議決権などを通じて実際に会社を支配する人物を把握することが、取引の透明性向上につながる。",
+      "impact": "法人の経営者や管理部門は、今後の施行日や届出の内容、変更時の手続きなどを確認する必要がある。",
+      "caution": "成立段階。具体的な運用開始や詳細は公布・施行情報を確認したい。",
+      "references": [
+        {
+          "name": "共同通信（熊本日日新聞）",
+          "url": "https://www.kumanichi.com/articles/2067657",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で参院本会議の可決と成立を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "内閣法制局",
+          "url": "https://www.clb.go.jp/recent-laws/diet_bill/detail/id%3D5385",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "法案の目的と制度の概要を照合。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec11-close",
+      "theme": "株式投資",
+      "title": "日経平均が約2249円下落、5万8000円を割り込む",
+      "summary": "12月11日の東京株式市場で日経平均は5万7564円61銭で終了した。前日比で2249円43銭、3.76％の下落となった。前日の米国株の急落を受け、AIや半導体関連を含め広く売りが出た。",
+      "whyItMatters": "前日の反発から大きく下落した。企業の業績への期待だけでなく、米金利やAI投資に関する懸念も市場全体に影響しやすい局面となっている。",
+      "impact": "日本株の投資信託でも、連動先の指数や保有銘柄によって値動きに差が生じる。",
+      "caution": "11日の終値。市場関係者の説明は要因についての見方。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554486.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で下落幅と市場の状況を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "日本経済新聞社",
+          "url": "https://indexes.nikkei.co.jp/nkave/archives/data",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開の過去値で終値を照合。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-dec11-close",
+      "theme": "株式投資",
+      "title": "米株の急落一服、ナスダックは1.1％反発",
+      "summary": "現地時間12月11日の米市場でS&P500は前日比0.3％高、ナスダック総合は1.1％高、ダウ平均は0.3％安で終了した。前日の全面安から一部の指数が反発した。",
+      "whyItMatters": "前日の下落後に買い戻しが見られたが、週全体では主要3指数ともマイナスだった。日次と週次の動きは区別して見たい。",
+      "impact": "米株連動商品や世界株式型ファンドの評価額には、米市場の変動やドル円相場が反映される。",
+      "caution": "現地11日の終値による。今後の値動きは確定していない。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開終値集計で騰落率と週間の方向を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "toshiba-tec-investigation-dec11",
+      "theme": "株式投資",
+      "title": "東芝テック、過去の循環取引と経営陣の非公表判断を開示",
+      "summary": "東芝テックは12月11日、過去の取引に関する調査報告書を公表した。一部門で2003年ごろから2015年まで循環取引が繰り返され、2015年に判明した際に当時の経営陣の一部が親会社への報告や公表を見送ったと説明した。",
+      "whyItMatters": "循環取引は複数の取引先などを経由して取引を回すことで、実際の事業実態と会計上の数字が乖離するおそれがある。投資家への情報開示と内部統制の問題でもある。",
+      "impact": "株主は会社の調査結果と再発防止策、業績や財務諸表に関する追加の開示を確認できる。",
+      "caution": "今回の公表は過去の事案についての調査結果。現在の業績影響は別途開示を確認。",
+      "references": [
+        {
+          "name": "東芝テック",
+          "url": "https://www.toshibatec.co.jp/news/pdf/ir20261211-01ja.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公式開示で取引期間と調査の経緯を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "adobe-muse-ai-connectors",
+      "theme": "AI",
+      "title": "AdobeがMetaのMuseに画像編集とPDFの機能を追加",
+      "summary": "Adobeは12月10日、MetaのAIエージェントMuseからPhotoshop、Lightroom、Express、Acrobatなどの機能を利用できる連携を発表した。まず米国で提供し、利用者がMuseの設定や会話からAdobeと接続する。",
+      "whyItMatters": "AIに文章を作らせるだけでなく、画像の調整やPDFの作成など、従来は別の制作ソフトを開いていた作業を会話から指示できる。",
+      "impact": "デザイン制作や資料作成で、AIエージェントと専門ツールの併用が進む。AdobeはMicrosoft Copilot向けなどの連携も進めている。",
+      "caution": "Muse向けは米国で先行。日本での開始日やすべての機能の提供条件は未確認。",
+      "references": [
+        {
+          "name": "Adobe",
+          "url": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表で連携製品、開始地域を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-images-merchandise",
+      "theme": "AI",
+      "title": "ChatGPTの生成画像を使ったグッズ注文、米国で提供開始",
+      "summary": "OpenAIは12月10日、ChatGPT Imagesで作成したデザインを使ってオリジナルグッズを注文する機能を案内した。商品の製造と配送は提携先のFourthwallが担う。米国で段階提供される。",
+      "whyItMatters": "生成画像を画面上で利用するだけでなく、物として注文するところまでサービスがつながる。",
+      "impact": "対象者は画像を作り、注文画面で商品や仕上がりのプレビューを確認できる。",
+      "caution": "日本向けの提供開始や対象商品の追加時期は未確認。注文は別途料金が発生する。",
+      "references": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "12月10日の公開更新欄で対象地域と提携先を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "us-senate-stopgap-procedural-vote",
+      "theme": "国際情勢",
+      "title": "米上院が暫定予算の審議入りを承認、最終採決はなお調整",
+      "summary": "現地12月11日、米上院は下院を通過した政府資金延長法案の審議を進める手続きを85対14で承認した。一方、共和党のリック・スコット議員が夏時間を恒久化する法案の採決を求め、最終採決の時期の調整が続いている。",
+      "whyItMatters": "前便の独自案の停滞から下院案の審議入りへ実質的に進んだ。政府資金の期限直前に別の政策を巡る議員の要求が影響している。",
+      "impact": "連邦政府職員や行政サービス利用者にとっては資金切れを回避できるかが重要になる。",
+      "caution": "審議入りの票決であり、予算成立や署名は確認時点で未確認。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で票数と採決調整を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "mark-kelly-appeals-court",
+      "theme": "国際情勢",
+      "title": "米控訴裁、ケリー上院議員への国防総省の処分差し止めを維持",
+      "summary": "米連邦控訴裁判所は12月11日、違法な命令に従わないよう軍人に呼びかける動画に出演したマーク・ケリー上院議員について、国防総省による処分を訴訟中は差し止める下級審の命令を維持した。",
+      "whyItMatters": "退役軍人でもある現職議員の発言を巡り、軍の規律を管理する政府の権限と政治的表現の保護が争点になっている。",
+      "impact": "米国内で軍と政治家との関係を巡る司法判断として、今後の訴訟経過に注目が集まる。",
+      "caution": "訴訟中の差し止め命令に関する判断で、すべての争点に最終判決が出たわけではない。",
+      "references": [
+        {
+          "name": "米連邦控訴裁判所",
+          "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/12/26-5070-2207937.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開判決資料で当事者と判断日を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/4c7bd35654b515da25f87e9050306ea4",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で差し止め維持の内容を照合。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "xi-g20-miami-attendance",
+      "theme": "国際情勢",
+      "title": "中国が習主席のG20米国訪問を正式発表",
+      "summary": "中国外務省は12月11日、習近平国家主席がトランプ米大統領の招待を受け、12月13〜16日に米マイアミで開かれるG20首脳会議に出席すると発表した。",
+      "whyItMatters": "米中の関税休戦延長を巡る大統領発言に続き、中国側から首脳訪問が正式に告知された。",
+      "impact": "貿易や世界経済のルールに関する協議が、日本企業の海外事業にも関係する可能性がある。",
+      "caution": "出席が発表された段階。会談の合意内容は今後の公表待ち。",
+      "references": [
+        {
+          "name": "中国外務省",
+          "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261211_12078063.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公式会見で日時、訪問先、出席を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/chinas-xi-will-attend-g20-summit-miami-december-13-16-beijing-says-2026-12-11/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で出席発表を照合。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    },
+    {
+      "id": "yugetatsuran-drama-announcement",
+      "theme": "芸能ニュース",
+      "title": "田中圭と豊田裕大が温泉巡りのドラマでダブル主演",
+      "summary": "テレビ東京は12月11日、ドラマ『ゆげたつらん』を2027年1月8日から金曜深夜に放送すると発表した。遠浅よるべの同名漫画を原作とし、田中圭と豊田裕大が主演する。",
+      "whyItMatters": "実在する温泉地を巡る作品が実写化され、新年のドラマ編成で放送される。",
+      "impact": "出演者や原作に関心のある視聴者は、放送日時や地域ごとの放送情報を確認できる。",
+      "caution": "放送日程は発表時点の予定。",
+      "references": [
+        {
+          "name": "テレビ東京",
+          "url": "https://www.tv-tokyo.co.jp/yugetatsuran/news/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-11T23:05:25Z",
+          "usage": "facts-only",
+          "reviewNote": "公式番組案内で主演・原作・初回日を確認。必要な事実のみを独自の言葉で記述し、本文・見出し・画像の転載はしていない。"
+        }
+      ]
+    }
+  ]
+}
