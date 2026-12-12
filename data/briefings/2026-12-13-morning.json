@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "id": "2026-12-13-morning",
+  "issueDate": "2026-12-13",
+  "cutoffAt": "2026-12-12T23:08:41Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "us-stopgap-signed-dec12",
+      "theme": "国際情勢",
+      "title": "米つなぎ予算が成立、政府閉鎖を回避",
+      "summary": "トランプ米大統領は現地12月12日、連邦政府の大半の機関に2027年3月19日まで資金を手当てする法案に署名した。上院の採決を巡る調整が続いていたが、法案が成立し、週末の政府閉鎖は回避された。",
+      "whyItMatters": "前便で伝えた上院の審議入りから、議会通過と大統領署名まで進んだ。暫定予算のため、年間の予算を巡る議会協議は続く。",
+      "impact": "連邦職員や行政サービス利用者にとって、今回の資金切れによる業務停止が避けられた。次は3月の期限までに議会が予算をどうまとめるかが焦点になる。",
+      "caution": "成立したのは暫定的な資金延長。別に審議される政策法案の成立を意味しない。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03",
+          "publishedAt": "2026-12-12T17:59:34Z",
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で署名と資金延長期限を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で上院通過を照合。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-holiday-truce-agreement",
+      "theme": "国際情勢",
+      "title": "ロシアとウクライナ、年末年始の短期停戦を支持",
+      "summary": "現地12月11日、トランプ米大統領はプーチン露大統領と電話会談し、12月31日〜1月2日と1月6〜8日の戦闘停止に同意を得たと発表した。ロシア側も確認し、ウクライナのゼレンスキー大統領も提案を支持した。",
+      "whyItMatters": "長期の戦争において、限定された期間でも双方が戦闘停止に同意することには意味がある。今後、停戦条件の具体化や履行が問われる。",
+      "impact": "戦闘地域の住民や支援活動にとって一時的な安全確保につながる可能性がある。長期的な和平交渉やエネルギー供給への影響は今後の経過次第。",
+      "caution": "12月24〜26日の追加停戦は検討中。恒久的な和平合意は成立していない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/",
+          "publishedAt": "2026-12-11T17:13:01Z",
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で双方の反応と期間を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/d7ecc72e5c3a384ca8af2275cf22151d",
+          "publishedAt": "2026-12-12T08:25:59Z",
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で短期停戦の続報を照合。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "canada-india-trade-negotiations-concluded",
+      "theme": "国際情勢",
+      "title": "カナダとインドが自由貿易協定の交渉を終える",
+      "summary": "カナダのカーニー首相は現地12月12日、インドのモディ首相との会談で包括的な自由貿易協定の交渉が終了したと発表した。両国間の貿易の95％にかかる関税が削減または撤廃される見通しと説明した。",
+      "whyItMatters": "カナダは米国への輸出依存を減らすため、他国との経済関係を強めている。インドとの協定はその具体的な進展となる。",
+      "impact": "両国で事業を行う企業にとって、関税や市場参入条件がどう変わるかが焦点。",
+      "caution": "交渉終了の発表であり、協定の発効や個別品目の変更は今後の手続きを確認する必要がある。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/",
+          "publishedAt": "2026-12-12T22:12:14Z",
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開配信文で首相発表と対象貿易の割合を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "nano-banana-3-gemini-image",
+      "theme": "AI",
+      "title": "GoogleのNano Banana 3、画像の部分編集とスタイル保存を強化",
+      "summary": "Googleは12月8日、画像生成モデルNano Banana 3を発表した。Geminiアプリでは、画像の特定の物体を選んで調整する編集機能や、参考画像をもとにした独自のスタイルを保存する機能、テンプレートのギャラリーが追加された。",
+      "whyItMatters": "画像を一から生成するだけでなく、必要な部分を調整しながら制作を進められる。複数のバナーやアイキャッチで視覚的な統一感を保ちたいときにも関係する。過去7日間の未掲載発表として再点検した。",
+      "impact": "GeminiアプリやGoogle AI Studioで利用を検討できる。既存の制作環境と組み合わせて、編集範囲や日本語文字の表示を確認しながら使うことができる。",
+      "caution": "実際の精度は生成する画像による。プラン別の利用上限、地域ごとの提供状況は公式案内で確認。",
+      "references": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公式公開本文で発表日とアプリの機能を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?hl=en",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "モデル発表で提供先と画像編集機能を照合。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "gemini-transcribe-models",
+      "theme": "AI",
+      "title": "Googleが音声文字起こしモデル2種を発表、長時間録音にも対応",
+      "summary": "Googleは12月10日、Gemini Transcribe Live 1とGemini Transcribe 1を発表した。前者はリアルタイムでの音声認識、後者は録音済み音声の処理に向けたモデルで、後者は最大8時間の音声を扱える。Google AI StudioとGemini APIで提供する。",
+      "whyItMatters": "会議の議事録や講義の文字起こし、音声入力を使うサービスなどで、録音処理とリアルタイム処理を使い分けられる。",
+      "impact": "開発者は専門用語を認識させるためのカスタム語彙などを活用できる。話者の区別や認識結果は実際の音声で確かめたい。",
+      "caution": "発表は開発者向けの提供。Geminiアプリのすべての機能に同時に入るという意味ではない。",
+      "references": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表でモデル名と用途、提供先を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "モデルカードの公開情報で音声認識の対象を照合。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-ember-11",
+      "theme": "AI",
+      "title": "Metaが開発向けMuse Ember 1.1を公開、API単価を引き下げ",
+      "summary": "Metaは12月7日、コード作成や複数段階の作業に向けたモデルMuse Ember 1.1をMuse CodeとMeta Model APIに追加した。通常料金は100万トークン当たり入力0.07ドル、出力0.35ドルと公表した。",
+      "whyItMatters": "AIを組み込んだWebサービスなどで、処理量が多いときの費用を検討する材料になる。過去7日間に発表された主要モデルのうち未掲載だったため今回選んだ。",
+      "impact": "開発者向けのモデルとして、コード生成や書類の情報抽出などに使う際の費用と精度を比較できる。",
+      "caution": "料金は通常単価。期間限定の無料提供は対象や期限を提供元で確認。性能は提供元による評価。",
+      "references": [
+        {
+          "name": "Meta開発者向け公式ブログ",
+          "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表でモデル名、利用場所、通常単価を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "medical-copay-phased-proposal",
+      "theme": "日本政治",
+      "title": "70〜74歳の医療費3割負担、段階的に拡大する案が浮上",
+      "summary": "12月12日付の報道で、政府・与党内では70〜74歳の医療費窓口負担を原則2割から3割に引き上げる際、制度変更後に70歳になる人から対象にする案が検討されていることが分かった。低所得者の負担を抑える措置も協議している。",
+      "whyItMatters": "前便で伝えた対象拡大の方向性に加え、対象を広げる順序が具体的に検討されている。現役世代の保険料を抑える狙いと、高齢者の医療費増への配慮が争点。",
+      "impact": "高齢の家族がいる世帯にとっては、対象となる年齢や所得条件が生活費に関わる。",
+      "caution": "政府・与党内の検討案。成立・施行日は未確定。",
+      "references": [
+        {
+          "name": "共同通信（神戸新聞掲載）",
+          "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021128488.shtml",
+          "publishedAt": "2026-12-11T17:03:00Z",
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で段階的適用と低所得者への配慮案を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        },
+        {
+          "name": "共同通信（埼玉新聞掲載）",
+          "url": "https://www.saitama-np.co.jp/articles/227433",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "同一配信元の公開情報で対象年齢を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "graduate-hiring-calendar-2029",
+      "theme": "日本政治",
+      "title": "2029年春入社から就活選考を3カ月早める案、政府が調整",
+      "summary": "12月11日、政府が大学生の採用選考の開始を大学4年の6月から大学3年の3月に、正式内定を大学4年の10月から7月に前倒しする方向で調整していると報じられた。2029年春入社の学生から適用する見通し。",
+      "whyItMatters": "実際の採用活動が早まる中で、政府の採用日程のルールも見直そうとしている。学生の学業や企業の採用計画にも関係する。前便で未掲載だった重要案件。",
+      "impact": "対象学年の学生は業界や企業を調べる時期が早まる可能性がある。現在就活中の学年に同じ変更が適用されると決まったわけではない。",
+      "caution": "政府内の調整・指針案の段階。正式決定と適用対象を確認する必要がある。",
+      "references": [
+        {
+          "name": "日テレNEWS（ライブドア掲載）",
+          "url": "https://news.livedoor.com/article/detail/33035493/",
+          "publishedAt": "2026-12-11T02:40:00Z",
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で対象学年と変更案を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        },
+        {
+          "name": "TBS（Cubeニュース掲載）",
+          "url": "https://news.cube-soft.jp/article/4122912",
+          "publishedAt": "2026-12-11T02:55:00Z",
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "別の報道で選考・内定時期を照合。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "nta-website-reopening-dec12",
+      "theme": "日本経済",
+      "title": "国税庁のサイトが12日夜に再開と報道、e-Taxは定期保守に注意",
+      "summary": "国税庁は12月9日に不審な通信を検知して複数のウェブサイトを一時停止した。12日夜に運用を再開したと、税務専門の事務所が同庁の公開告知に基づき伝えている。",
+      "whyItMatters": "税務情報や申告案内が参照できなくなると、個人事業者や企業の経理にも影響する。ウェブサイトの閲覧と申告データを送信するシステムは稼働状況が異なる。",
+      "impact": "確定申告の準備をする人は、国税庁の公式案内とe-Taxの利用可能時間を確認できる。",
+      "caution": "再開時刻は公開報道による。原因の詳細や情報流出については確認できていない。",
+      "references": [
+        {
+          "name": "財務省掲載の国税庁告知",
+          "url": "https://www.mof.go.jp/public_relations/20261210.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "停止の対象と原因として説明された不審な通信を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        },
+        {
+          "name": "小島智子税理士事務所",
+          "url": "https://kojima-tax.jp/2026/12/12/%E3%80%90%E5%9B%BD%E7%A8%8E%E5%BA%81%E3%80%91%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%AD%89%E3%81%AF12%E6%9C%8812%E6%97%A519%E6%99%82%E3%81%94%E3%82%8D%E3%81%AB%E9%81%8B%E7%94%A8/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索結果で公式Xの発表を引用する報道を確認、元投稿は未取得。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "jal-powerbank-100wh-limit",
+      "theme": "日本経済",
+      "title": "JALがモバイルバッテリーの容量上限を100Whに引き下げへ",
+      "summary": "日本航空は12月9日に、2027年1月1日の搭乗分から機内に持ち込めるモバイルバッテリーの容量上限を160Whから100Whに変えると公表した。国際航空運送協会の安全基準強化に伴う変更で、預け荷物には入れられない。",
+      "whyItMatters": "年末年始の旅行や出張前に持ち物を確認する必要がある。大容量の製品は従来持ち込めても対象外となる場合があるため、未掲載案件として採用した。",
+      "impact": "本体に記載されたWhを確認し、搭乗する航空会社の最新の持ち込み案内を参照したい。",
+      "caution": "JALの公表内容。他社の適用時期や条件は個別に確認。",
+      "references": [
+        {
+          "name": "日本航空",
+          "url": "https://www.jal.co.jp/jp/ja/info/2026/other/260330/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公式案内で容量上限と適用日を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "jfa-passport-data-risk",
+      "theme": "日本経済",
+      "title": "JFA公式アプリ、約250万件の情報流出の可能性を公表",
+      "summary": "日本サッカー協会（JFA）は12月9日の第4報で、公式アプリJFA Passportへの不正アクセスの試みを調査した結果、約250万件の会員情報について流出の可能性を否定できないと説明した。実際に情報が外部へ送信された痕跡や二次被害は確認されていない。",
+      "whyItMatters": "スポーツの会員アプリにも多くの利用者情報が登録されている。追加調査によって、情報の閲覧がなかったことを立証できないという判断に変わった。",
+      "impact": "対象の会員には個別連絡が順次行われている。利用者は公式告知に基づいて対応し、協会を装う不審な連絡に注意できる。",
+      "caution": "約250万件は漏えい確定数ではない。現時点で全会員にパスワード変更を求めてはいない。",
+      "references": [
+        {
+          "name": "日本サッカー協会",
+          "url": "https://www.jfa.jp/about_jfa/news/00037132/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "第4報で対象件数、未確認の被害、対応方針を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "his-fy2026-results",
+      "theme": "株式投資",
+      "title": "HISの通期経常利益は22.8％減、次期は増益を計画",
+      "summary": "エイチ・アイ・エスは12月11日に2026年10月期決算を発表した。連結経常利益は87億8700万円で前期比22.8％減。2027年10月期の経常利益は100億円を見込み、年間配当は26円を計画する。",
+      "whyItMatters": "旅行需要に加えて、収益性や費用の変動が利益に関わる。今期実績と来期計画の差を見て、事業の改善状況を確認する材料になる。",
+      "impact": "投資家は会社が公表した特別損失や実績と予想の差異に関する資料も含め、今後の業績を確認できる。",
+      "caution": "次期の利益と配当は会社計画であり実績や確定配当ではない。",
+      "references": [
+        {
+          "name": "HIS",
+          "url": "https://www.his.co.jp/assets/n_ir_2026_4Q.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "決算短信の公開表で経常利益を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        },
+        {
+          "name": "株探",
+          "url": "https://s.kabutan.jp/news/k202612110038/",
+          "publishedAt": "2026-12-11T06:30:00Z",
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開決算報道で来期計画を照合。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "torikizoku-parent-q1-results",
+      "theme": "株式投資",
+      "title": "鳥貴族の運営会社、8〜10月は増収でも営業益が約69％減少",
+      "summary": "エターナルホスピタリティグループは12月11日、2027年7月期第1四半期の連結決算を発表した。売上高は約132億円で前年同期比5.2％増、営業利益は約2億7160万円で69.4％減った。国内鳥貴族の店舗は698店となった。",
+      "whyItMatters": "売り上げが伸びても、原材料や人件費などの負担が増えると利益が圧迫される。飲食業の事業拡大と収益性を考える材料になる。",
+      "impact": "決算を確認する際は既存店の客数、価格改定後の推移、出店コストが利益にどう反映されるかを見たい。",
+      "caution": "第1四半期の実績であり、通期の利益が同率で減るという予測ではない。",
+      "references": [
+        {
+          "name": "エターナルホスピタリティグループ決算短信（株探掲載）",
+          "url": "https://tdnet-pdf.kabutan.jp/20261211/140120261211595012.pdf#page=4",
+          "publishedAt": null,
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開決算資料で店舗数、売上高と営業利益を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "miyagawa-hanako-obituary",
+      "theme": "芸能ニュース",
+      "title": "夫婦漫才の宮川花子さんが72歳で死去",
+      "summary": "所属事務所の発表を受け、12月12日、漫才コンビ宮川大助・花子の宮川花子さんが11日に72歳で亡くなったと報じられた。1979年に夫の大助さんとコンビを結成し、2017年には2人で紫綬褒章を受章した。",
+      "whyItMatters": "長年にわたって夫婦漫才の第一線で活動し、舞台での掛け合いや速い語り口で人気を集めた。闘病しながら舞台活動も続けていた。",
+      "impact": "長く漫才を支えた芸人の訃報として、演芸界やファンからその仕事を振り返る動きが広がっている。",
+      "caution": "発表された経歴と訃報に基づく。",
+      "references": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_society/articles/000554789.html",
+          "publishedAt": "2026-12-12T09:26:00Z",
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "所属事務所発表に基づく公開報道で死去日と経歴を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        },
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/entertainment/news/202612120000523.html?Page=1",
+          "publishedAt": "2026-12-12T03:01:00Z",
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で事務所発表を照合。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "ebidan-kohaku-song-announced",
+      "theme": "芸能ニュース",
+      "title": "EBiDANの紅白歌唱曲が決定、グループ楽曲を組み合わせる演出に",
+      "summary": "12月12日夜に放送されたNHKの音楽番組Venue101で、第77回紅白歌合戦に初出場するEBiDANの歌唱曲が「Yes! 東京」と明らかにされた。所属10グループの楽曲を組み合わせる特別演出も予定される。",
+      "whyItMatters": "11月の出場歌手発表から進み、実際に披露する曲と演出の一部が明らかになった。",
+      "impact": "12月31日の放送に向け、視聴者は公式番組情報でほかの歌手の曲順や企画も確認できる。",
+      "caution": "演出や曲順は放送までに変更される場合がある。",
+      "references": [
+        {
+          "name": "ORICON NEWS（E START掲載）",
+          "url": "https://home.estart.jp/news/category/%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%A1/detail/467967?g=oriconnews",
+          "publishedAt": "2026-12-12T14:28:00Z",
+          "accessedAt": "2026-12-12T23:06:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で放送中に公表された歌唱曲と演出を確認。必要な事実のみを独自の表現で記述し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    }
+  ]
+}
