@@ -1,0 +1,433 @@
+{
+  "version": 1,
+  "id": "2026-12-16-morning",
+  "issueDate": "2026-12-16",
+  "cutoffAt": "2026-12-15T23:09:38Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "skydive-mac-rollout",
+      "theme": "AI",
+      "title": "Mac版ChatGPTに画面操作を手伝うSkydive",
+      "summary": "OpenAIは12月14日、Mac版ChatGPTで画面を見ながら操作を案内し、許可を得たアプリを操作できるSkydiveの段階提供を発表した。利用者は声や文字で作業を指示できる。",
+      "whyItMatters": "資料の編集など、操作手順を説明するだけでは伝わりにくい作業を、実際の画面を使って進められる。",
+      "impact": "欧州経済領域・英国・スイス以外のProと、ChatGPT提供地域のBusiness Premium席が対象。日本でも対象契約ではMacアプリで提供状況を確認できる。",
+      "caution": "画面表示とアプリ操作の権限が必要。CodexやAPIへの新機能追加とは別。",
+      "references": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "発表本文で画面操作と提供開始を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "OpenAIヘルプ",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "12月14日の公式更新記録で対象契約と地域を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gemini-agent-personal-rollout",
+      "theme": "AI",
+      "title": "Geminiの個人向けエージェントが4カ国で提供開始",
+      "summary": "Googleは12月14日、Geminiアプリでメールや予定を参照しながら、複数の依頼を並行して進められる個人向けエージェントの提供を始めた。Gmailやカレンダーは利用者の接続が必要で、実行前に確認を求める場面がある。",
+      "whyItMatters": "検索や回答に加え、予定の変更や重要な連絡を把握して次の作業につなげる使い方が広がる。",
+      "impact": "対象は米国・カナダ・豪州・韓国の条件を満たす18歳以上の個人アカウント。対象言語で段階的に無料提供する。",
+      "caution": "日本はこの個人向けエージェントの開始対象に含まれていない。Gemini Liveの提供範囲は機能別に異なる。",
+      "references": [
+        {
+          "name": "Google Gemini",
+          "url": "https://gemini.google/release-notes/?tp=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開更新記録で提供対象の国・言語とアカウント要件を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/google-launches-gemini-ai-assistant-handle-emails-errands-2026-12-14/",
+          "publishedAt": "2026-12-14T18:11:27Z",
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で提供開始日と個人向け展開を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-dot-plus-outbound-email",
+      "theme": "AI",
+      "title": "ChatGPT Plusのdotが承認を得てメールを送信",
+      "summary": "OpenAIは12月15日の更新記録で、ChatGPT Plusへのdot専用メールアドレスの段階提供を告知した。Plus、Pro、Businessの対象者は、指定した相手への送信をdotに依頼し、返信の比較や整理も任せられる。",
+      "whyItMatters": "以前の受信用途に加え、複数の会場に空き状況を問い合わせるなど、外部との往復を含む作業まで任せられるようになる。",
+      "impact": "メールを転送したり会話にdotを加えたりして使う。送信内容と相手を承認済みの場合は、同じ送信について再確認を求めないことがある。",
+      "caution": "Enterpriseのプレビューは別条件で、管理者による有効化が必要。段階提供のためアカウントごとに利用可否が異なる。",
+      "references": [
+        {
+          "name": "OpenAIヘルプ",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "12月15日の公開リリースノートで送信条件と契約差を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "boj-december-tankan",
+      "theme": "日本経済",
+      "title": "日銀短観の大企業製造業DIがプラス27に",
+      "summary": "日銀は12月14日に12月短観の概要、15日に調査全容を公表した。大企業製造業の業況判断DIはプラス27だった。DIは景況が良いと答えた企業の割合から悪いと答えた割合を引いた指標。",
+      "whyItMatters": "企業が感じている景況を、業種や企業規模別に確認できる。全容には設備投資計画なども掲載される。",
+      "impact": "製造業の景況が良好と答えた企業の方が多い。雇用や賃金、取引先への波及を読むには、中小企業や非製造業の結果も合わせて見る必要がある。",
+      "caution": "企業への調査結果であり、実際の生産や賃金の伸びを直接測った値ではない。",
+      "references": [
+        {
+          "name": "日本銀行",
+          "url": "https://www.boj.or.jp/statistics/tk/zenyo/2026/index.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "調査全容の公表日と12月調査の掲載を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "Reuters（公開配信）",
+          "url": "https://www.newsweekjapan.jp/articles/-/343106",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で大企業製造業の業況判断DIを照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "jpcert-dotnet-domestic-impact",
+      "theme": "日本経済",
+      "title": "JPCERT/CCが.NETの脆弱性で国内被害の報告を確認",
+      "summary": "JPCERT/CCは12月15日、Microsoft .NET Frameworkの重大な脆弱性に関する注意喚起を更新し、国内組織から悪用が疑われる被害の報告を受けたと明らかにした。",
+      "whyItMatters": "企業の公開サイトや業務サービスが影響を受ける可能性があり、国内でも被害が報告されたことで更新の優先度が高まった。",
+      "impact": "対象を運用する組織は、公式情報で該当するWindowsと.NET Frameworkの更新を確認し、適用後の再起動と侵害の有無を確認する。",
+      "caution": "国内組織の報告に基づく注意喚起。すべての企業やWebサイトが対象になるわけではない。",
+      "references": [
+        {
+          "name": "JPCERT/CC",
+          "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "15日の国内被害追記と防御措置を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公式案内で悪用の確認と修正情報を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec15-close",
+      "theme": "株式投資",
+      "title": "日経平均は5万8198円、半導体関連に売り",
+      "summary": "12月15日の日経平均株価は前日比485円35銭安の5万8198円21銭で取引を終えた。下落率は0.83％で、半導体関連などの下げが目立った。",
+      "whyItMatters": "指数への寄与が大きい半導体関連が弱い一方、輸出関連株の一部は上昇した。指数の下げ幅だけでは、個々の銘柄の動きは分かりにくい。",
+      "impact": "指数に連動する投資信託でも、指数の構成銘柄や比率によって値動きは異なる。",
+      "caution": "15日の終値。市場の背景についての説明は報道時点の見方。",
+      "references": [
+        {
+          "name": "読売新聞（ライブドア掲載）",
+          "url": "https://news.livedoor.com/article/detail/33064405/",
+          "publishedAt": "2026-12-15T06:43:00Z",
+          "accessedAt": "2026-12-15T23:09:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で日経平均終値と業種別の動きを確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "OANDAラボ",
+          "url": "https://www.oanda.jp/lab-education/market_news/mn_1048972_202612151746/",
+          "publishedAt": "2026-12-15T08:46:00Z",
+          "accessedAt": "2026-12-15T23:09:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開の市場概況で終値と下落幅を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "oracle-fy27-q2-cloud-results",
+      "theme": "株式投資",
+      "title": "Oracleの四半期売上が38％増、クラウド基盤が伸びる",
+      "summary": "Oracleは12月14日、2027年5月期第2四半期の売上高が前年同期比38％増の221億ドルだったと発表した。クラウド基盤の売上は100億ドルで、前年同期比146％増えた。",
+      "whyItMatters": "AI関連の設備投資が先行する中、クラウド基盤の契約獲得だけでなく、実際の売上の伸びを確認できる決算となった。",
+      "impact": "今後は新規契約の売上計上時期や、設備投資と資金調達の負担が利益や現金収支にどう表れるかが焦点になる。",
+      "caution": "契約総額と当期売上高は異なる。将来の売上や投資収益を確約する数字ではない。",
+      "references": [
+        {
+          "name": "Oracle",
+          "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公式決算で全社とクラウド基盤の実績を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/oracle-rises-cloud-growth-eases-funding-worries-ai-fears-linger-2026-12-15/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で決算後の論点を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "unitedhealth-2027-outlook-filing",
+      "theme": "株式投資",
+      "title": "UnitedHealthが2027年の業績見通しを開示",
+      "summary": "米UnitedHealth Groupは12月15日付の米証券取引委員会提出書類で、2027年の売上高を4570億ドル超、調整後の1株利益を23.50ドル超とする見通しを示した。",
+      "whyItMatters": "保険大手が公表した利益と売上の見通しは、医療費や保険事業の採算を今後の決算と比較する基準になる。",
+      "impact": "同社は2026年の調整後1株利益を約20.75ドルと見込む。今後の決算では実績が会社見通しに沿うかを確認できる。",
+      "caution": "会社見通し。調整後利益は会計基準に基づく1株利益と定義が異なる。",
+      "references": [
+        {
+          "name": "米証券取引委員会提出資料",
+          "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開8-Kで2026年見込みと2027年の会社見通しを確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "g20-ai-rules-divide-dec15",
+      "theme": "国際情勢",
+      "title": "G20でAIの国際ルールを巡り米中欧に隔たり",
+      "summary": "米フロリダ州で12月15日に行われたG20首脳会議の議論で、トランプ米大統領は世界共通のAI規制に否定的な立場を示した。中国の習近平国家主席は国際的な協力組織を提唱し、欧州首脳らは共同の安全対策を求めた。",
+      "whyItMatters": "国境を越えて提供される技術を、各国がそれぞれ規制するのか、共通の基準を作るのかで主要国の立場が分かれた。",
+      "impact": "日本の企業にも関係する議論だが、今回の発言を受けて直ちに国内のAIサービスの利用条件が変わるわけではない。",
+      "caution": "首脳の発言と提案。国際ルールの成立や米中の合意は確認できていない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/",
+          "publishedAt": "2026-12-15T16:34:11Z",
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で米中欧の主張を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/g20-trump-xi-putin-ai-doral-82bb74d00ac9029900fabd2302971d4e",
+          "publishedAt": "2026-12-15T21:55:21Z",
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "総括記事で首脳間の立場の違いを照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "russia-ukraine-pow-exchange-dec15",
+      "theme": "国際情勢",
+      "title": "ロシアとウクライナが捕虜を500人ずつ交換",
+      "summary": "ウクライナとロシアは12月15日、双方が捕虜500人ずつを引き渡したと発表した。複数日にまたがる交換の初日に当たり、捕虜の帰還が実際に始まった。",
+      "whyItMatters": "戦闘が続く中でも捕虜の交換が実施された。前便の休戦合意の報道に続き、人道面で具体的な動きが確認された。",
+      "impact": "帰還した人とその家族に直接関わる進展となる。残る捕虜については、次の交換が実際に行われたかが焦点になる。",
+      "caution": "人数は双方の発表。今後予定される交換の完了や戦闘終結を示すものではない。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で初日の人数と両国発表を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で初日の交換を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "pretti-minnesota-state-charges",
+      "theme": "国際情勢",
+      "title": "ミネソタ州の検察が連邦職員を殺人罪で起訴",
+      "summary": "米ミネソタ州の検察は12月15日、1月の移民取り締まりへの抗議の際にアレックス・プレティさんが死亡した事件で、発砲した連邦国境警備職員の一人を殺人罪で起訴した。",
+      "whyItMatters": "連邦政府の移民取り締まりに伴う致死事件について、州側が刑事責任を問う手続きに踏み込んだ。州検察による起訴と連邦政府の取り締まり方針は別の手続きに当たる。",
+      "impact": "米国内では連邦職員の職務上の行為を州がどう裁けるかも関心事になる。今後は被告側の対応と裁判所での手続きが焦点。",
+      "caution": "起訴は検察側の主張を裁判にかける段階。有罪は確定していない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "訴追文書に基づく公開報道で起訴主体を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/immigration-shooting-charges-pretti-13f220fdaea462e9448726674133181d",
+          "publishedAt": "2026-12-15T19:36:21Z",
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "別報道で事件と起訴段階を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "food-tax-bill-enacted",
+      "theme": "日本政治",
+      "title": "食料品の消費税を1％にする法律が成立",
+      "summary": "食料品の消費税率を2027年4月から2年間、8％から1％へ引き下げる法律が12月14日に参院本会議で可決・成立した。就業者の負担を軽くする支援金も盛り込まれた。",
+      "whyItMatters": "参院の特別委員会では否決されていたが、本会議では与党に加えて一部の野党や無所属議員が賛成し、成立に至った。",
+      "impact": "家計には対象となる食料品の税負担が関わる。小売店などには価格表示や会計システムの対応が必要になる。",
+      "caution": "成立と税率の適用開始には間隔がある。支援金の対象要件や実際の給付時期は今後の案内を確認。",
+      "references": [
+        {
+          "name": "自民党",
+          "url": "https://www.jimin.jp/news/information/214841.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "与党公表で本会議の結果と支援金を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "TBS CROSS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3155223?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で施行時期と時限措置を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gsdf-reporting-timeline-inspection",
+      "theme": "日本政治",
+      "title": "陸自隊員死亡で報告の時系列を公表、全組織を監察へ",
+      "summary": "小泉防衛相は12月15日、陸上自衛隊員の死亡を巡り、9月25日の第一報は部外者主催の格闘技イベントに参加後に死亡したという内容だったと説明した。詳しい報告を得たのは12月8日以降で、14日に防衛省と自衛隊全体を対象とする特別防衛監察を指示した。",
+      "whyItMatters": "防衛相まで情報がどう届いたかが具体化した。特別防衛監察は法令順守や内部管理、報告の仕組みに問題がなかったかを調べる。",
+      "impact": "再発防止策には、部隊から幹部へ事実をどの時点で共有するか、安全上の問題をどう申告できるようにするかが関わる。",
+      "caution": "防衛省内の監察と警察の捜査は別。死亡に至る具体的な経緯や責任の判断は残っている。",
+      "references": [
+        {
+          "name": "防衛省",
+          "url": "https://www.mod.go.jp/j/press/kisha/2026/1215a.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "会見本文で第一報と監察指示の日時を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "FNN",
+          "url": "https://www.fnn.jp/articles/-/1171543",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で第一報に含まれた説明を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-boxoffice-vivant-kusuriya-dec14",
+      "theme": "芸能ニュース",
+      "title": "映画VIVANTが2週連続首位、薬屋のひとりごとは初登場2位",
+      "summary": "12月14日に発表された12月11〜13日の国内映画観客動員ランキングで、映画「VIVANT」が2週連続首位だった。新作の「劇場版 薬屋のひとりごと 亡妃の秘宝」は初登場2位で、公開3日間に約74万3000人を動員した。",
+      "whyItMatters": "前便までの公開初週の成績に続き、2週目にも首位を維持した。人気アニメの初の劇場版も上位に加わった。",
+      "impact": "年末の映画館で、テレビ発の実写作品とアニメの新作に観客が集まっている。上映時間や上映館は劇場ごとの案内で確認できる。",
+      "caution": "順位は対象週末の全国観客動員。累計興収の順位とは集計範囲が異なる。",
+      "references": [
+        {
+          "name": "興行通信社",
+          "url": "https://www.kogyotsushin.com/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開週間ランキングで発表日と順位を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "映画.com",
+          "url": "https://eiga.com/news/20261215/4/",
+          "publishedAt": "2026-12-14T22:00:00Z",
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で期間と新作の動員を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "m1-2026-final-and-repechage",
+      "theme": "芸能ニュース",
+      "title": "M-1決勝と敗者復活戦、20日の生放送に向けて審査体制",
+      "summary": "「M-1グランプリ2026」は12月12日に審査員を発表した。12月20日に敗者復活戦と決勝を放送し、敗者復活戦を勝ち抜いた1組が決勝に進む。15日の報道でも同日の年末特番編成が取り上げられた。",
+      "whyItMatters": "年末の主要なお笑い番組の未掲載情報として採用した。敗者復活戦から続けて見ると、最後の決勝出場枠がどう決まるかも追える。",
+      "impact": "公式サイトでは決勝を20日午後6時30分から案内している。敗者復活戦と決勝は開始時刻が異なる。",
+      "caution": "放送時刻や配信の扱いは最新の番組案内を確認。",
+      "references": [
+        {
+          "name": "M-1グランプリ公式",
+          "url": "https://www.m-1gp.com/?ar=yes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "公式ページで審査員発表日と決勝・敗者復活戦の案内を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/entertainment/news/202612150000594.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:08:37Z",
+          "usage": "facts-only",
+          "reviewNote": "15日公開の番組編成記事で放送日を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "ana-mileage-service-resumption",
+      "theme": "日本経済",
+      "title": "ANAの会員サービスが再開、貨物は新規受付停止が続く",
+      "summary": "ANAは12月14日午後9時ごろ、不正アクセスの兆候を検知して停止していたマイレージクラブの会員向けサービスを再開した。15日午前の時点で、ANAカーゴは新規貨物の受付停止が続いていた。",
+      "whyItMatters": "旅客向けの予約関連機能が戻った一方、貨物ではすでに受け付けた荷物を優先した。サービスごとに復旧段階が異なる。",
+      "impact": "利用者は会員ページやアプリで予約を確認できる。貨物を利用する事業者は受付の再開時期や既存の荷物の到着予定を個別に確認する必要がある。",
+      "caution": "15日の公表・報道時点で会員情報の流出は確認されていない。貨物の状況はその後変わる可能性がある。",
+      "references": [
+        {
+          "name": "ANA",
+          "url": "https://cad.www.ana.co.jp/ja/jp/special-notice/001661.html?p1=amc&p2=ja&p3=global",
+          "publishedAt": null,
+          "accessedAt": "2026-12-15T23:09:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開検索で参照できた公式告知の範囲で会員サービス再開時刻を確認。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        },
+        {
+          "name": "FNN",
+          "url": "https://www.fnn.jp/articles/FNN/1171607",
+          "publishedAt": "2026-12-15T02:22:00Z",
+          "accessedAt": "2026-12-15T23:09:38Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で会員向け再開、貨物受付停止、流出に関する説明を照合。確認できた事実を独自に記述し、本文・画像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
