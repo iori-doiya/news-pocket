@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "id": "2026-12-17-morning",
+  "issueDate": "2026-12-17",
+  "cutoffAt": "2026-12-16T23:00:16Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "gemini-mac-free-computer-use",
+      "theme": "AI",
+      "title": "Mac版Geminiの画面操作、日本の無料アカウントにも",
+      "summary": "Googleは12月15日、Mac版Geminiのコンピューター操作機能を無料の個人アカウントにも段階的に広げると告知した。日本を含む4カ国で、18歳以上が英語で利用できる。",
+      "whyItMatters": "手元のファイルやアプリをまたぐ作業を、別の仮想画面で進められる。",
+      "impact": "PDFから必要な情報を拾って入力するなどの反復作業を任せられる。アクセスするアプリは利用者が選べる。",
+      "caution": "Mac版の対象機能。日本語での提供は確認できていない。",
+      "references": [
+        {
+          "name": "Google Gemini",
+          "url": "https://gemini.google/release-notes/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-voice-beta",
+      "theme": "AI",
+      "title": "Claude CodeがWebとデスクトップで音声対話を試験提供",
+      "summary": "Anthropicは12月15日付の更新記録で、Web版とデスクトップ版のClaude Codeで音声対話を試験提供すると案内した。対象はPro、Max、Ultra、Team。",
+      "whyItMatters": "作業の指示や追加説明を、キーボードを使わずに伝える選択肢が増える。",
+      "impact": "コードを見ながら修正の意図を口頭で伝えられる。実際に加えられた変更は差分で確認できる。",
+      "caution": "ベータ段階。対象言語や利用環境は公式案内を確認。",
+      "references": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog?account=individual",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "ftc-google-gemini-children-settlement",
+      "theme": "AI",
+      "title": "米FTC、子どものGemini設定を巡りGoogleと10億ドルの和解案",
+      "summary": "米連邦取引委員会（FTC）は12月16日、子どものアカウントで保護者に明確な通知や同意取得をせずGemini関連機能を有効化したとしてGoogleを提訴し、10億ドルの支払いを含む和解案を公表した。",
+      "whyItMatters": "AIを検索など既存サービスへ組み込む際に、子ども向けの初期設定と保護者の同意が問われた。",
+      "impact": "米国での手続きだが、学校や家庭がAI機能を管理する仕組みに関わる。今後は裁判所の承認とGoogleの設定変更が焦点。",
+      "caution": "FTCの主張に基づく。裁判所の事件一覧上は手続き中。",
+      "references": [
+        {
+          "name": "米連邦取引委員会",
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "gmo-hosting-web-restarts-dec17",
+      "theme": "日本経済",
+      "title": "お名前.comとConoHa WING、Web表示を順次再開",
+      "summary": "GMOインターネットは、不正アクセスを受けて停止したお名前.comのレンタルサーバーとConoHa WINGについて、12月17日午前7時46分からWeb表示を順次再開したと公表した。",
+      "whyItMatters": "16日夜まで続いたWeb表示停止から復旧が進み、企業や個人のサイトがサーバー単位で戻り始めた。",
+      "impact": "利用者は自分のサーバーの再開通知を確認し、公開ページや問い合わせフォームが使えるか確かめられる。",
+      "caution": "全サーバーの復旧完了見込みは公表時点で未定。",
+      "references": [
+        {
+          "name": "GMOインターネット",
+          "url": "https://internet.gmo/info/news/6",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-november-trade-balance",
+      "theme": "日本経済",
+      "title": "11月の貿易赤字は1兆2166億円、輸入の伸びが輸出を上回る",
+      "summary": "財務省が12月16日に公表した11月の貿易統計速報で、輸出額は前年同月比11.5％増、輸入額は27.5％増だった。差し引きの貿易収支は1兆2166億円の赤字となった。",
+      "whyItMatters": "輸出額が増えても、輸入額がさらに伸びると貿易収支は赤字になる。",
+      "impact": "輸入を使う企業への影響を見るには、円相場と品目ごとの価格・数量も確認する必要がある。",
+      "caution": "金額ベースの速報。輸出入の数量は別の指標。",
+      "references": [
+        {
+          "name": "財務省貿易統計",
+          "url": "https://www.customs.go.jp/toukei/shinbun/happyou.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "Reuters（ニューズウィーク日本版掲載）",
+          "url": "https://www.newsweekjapan.jp/articles/-/343404",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で関連日付や発表内容を照合。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "tokiair-civil-rehabilitation-filing",
+      "theme": "日本経済",
+      "title": "トキエアが東京地裁に民事再生を申し立て",
+      "summary": "国土交通省東京航空局は12月15日、新潟空港を拠点とするトキエアが東京地裁へ民事再生手続きの開始を申し立てたと公表した。",
+      "whyItMatters": "民事再生は裁判所の監督の下で事業の立て直しを目指す手続きで、路線の運営や再建計画が焦点になる。",
+      "impact": "予約済みの利用者は搭乗予定便の運航状況や変更・払い戻しの案内を個別に確認したい。",
+      "caution": "申立ての段階。再生計画の認可とは別。",
+      "references": [
+        {
+          "name": "国土交通省東京航空局",
+          "url": "https://www.cab.mlit.go.jp/tcab/files/e9d427e78ea109eefea9ebfc059c31b5d4248cb2.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec16-close",
+      "theme": "株式投資",
+      "title": "日経平均は5万8033円、一時1300円超安から下げ幅を縮小",
+      "summary": "12月16日の東京市場で日経平均は前日比165円10銭安の5万8033円11銭で終了した。取引中には下げ幅が1300円を超えた。",
+      "whyItMatters": "終値の下落幅よりも取引時間中の変動が大きかった。TOPIXも前日を下回った。",
+      "impact": "国内株の値動きは、保有銘柄や連動する指数の違いによって異なる。",
+      "caution": "16日の取引実績。翌日以降の方向を示すものではない。",
+      "references": [
+        {
+          "name": "共同通信（OANDA掲載）",
+          "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121601001251/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "OANDAラボ",
+          "url": "https://www.oanda.jp/lab-education/market_news/mn_1049208_202612161753/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で関連日付や発表内容を照合。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "micron-apple-modem-memory-deal",
+      "theme": "株式投資",
+      "title": "MicronとApple、米国製の通信モデム向けメモリーを共同開発",
+      "summary": "MicronとAppleは12月16日、Appleが設計する5G通信用モデムに組み込むメモリーを共同開発すると発表した。Micronは米バージニア州の工場で生産する計画を示した。",
+      "whyItMatters": "AI向けとは異なる消費者機器向けメモリーでも、米国内の供給網を整える動きが進む。",
+      "impact": "投資家にとっては、量産の進捗と対象機器、契約が業績へ反映される時期が今後の確認点になる。",
+      "caution": "提携発表。個別製品への搭載や販売の開始とは別。",
+      "references": [
+        {
+          "name": "Micron",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-dec16-close",
+      "theme": "株式投資",
+      "title": "米S&P500が1.2％上昇、半導体株がけん引",
+      "summary": "現地12月16日の米株式市場では、S&P500が1.2％、ナスダック総合が1.5％上昇した。ダウ工業株30種平均も0.4％高だった。",
+      "whyItMatters": "前日まで下げていた主要指数が反発し、AI関連の半導体株が上昇を支えた。",
+      "impact": "米国株の投資信託でも、指数の構成や半導体銘柄の比率により実際の値動きは異なる。",
+      "caution": "各指数の当日終値に基づく騰落率。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で関連日付や発表内容を照合。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "us-china-g20-chip-talks",
+      "theme": "国際情勢",
+      "title": "米中首脳が半導体協力を協議、輸出の詳細は公表されず",
+      "summary": "トランプ米大統領は12月16日、前夜の習近平中国国家主席との会談で半導体協力とAIの安全対策を話し合ったと明らかにした。中国側も半導体で協力する方向を伝えた。",
+      "whyItMatters": "前便で扱った多国間のAI規制を巡る隔たりに続き、米中が輸出の扱いを個別に話し合ったことが明らかになった。",
+      "impact": "日本の半導体関連企業にとっても、米国の許可対象や中国向けの供給条件が今後の焦点になる。",
+      "caution": "対象製品や許可条件、関税休戦の延長は確認できていない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/g20-trump-xi-china-chips-lutnick-6a3237aa5d5662e831e13795d972e7eb",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で関連日付や発表内容を照合。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-russia-second-day-pow-return",
+      "theme": "国際情勢",
+      "title": "ロシアとウクライナ、捕虜交換2日目にさらに502人ずつ帰還",
+      "summary": "12月16日、ロシアとウクライナは捕虜をさらに502人ずつ交換した。前日の500人ずつと合わせ、2日間で計2004人が解放されたとAP通信が伝えた。",
+      "whyItMatters": "初日に続く引き渡しが実施され、戦争開始から最大規模の交換になった。",
+      "impact": "帰還者と家族に直接関わる進展で、今後の追加交換は双方が実際に引き渡しを行うかが焦点になる。",
+      "caution": "捕虜交換の実施。停戦の履行は別途確認が必要。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/34d78ab93323acf8ffc1656803792968",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "china-gansu-ningxia-earthquake",
+      "theme": "国際情勢",
+      "title": "中国北西部の地震で住宅被害、甘粛省などで救援",
+      "summary": "中国北西部の甘粛省と寧夏回族自治区の境界付近で12月14日早朝、マグニチュード5.8の地震が発生した。中国国営メディアを引用したReuters報道では、少なくとも62人が死亡し、住宅数千棟に被害が出た。",
+      "whyItMatters": "多数の住宅が被害を受け、救助だけでなく被災者の避難先と生活の確保が課題になった。",
+      "impact": "日本政府は中国側に見舞いの書簡を送った。被災地域の被害把握と復旧状況は現地当局の更新が焦点になる。",
+      "caution": "死者数は報道時点の集計。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/news/202612/index.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で関連日付や発表内容を照合。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "takaichi-trump-miami-summit",
+      "theme": "日本政治",
+      "title": "高市首相がトランプ大統領と会談、拉致問題で支持を確認",
+      "summary": "高市首相は現地12月15日、G20が開かれた米マイアミでトランプ大統領と約35分会談した。外務省は翌16日、北朝鮮による拉致問題の即時解決について米大統領から全面的な支持を得たと公表した。",
+      "whyItMatters": "拉致問題への協力を首脳間で確認した。日本政府にとって米国との連携は北朝鮮への働きかけに関わる。",
+      "impact": "今後は両政府が具体的にどう協力するか、実務レベルの発表が焦点になる。",
+      "caution": "外務省による会談概要。具体的な解決日程の公表は確認できていない。",
+      "references": [
+        {
+          "name": "外務省",
+          "url": "https://www.mofa.go.jp/mofaj/pageit_000001_03405.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/105/actions/202612/15summit.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で関連日付や発表内容を照合。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "kohaku-77-guest-judges",
+      "theme": "芸能ニュース",
+      "title": "紅白のゲスト審査員8人が決定、松坂桃李らが参加",
+      "summary": "NHKは12月16日、大みそかの第77回紅白歌合戦のゲスト審査員8人を発表した。俳優の松坂桃李、浜辺美波や、作家の朝井リョウらが審査を務める。",
+      "whyItMatters": "出場歌手に続いて審査に加わる顔ぶれが明らかになり、年末の放送内容が具体化した。",
+      "impact": "視聴者は放送前に、歌唱曲や曲順の追加発表を確認できる。",
+      "caution": "今回の発表はゲスト審査員。",
+      "references": [
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/entertainment/news/202612160000507.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "THE FIRST TIMES",
+          "url": "https://www.thefirsttimes.jp/news/0000366435/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で関連日付や発表内容を照合。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "record-award-68-first-performers",
+      "theme": "芸能ニュース",
+      "title": "日本レコード大賞、30日の生放送に向け出演曲を順次発表",
+      "summary": "TBSは12月14日、第68回日本レコード大賞の出演者・歌唱曲の第1弾を発表した。12月30日午後5時30分から生放送し、優秀作品賞の10作品から大賞を選ぶ。",
+      "whyItMatters": "受賞候補の発表に加え、年末の番組で披露される楽曲が具体化してきた。",
+      "impact": "視聴者は番組公式ページで賞ごとの候補と、出演・歌唱の追加情報を確認できる。",
+      "caution": "大賞と最優秀新人賞の結果は放送前の時点では未発表。",
+      "references": [
+        {
+          "name": "TBS",
+          "url": "https://www.tbs.co.jp/recordaward/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で記事の中心となる発表や数値を確認。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "日本作曲家協会",
+          "url": "https://www.jacompa.or.jp/record/68.php",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で関連日付や発表内容を照合。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "MUSINA",
+          "url": "https://media.musina.jp/japan-record-award-68th-2026/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-16T22:59:49Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で関連日付や発表内容を照合。確認した事実を独自に記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    }
+  ]
+}
