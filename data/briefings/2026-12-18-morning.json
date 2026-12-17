@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "id": "2026-12-18-morning",
+  "issueDate": "2026-12-18",
+  "cutoffAt": "2026-12-17T23:05:35Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "mistral-5-nano-flash",
+      "theme": "AI",
+      "title": "Mistralがモデルの重みを公開、NanoとFlashの2種",
+      "summary": "Mistralは12月17日、Mistral 5 NanoとFlashを発表した。両モデルの重みを公開し、Mistralの開発者基盤やOpenRouterでも利用できると案内した。",
+      "whyItMatters": "モデルを自社環境で動かす方法と、外部サービスを通じて使う方法を比較できる。",
+      "impact": "開発者は手元の計算資源や応答速度に合わせ、用途ごとにモデルを検証できる。",
+      "caution": "性能は提供元などの評価。動作条件とライセンスはモデルごとに確認。",
+      "references": [
+        {
+          "name": "Mistral",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gemini-titanium-limited-preview",
+      "theme": "AI",
+      "title": "Googleが防御向けGemini Titaniumを承認済み組織に提供",
+      "summary": "Googleは12月16日、サイバー防御に特化したGemini Titaniumを発表した。社内の一部チームと、追加審査を通過した外部の組織に提供する。",
+      "whyItMatters": "広く使われるソフトウェアの安全性を調べ、修正を進める防御チーム向けのモデル。",
+      "impact": "企業や利用者への主な波及は、対象製品の安全性向上を通じたものになる。",
+      "caution": "一般向けGeminiアプリへの追加ではない。性能はGoogleの発表による。",
+      "references": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "claude-desktop-dictation-dec17",
+      "theme": "AI",
+      "title": "Claudeデスクトップがショートカットでの音声入力を追加",
+      "summary": "Reutersによると、Anthropicは12月17日、キー操作で発話を文字にできるデスクトップ向けのQuick Writeを導入した。音声入力の対応言語も拡大した。",
+      "whyItMatters": "文章の下書きや長い指示を、別の文字起こしアプリを開かず入力しやすくなる。",
+      "impact": "入力中の音声は保存しないと同社は説明している。入力結果のテキストは保存される。",
+      "caution": "前便で扱ったClaude Codeの音声対話とは別の機能。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-2026-12-17/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gmo-hosting-recovery-progress-dec18",
+      "theme": "日本経済",
+      "title": "GMOのレンタルサーバー復旧は18日朝時点で20％",
+      "summary": "GMOインターネットは12月18日午前6時、お名前.comレンタルサーバーとConoHa WINGのWeb表示再開について、進捗は20％だと公表した。再開後も一部サイトで表示が正常に戻らない事象がある。",
+      "whyItMatters": "前便の順次再開から進捗が判明した。再開通知を受けたサイトでも表示確認が必要な場合がある。",
+      "impact": "サイト運営者はサーバー単位の通知を確認し、公開ページや注文・問い合わせの動作を点検できる。",
+      "caution": "復旧完了時刻は未定。最新版の公式告知では順次再開の開始時刻を17日午前8時としている。",
+      "references": [
+        {
+          "name": "GMOインターネット",
+          "url": "https://internet.gmo/info/news/6",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "php-security-releases-dec17",
+      "theme": "日本経済",
+      "title": "PHPが5系列でセキュリティ更新、サイト運営者は適用状況を確認",
+      "summary": "PHP開発チームは12月17日、8.2.37、8.3.38、8.4.29、8.5.14、8.6.1をセキュリティ更新として公開した。",
+      "whyItMatters": "PHPで動く業務サイトやWordPressに関係する。CMS本体の更新だけでは、PHPの修正が適用されない運用環境もある。",
+      "impact": "レンタルサーバー利用者は事業者の対応を確認し、自主管理では稼働中の系列と更新状況を点検できる。",
+      "caution": "ホスティング各社の適用時期は異なる。",
+      "references": [
+        {
+          "name": "PHP公式",
+          "url": "https://www.php.net/index.php",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "さくらインターネット",
+          "url": "https://help.sakura.ad.jp/notification/n-2719/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容または主要数値を照合。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "pizzahut-japan-breach-findings",
+      "theme": "日本経済",
+      "title": "日本ピザハット、オンライン注文関連で約407万件の漏えいを確認",
+      "summary": "日本ピザハットは12月16日、10月に公表した国内向けオンライン注文関連の不正アクセスについて、約407万件の顧客データが漏えいしたと発表した。",
+      "whyItMatters": "調査の続報で影響の規模が明らかになった。オンライン注文を利用した人は対象の案内を確認できる。",
+      "impact": "心当たりがある利用者は公式告知を確認し、同社を装う連絡に注意したい。",
+      "caution": "データ件数を被害者の実人数として扱うことはできない。",
+      "references": [
+        {
+          "name": "日本ピザハット",
+          "url": "https://corp.pizzahut.jp/info/5652",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "ケータイ Watch",
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2165706.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容または主要数値を照合。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec17-rebound",
+      "theme": "株式投資",
+      "title": "日経平均が1732円高、前日の下げから大きく反発",
+      "summary": "12月17日の東京株式市場で日経平均は前日より約1732円上昇し、5万9000円台で取引を終えた。",
+      "whyItMatters": "前日に一時大幅安となった後、翌営業日には大きく買い戻された。",
+      "impact": "日本株の投資信託も、連動する指数や保有銘柄によって上昇幅が異なる。",
+      "caution": "17日の終値比較。上昇が続くかは別途確認が必要。",
+      "references": [
+        {
+          "name": "日経平均プロフィル",
+          "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261217&idx=nk225",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "共同通信（熊本日日新聞掲載）",
+          "url": "https://www.kumanichi.com/articles/2069789",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容または主要数値を照合。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "micron-fy27-q1-record",
+      "theme": "株式投資",
+      "title": "Micronが四半期の最高売上と最高1株利益を発表",
+      "summary": "Micronは現地12月17日、2027年度第1四半期に売上高と1株利益が過去最高になったと発表した。両指標は会社が以前示した見通しの上限を上回った。",
+      "whyItMatters": "前便で扱ったAppleとの提携に続き、今回は既に終わった四半期の収益実績が確認できた。",
+      "impact": "投資家は今後の決算で、メモリー需要や設備投資の変化が売上・現金収支にどう表れるかを確認できる。",
+      "caution": "次の四半期については会社見通し。今回の実績とは区別する。",
+      "references": [
+        {
+          "name": "Micron",
+          "url": "https://micron.gcs-web.com/node/51311/pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容または主要数値を照合。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nasdaq-dec17-tech-rally",
+      "theme": "株式投資",
+      "title": "米ナスダック総合が4.1％高、AI関連株が上昇",
+      "summary": "現地12月17日の米株式市場では、ナスダック総合が4.1％上昇した。AI関連銘柄が買われ、ダウ工業株30種平均も1000ドル超上昇した。",
+      "whyItMatters": "16日の反発に続き、17日はハイテク株を含め上昇の幅が大きくなった。",
+      "impact": "米国株に連動する商品でも、指数の構成や為替により円換算の値動きが異なる。",
+      "caution": "17日の米国市場終値の動き。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容または主要数値を照合。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "eu-ukraine-accession-clusters",
+      "theme": "国際情勢",
+      "title": "EU首脳、ウクライナ加盟交渉の残る分野を年内に開く方向",
+      "summary": "12月17日付のReuters報道によると、EU首脳はウクライナの加盟交渉で残る分野を年内に開くことを期待すると、首脳会議の結論文書で示した。農業や環境などが関係する。",
+      "whyItMatters": "加盟候補国はEUの規則に沿えるかを分野ごとに交渉する。残りの分野へ進むための政治的な合意が得られた。",
+      "impact": "ウクライナは加盟に向けた協議を広げられるが、国内制度の調整と加盟国との協議が続く。",
+      "caution": "加盟が決まった段階ではない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/eu-leaders-agree-ukraine-can-take-further-step-membership-bid-2026-12-17/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-epstein-veto-house-vote",
+      "theme": "国際情勢",
+      "title": "米下院、記録追加公開法案への大統領拒否権を覆す票決",
+      "summary": "エプスタイン事件に関する政府記録の追加公開を求める法案にトランプ大統領が拒否権を行使した。現地12月17日、米下院は415対5で拒否権を覆す票決を行ったとReutersが報じた。",
+      "whyItMatters": "米国では上下両院がそれぞれ3分の2の賛成を得れば、大統領の署名なしで法案が成立する。議会と政権の間で記録公開を巡る対応が分かれた。",
+      "impact": "法案の手続きが終わった場合も、実際にどの資料がどの時点で出るかは政府の公表を確認する必要がある。",
+      "caution": "下院の結果を確認。上院の最終結果はこの便では確認していない。",
+      "references": [
+        {
+          "name": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/politics-news/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance-5093194",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us-senate-track-override-trump-veto-epstein-bill-2026-12-17/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容または主要数値を照合。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "ecb-december-rate-increase",
+      "theme": "国際情勢",
+      "title": "ECBが0.25ポイント利上げ、預金金利は2.75％へ",
+      "summary": "欧州中央銀行（ECB）は12月17日、主要3金利を0.25ポイント引き上げると決定した。市場で政策金利の目安となる預金ファシリティー金利は23日から2.75％となる。",
+      "whyItMatters": "ECBはエネルギー価格の影響が長引き、短期の物価上昇圧力が強まったと判断した。",
+      "impact": "ユーロ圏の借入条件や通貨の動きは、欧州と取引する日本企業にも関係する。",
+      "caution": "次回以降の金利変更は決定していない。",
+      "references": [
+        {
+          "name": "欧州中央銀行",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "ドイツ連邦銀行",
+          "url": "https://www.bundesbank.de/en/tasks/topics/ecb-raises-interest-rates-1019404",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容または主要数値を照合。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-security-documents-coalition-approval",
+      "theme": "日本政治",
+      "title": "安保3文書の改定案を与党が大筋了承",
+      "summary": "自民党と日本維新の会は12月17日、安全保障政策の方針を示す3文書の改定案を大筋で了承した。非核三原則の例外明記は見送り、原子力潜水艦の導入可否は2027年度をめどに判断する方向。",
+      "whyItMatters": "前便までに示されていた防衛費の議論から、装備と抑止の方針を含む案で与党内の調整が進んだ。",
+      "impact": "政府の最終文書を確認すれば、どの装備や同盟協力を検討し、いつ判断するかを追える。",
+      "caution": "与党の了承段階。閣議決定や個別装備の導入決定とは別。",
+      "references": [
+        {
+          "name": "FNN",
+          "url": "https://www.fnn.jp/articles/-/1173268",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "時事通信（nippon.com掲載）",
+          "url": "https://www.nippon.com/ja/articles/-/59097",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容または主要数値を照合。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gsdf-training-death-arrests-dec17",
+      "theme": "日本政治",
+      "title": "陸自隊員の死亡を巡り5人逮捕、防衛相が国会で報告経緯を説明",
+      "summary": "陸上自衛隊員が私的な訓練に参加した後に死亡した事件で、12月17日に現役自衛官ら5人が逮捕されたとTBSが報じた。小泉防衛相は国会で、省内から受けた報告の経緯と自身の責任について答弁した。",
+      "whyItMatters": "前便の防衛省の監察指示に加え、警察の捜査と国会での説明が進んだ。",
+      "impact": "省内でいつ事実を把握し、どう共有したかは、再発防止策を考えるうえで重要になる。",
+      "caution": "逮捕の段階。有罪や事件の全容は確定していない。",
+      "references": [
+        {
+          "name": "TBS",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3165382?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "TBS CROSS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3165577?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容または主要数値を照合。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "prism-rotterdam-festival-selection",
+      "theme": "芸能ニュース",
+      "title": "髙橋海人の主演映画『プリズム』がロッテルダム国際映画祭へ",
+      "summary": "配給元は12月16日、King & Princeの髙橋海人が映画で初主演する『プリズム』が第56回ロッテルダム国際映画祭に正式出品され、プレミア上映されると発表した。",
+      "whyItMatters": "日本での一般公開に先立ち、海外の観客や映画関係者が作品を見る機会が決まった。",
+      "impact": "国内では2027年3月5日からの公開が案内されている。",
+      "caution": "映画祭への出品決定。受賞を示すものではない。",
+      "references": [
+        {
+          "name": "カルチュア・パブリッシャーズ",
+          "url": "https://www.culture-pub.jp/news/835.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "映画.com",
+          "url": "https://secure.eiga.com/news/20261216/23/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容または主要数値を照合。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nhk-jokei-boogie-drama",
+      "theme": "芸能ニュース",
+      "title": "中井貴一がNHKの連続ドラマ『女系ブギウギ』で主演",
+      "summary": "12月17日、中井貴一主演のNHKドラマ『女系ブギウギ』の制作が発表された。東京・深川を舞台にしたホームコメディーで、2027年4月4日から全10話を予定する。",
+      "whyItMatters": "主演と放送時期が明らかになり、来春のNHKドラマの編成が具体化した。",
+      "impact": "NHK BSとBSプレミアム4Kで日曜午後10時から放送予定。",
+      "caution": "制作発表時点の放送予定。",
+      "references": [
+        {
+          "name": "ステラnet",
+          "url": "https://www.steranet.jp/articles/131908",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で本文に用いた発表内容や数値を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "ENCOUNT",
+          "url": "https://encount.press/archives/1117331/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-17T23:05:16Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容または主要数値を照合。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
