@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "id": "2026-12-19-morning",
+  "issueDate": "2026-12-19",
+  "cutoffAt": "2026-12-18T23:00:04Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "boj-dec18-rate-hike",
+      "theme": "日本経済",
+      "title": "日銀が政策金利を1.5％に引き上げ",
+      "summary": "日銀は12月18日、政策金利の誘導目標を1.25％から1.5％に引き上げると決めた。金融政策決定会合の採決は賛成7、反対2だった。",
+      "whyItMatters": "物価上昇の圧力が続く中、日銀は金融緩和の度合いを調整した。",
+      "impact": "預金や変動型住宅ローンの金利に影響しうる。適用日や変更幅は金融機関・契約ごとに異なる。",
+      "caution": "今回の決定で今後の利上げ時期まで確定したわけではない。",
+      "references": [
+        {
+          "name": "日本銀行",
+          "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "TBS",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3168657?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-november-cpi-dec18",
+      "theme": "日本経済",
+      "title": "11月の消費者物価は2.5％上昇、生鮮食品を除くと2.6％",
+      "summary": "総務省統計局が12月18日に公表した11月の全国消費者物価指数は、前年同月比2.5％上昇した。生鮮食品を除いた指数は2.6％、生鮮食品とエネルギーを除いた指数は2.2％上昇した。",
+      "whyItMatters": "複数の指数を比べることで、生鮮食品やエネルギーの価格も含めた家計全体の変化と、それらを除いた変化を確認できる。",
+      "impact": "家庭ごとの支出は、食費や光熱費などの構成によって全国平均と異なる。",
+      "caution": "前年同月比。前月から同じ幅で上がったという意味ではない。",
+      "references": [
+        {
+          "name": "総務省統計局",
+          "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gmo-hosting-recovery-progress-dec19",
+      "theme": "日本経済",
+      "title": "GMOのレンタルサーバー復旧、19日朝に70％",
+      "summary": "GMOインターネットによると、19日午前6時のお名前.comレンタルサーバーとConoHa WINGのWeb表示再開の進捗率は70％だった。前日の午前6時は20％、19日午前2時は55％だった。",
+      "whyItMatters": "18日朝便の時点から再開したサーバーが増えたが、全体の復旧は続いている。",
+      "impact": "サイト運営者は自分のサーバーの再開通知を確認し、トップページや問い合わせ、決済などを点検できる。",
+      "caution": "70％は全体の進捗。個別サイトの復旧を保証する数値ではない。",
+      "references": [
+        {
+          "name": "GMOインターネット",
+          "url": "https://internet.gmo/info/news/6",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "openai-live-12-video",
+      "theme": "AI",
+      "title": "ChatGPTの音声会話にLive 1.2、スマホでカメラや画面を共有",
+      "summary": "OpenAIは12月18日、GPT-Live-1.2の発表とChatGPT音声モードへの段階提供を告知した。FreeとGoは音声のみ、PlusとProではiOS・AndroidアプリのChatやWorkでカメラや画面を共有しながら会話できる。",
+      "whyItMatters": "資料やアプリを見せながら、表示中の内容について声で質問できる。",
+      "impact": "操作手順の確認や、目の前の資料を見ながら相談する用途に使える。",
+      "caution": "画面共有の提供先はスマホアプリ。APIやCodexの提供条件とは別に確認が必要。",
+      "references": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "OpenAIヘルプ",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-dot-apple-watch",
+      "theme": "AI",
+      "title": "Apple Watch版ChatGPTからdotの返信や通話が可能に",
+      "summary": "OpenAIは12月17日、Apple WatchのChatGPTアプリでdotからのメッセージを見たり、返信やアプリ内の音声通話をしたりできるようになったと案内した。",
+      "whyItMatters": "外出中に毎回iPhoneを取り出さずに、dotからの連絡を確認して返せる。",
+      "impact": "iPhoneでサインインした後、Apple WatchはWi-Fiや対応するモバイル通信を使って接続できる。",
+      "caution": "利用可否はApple WatchとChatGPT側の環境に依存する。",
+      "references": [
+        {
+          "name": "OpenAIヘルプ",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-dec18-close",
+      "theme": "株式投資",
+      "title": "日経平均は6万482円35銭、716円高で続伸",
+      "summary": "12月18日の東京市場で、日経平均は前日比716円39銭高の6万482円35銭で終了した。前日に続き上昇し、終値で6万円台に乗せた。",
+      "whyItMatters": "米国のテクノロジー株上昇後の東京市場でも、AIや半導体関連が買われた。",
+      "impact": "日本株の投資信託は、指数や保有銘柄によって上昇幅が異なる。",
+      "caution": "18日の取引実績。翌営業日以降の方向を示さない。",
+      "references": [
+        {
+          "name": "岩井コスモ証券",
+          "url": "https://www.iwaicosmo.co.jp/investment/market/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "松井証券",
+          "url": "https://finance.matsui.co.jp/news/650961/index",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-dec18-close",
+      "theme": "株式投資",
+      "title": "米S&P500が1.5％上昇、主要3指数そろって高く",
+      "summary": "現地18日の米株式市場でS&P500は1.5％高の7301.33だった。ダウ工業株30種平均は1.2％、ナスダック総合は1.9％上昇した。",
+      "whyItMatters": "17日の大幅反発に続き、18日の終値でも主要株価指数が上昇した。",
+      "impact": "円で保有する米国株関連商品は、株価指数の騰落に加えて為替の影響も受ける。",
+      "caution": "18日終値の比較であり、将来の値動きを示すものではない。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "cybozu-fy2027-outlook",
+      "theme": "株式投資",
+      "title": "サイボウズが2027年12月期の営業利益113億円を予想",
+      "summary": "サイボウズは12月17日の適時開示で、2027年12月期の連結売上高を465億4600万円、営業利益を113億2500万円と見込むと発表した。",
+      "whyItMatters": "クラウドサービス事業の成長と、費用を差し引いた収益性を今後の実績と比較する基準になる。",
+      "impact": "投資家は、契約の拡大や新サービスへの費用が実際の売上と営業利益にどう表れるかを確認できる。",
+      "caution": "会社が示した次期見通しで、確定した決算実績ではない。",
+      "references": [
+        {
+          "name": "適時開示（ティッカーコード掲載）",
+          "url": "https://ticker-code.com/disclosure/tdnet/140120261216597974",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "適時開示（MONEY BOX掲載）",
+          "url": "https://moneybox.jp/disclosure/article.php?id=1301657",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-epstein-law-after-veto",
+      "theme": "国際情勢",
+      "title": "米議会が拒否権を覆し、エプスタイン事件記録の追加公開法が成立",
+      "summary": "米議会は12月17日、エプスタイン事件関連の記録追加公開を求める法案への大統領拒否権を上下両院で覆した。18日の報道では、成立した法律を巡り司法省の対応が焦点になっている。",
+      "whyItMatters": "前便で確認した下院の票決から、上院も必要な賛成を得て成立に至った。両院でそれぞれ3分の2以上の賛成があれば、大統領の署名は不要になる。",
+      "impact": "今後は司法省がどの記録をいつ公開するかが焦点になる。",
+      "caution": "法律の成立と個々の記録の公開は別の段階。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/a0be60f3deac7462210d17fae47f2cb0",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/18/jeffrey-epstein-files-law-lawsuit-justice-department-01220211",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "eu-ukraine-funding-deferred",
+      "theme": "国際情勢",
+      "title": "EU、ウクライナ支援の資金問題を次の首脳会議で再協議へ",
+      "summary": "12月17日の欧州理事会の会議結論を伝えた報道によると、EU首脳はウクライナの資金支援について次の首脳会議で改めて検討することにした。",
+      "whyItMatters": "前便で扱ったEU加盟交渉の進展とは別に、ウクライナの財政を支えるための資金調達には協議が残った。",
+      "impact": "ウクライナ側にとっては、支援の規模や資金が届く時期が財政運営に関わる。",
+      "caution": "今回確認したのは再協議の方針。新たな支援の金額や実施は未確定。",
+      "references": [
+        {
+          "name": "Interfax Ukraine",
+          "url": "https://en.interfax.com.ua/news/general/1253708-amp.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "Censor.NET",
+          "url": "https://censor.net/en/news/4039123/eu-has-postponed-decision-on-funding-for-ukraine-the-issue-will-be-revisited-at-next-summit",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-us-jet-delivery-dec18",
+      "theme": "国際情勢",
+      "title": "台湾が米国から遅れていた機体を追加受領",
+      "summary": "AP通信によると、台湾は12月18日、米国からF-16V戦闘機3機を新たに受け取った。引き渡しは以前から遅れていた。",
+      "whyItMatters": "米国の台湾への防衛装備供与について、契約や方針表明から実際の引き渡しに進んだ。",
+      "impact": "台湾を巡る米中関係にも関わり、今後は残りの納入状況が確認点になる。",
+      "caution": "今回確認できたのは追加の引き渡し。調達全体の完了とは別。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/7a740e7bca3bac19d2c911d248d4cd9e",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-security-documents-cabinet-decision",
+      "theme": "日本政治",
+      "title": "政府が安保3文書を閣議決定、防衛力整備の方針を更新",
+      "summary": "政府は12月18日、国家安全保障戦略、国家防衛戦略、防衛力整備計画を閣議決定した。外交・安全保障の基本方針、防衛政策、今後の整備計画を示す文書だ。",
+      "whyItMatters": "前便で報じた与党の了承から、政府としての正式決定に進んだ。今後の予算や制度の検討の前提になる。",
+      "impact": "政府の財源確保方針は、今後の予算案や税制の審議で家計・企業にも関わりうる。",
+      "caution": "文書の閣議決定。個別の増税や予算が成立した段階ではない。",
+      "references": [
+        {
+          "name": "内閣官房",
+          "url": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/index.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "外務省",
+          "url": "https://www.mofa.go.jp/mofaj/fp/nsp/pageit_000001_03415.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-r9-coalition-tax-outline",
+      "theme": "日本政治",
+      "title": "与党が2027年度税制改正大綱を決定、子育て支援や車の税制に方針",
+      "summary": "自民党は12月18日、日本維新の会と協議した2027年度税制改正大綱の決定を公表した。家事支援・ベビーシッター利用に関する税制の創設や、車の重量と環境性能に着目した新しい仕組みを盛り込んだ。",
+      "whyItMatters": "大綱は今後の税制改正案の方向を示す。子育てと仕事の両立支援や、車を持つ人の負担に関係する。",
+      "impact": "実際にどの世帯や車が対象になるか、政府の法案と国会審議で確認する必要がある。",
+      "caution": "与党大綱の決定であり、税制改正法の成立や施行とは別。",
+      "references": [
+        {
+          "name": "自由民主党",
+          "url": "https://www.jimin.jp/news/policy/214884.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "共同通信（熊本日日新聞掲載）",
+          "url": "https://kumanichi.com/articles/2070099",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "kohaku-77-song-list",
+      "theme": "芸能ニュース",
+      "title": "紅白が曲目を発表、サカナクションは2曲を披露へ",
+      "summary": "NHKは12月18日、第77回紅白歌合戦の曲目を発表した。サカナクションは『夜の踊り子』など2曲を予定し、ピンク・レディーらはメドレーを披露する。",
+      "whyItMatters": "前便で扱ったゲスト審査員に続き、大みそかに歌われる楽曲が具体化した。",
+      "impact": "視聴者は出演者ごとの曲目を確認できる。放送中の出演タイミングは曲順の発表が手がかりになる。",
+      "caution": "曲目発表時点の情報。",
+      "references": [
+        {
+          "name": "タワーレコード Mikiki",
+          "url": "https://mikiki.tokyo.jp/articles/-/47037",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "ORICON NEWS（BS11掲載）",
+          "url": "https://www.bs11.jp/oricon-news/music/2500073/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "jinsei-konta-theatrical-release",
+      "theme": "芸能ニュース",
+      "title": "せいや原作の映画『人生を変えたコント』が公開",
+      "summary": "霜降り明星のせいやによる半自伝小説を映画化した『人生を変えたコント』が18日に公開された。主演はなにわ男子の大橋和也。",
+      "whyItMatters": "お笑い芸人自身の経験をもとにした物語が、舞台やテレビとは異なる形で劇場公開された。",
+      "impact": "上映館や時間は作品の配給元・劇場の案内で確認できる。",
+      "caution": "公開日の情報。興行成績は別途発表を待つ。",
+      "references": [
+        {
+          "name": "アスミック・エース",
+          "url": "https://www.asmik-ace.co.jp/works/lineup/19098/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "CINEMA FACTORY",
+          "url": "https://www.cinema-factory.jp/2026/12/18/120775/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "m1-2026-repechage-blocks",
+      "theme": "芸能ニュース",
+      "title": "M-1敗者復活戦の組み分けが決定、21組が決勝の1枠を争う",
+      "summary": "M-1グランプリ2026の敗者復活戦のブロック分けが18日に発表された。12月20日の敗者復活戦では、準決勝で敗れた21組が決勝最後の1枠を争う。",
+      "whyItMatters": "前便で紹介した放送日と審査体制に続き、組み合わせが具体化した。",
+      "impact": "敗者復活戦は20日午後3時、決勝は同日午後6時30分から放送予定。",
+      "caution": "ブロック分けの発表。決勝進出者は当日の審査で決まる。",
+      "references": [
+        {
+          "name": "ORICON NEWS（BS11掲載）",
+          "url": "https://www.bs11.jp/oricon-news/sp/entertainment/2500780/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "公開報道（ライブドア掲載）",
+          "url": "https://news.livedoor.com/article/detail/33097397/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-18T22:59:31Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で発表内容や日付を確認。必要な事実を独自に記述し、見出し・本文・画像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
