@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "id": "2026-12-20-morning",
+  "issueDate": "2026-12-20",
+  "cutoffAt": "2026-12-19T23:02:24Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "hokkaido-offshore-earthquake-alert",
+      "theme": "日本経済",
+      "title": "北海道東方沖で震度5強、太平洋沿岸に後発地震への注意情報",
+      "summary": "12月18日21時54分ごろ、北海道東方沖を震源とする地震が発生し、別海町で震度5強を観測した。気象庁は19日、地震の規模をモーメントマグニチュード7.1と評価し、後発地震注意情報を発表した。中標津町では役場の天井の一部が落下した。",
+      "whyItMatters": "施設の被害が確認され、北海道から千葉県にかけての対象地域では、普段の生活を送りながら地震や津波への備えを見直す局面に入った。",
+      "impact": "津波浸水が想定される地域では避難先と経路を確認し、勤務先や店舗でも自治体の案内に沿って対応を確認できる。",
+      "caution": "後発地震の発生時刻や場所を予知する情報ではない。詳細は気象庁と自治体の案内を確認。",
+      "references": [
+        {
+          "name": "気象庁",
+          "url": "https://www.data.jma.go.jp/eew/data/nceq/index.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "注意情報の本文で評価値、対象地域と防災上の呼びかけを確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "北海道文化放送（FNN）",
+          "url": "https://www.fnn.jp/articles/-/1174929",
+          "publishedAt": "2026-12-19T18:00:00+09:00",
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で中標津町役場の施設被害を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gmo-hosting-recovery-progress-dec20",
+      "theme": "日本経済",
+      "title": "GMOのWeb表示再開が95％に、20日朝まで同水準",
+      "summary": "GMOインターネットは、お名前.comレンタルサーバーとConoHa WINGのWeb表示再開が19日22時に95％に達し、20日6時も同水準だったと公表した。前便で伝えた19日6時時点は70％だった。",
+      "whyItMatters": "復旧が進む一方、20日朝にも再開待ちの利用者が残っている。",
+      "impact": "店舗や業務サイトの運営者は契約先の個別通知を見て、再開後に注文や問い合わせの動作を確認できる。",
+      "caution": "全体の進捗率。次回の報告予定は20日10時で、全面再開の時刻とは別。",
+      "references": [
+        {
+          "name": "GMOインターネット",
+          "url": "https://internet.gmo/info/news/6/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式の時系列で19日夜と20日朝の進捗、次回報告予定を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "honda-training-aircraft-recovered-dec19",
+      "theme": "日本経済",
+      "title": "愛媛沖で本田航空の訓練機を引き揚げ、原因調査へ",
+      "summary": "12月11日に大分空港を離陸した本田航空の訓練機が墜落した事故で、19日に愛媛県佐田岬沖の海底から機体が引き揚げられた。同社は17日に乗員3人の死亡を発表していた。",
+      "whyItMatters": "機体の回収により、運輸安全委員会が実物を調べて事故原因を検討できる段階に進んだ。",
+      "impact": "航空訓練の運用や機体整備に関する再発防止策は、今後の調査結果が判断材料になる。",
+      "caution": "墜落原因は調査中で、機体や運航上の問題は特定されていない。",
+      "references": [
+        {
+          "name": "大分放送",
+          "url": "https://newsdig.tbs.co.jp/articles/obs/3169734",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で引き揚げと運輸安全委員会の調査を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "本田航空",
+          "url": "https://honda-air.co.jp/news/company-news/1030/",
+          "publishedAt": "2026-12-17T19:50:00+09:00",
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "事業者の公表で乗員の死亡確認日と調査への協力方針を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gemini-helium-rollout",
+      "theme": "AI",
+      "title": "GoogleがGemini Heliumを提供開始、アプリとAPIに順次展開",
+      "summary": "Googleは12月18日、処理量が多い業務や複数工程のコーディング向けに設計したGemini Heliumを発表した。GeminiアプリやGemini API、Google AI Studioなどに順次展開する。",
+      "whyItMatters": "同じモデルをアプリで試し、開発者はAPIで繰り返し実行する業務に組み込める。",
+      "impact": "利用者は文書整理やコード作業で使い勝手を試せる。Google検索のAIモードではGoogle AI ProとUltraの利用者が対象。",
+      "caution": "提供は段階的。速度やコストの改善はGoogleの評価で、実際の結果は用途による。",
+      "references": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表本文で発表日、用途、提供先と検索の対象プランを確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-realtime-voice-api",
+      "theme": "AI",
+      "title": "Metaの音声AIがAPIに登場、会話中に別の処理を委ねられる",
+      "summary": "Metaは12月17日、音声でやり取りするMuse Realtime Voiceを発表した。Museの音声機能に使われ、開発者にもMeta Model APIで提供される。調べ物や処理を別のモデルや既存のエージェントに委ねながら会話を続けられる。",
+      "whyItMatters": "音声の受け答えと、検索や業務処理を担当する仕組みを組み合わせて開発できる。",
+      "impact": "既存の業務支援ツールに音声窓口を加える開発者は、会話部分と処理部分を接続して試せる。",
+      "caution": "APIはセッション1分あたり0.02米ドルと案内。別に呼び出すモデルの費用も確認が必要。",
+      "references": [
+        {
+          "name": "Meta AI Research",
+          "url": "https://research.meta.ai/blog/muse-realtime-voice",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "研究ブログ本文で発表日、Museへの採用と開発者向け提供を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "Meta開発者向けブログ",
+          "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice?project_id=1775916636764246",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "開発者向け説明で処理の委任方式とセッション料金を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-glimmer-15-local",
+      "theme": "AI",
+      "title": "Metaが端末向けMuse Glimmer 1.5の重みを公開",
+      "summary": "Metaは12月18日、300億パラメーターのMuse Glimmer 1.5を発表した。PCなどで動かす用途を想定したモデルで、通常精度版に加え、必要なメモリー量を抑えた量子化版も公開した。",
+      "whyItMatters": "クラウドに送らず端末内でコード作業や複数工程の処理を試せるモデルが増えた。",
+      "impact": "開発者は利用条件と端末のメモリーを確認し、外部通信を使わない作業に適するか検証できる。",
+      "caution": "実際の速度は構成によって異なる。第三者への再配布や業務利用には公開ライセンスを確認。",
+      "references": [
+        {
+          "name": "Meta AI Research",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表で公開日、パラメーター数、通常精度版と量子化版を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "Meta モデル一覧",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式モデルページで重み公開と端末向けの提供形態を照合。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nike-fy27-q2-results",
+      "theme": "株式投資",
+      "title": "ナイキの9〜11月期、売上高11％減で営業利益も減少",
+      "summary": "ナイキが米国時間12月17日に発表した2027年5月期第2四半期の売上高は110億ドルで、前年同期比11％減だった。粗利益率は0.2ポイント上昇して40.8％、営業利益は18％減の8億2000万ドルだった。",
+      "whyItMatters": "商品の販売で得られる粗利益率が改善する一方、売上の減少が続き、営業段階の利益も縮んだ。",
+      "impact": "投資家は今後の決算で、販売規模の回復と利益率の改善が同時に進むかを比較できる。",
+      "caution": "対象は11月30日までの四半期。会社の戦略が今後の業績を保証するものではない。",
+      "references": [
+        {
+          "name": "NIKE 投資家向け発表",
+          "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "会社発表で対象期間、売上高、粗利益率と営業利益を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "carnival-fy2026-results",
+      "theme": "株式投資",
+      "title": "クルーズ大手カーニバルの通期売上高、277億ドルで過去最高",
+      "summary": "カーニバルは12月18日、2026年度の売上高が277億ドル、純利益が30億ドルだったと発表した。四半期配当を33％増やすことも公表した。",
+      "whyItMatters": "旅行需要が支えとなって通期売上高は過去最高になった。ただし第4四半期には燃料価格上昇によるコスト増があった。",
+      "impact": "クルーズ株を見る際は、予約や料金だけでなく、燃料費が利益にどう影響するかも比較材料になる。",
+      "caution": "純利益と会社独自の調整後純利益は異なる。翌年度の会社見通しは確定実績ではない。",
+      "references": [
+        {
+          "name": "カーニバル（米SEC提出資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "提出資料の決算発表で通期数値、増配と第4四半期の燃料費の説明を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-entity-list-japan-dec18",
+      "theme": "国際情勢",
+      "title": "米輸出規制リストに日本所在3社、計47の企業・個人などを追加",
+      "summary": "米商務省産業安全保障局は12月18日付で、日本所在の3社を含む47の企業・個人などを輸出規制リストに追加した。対象との一定の輸出、再輸出や国内移転には米当局の許可が関わる。",
+      "whyItMatters": "先端半導体の流出を防ぐ米国の規制が、日本を含む供給網の取引先にも及んだ。",
+      "impact": "対象と取引する事業者には、品目や取引の形態ごとに米国の輸出管理規則が適用されるか確認する必要が生じる。",
+      "caution": "行政上の指定であり、刑事事件での有罪認定とは別。日本の全企業への一律規制でもない。",
+      "references": [
+        {
+          "name": "米商務省規則（公開事前閲覧文書）",
+          "url": "https://omb.report/downloads/federal-register-public-inspection-additions-and-revisions-to-the-entity-list/pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公開の規則文書で追加数と12月18日の発効日を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "熊本朝日放送",
+          "url": "https://www.kab.co.jp/news/article/17147711",
+          "publishedAt": "2026-12-19T19:25:00+09:00",
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で日本所在3社が含まれることを確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "trump-kim-meeting-intent-dec18",
+      "theme": "国際情勢",
+      "title": "トランプ氏、米朝首脳会談の来年開催に意欲",
+      "summary": "トランプ米大統領は米国時間12月18日、韓国の李在明大統領との会談の冒頭で、2027年中に北朝鮮の金正恩氏との会談が設定されるとの見方を示した。韓国と北朝鮮の対話にも期待を示した。",
+      "whyItMatters": "米朝の直接対話は、朝鮮半島の核問題や地域の安全保障を巡る外交の動きを見る材料になる。",
+      "impact": "日本にとっては、会談が具体化した場合に何が議題になるか、日米韓の協議がどう進むかが焦点。",
+      "caution": "米大統領の発言段階。北朝鮮側の同意や開催日は確認できていない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/trump-says-meeting-with-north-korean-leader-will-be-scheduled-next-year-2026-12-18/",
+          "publishedAt": "2026-12-18T21:46:30Z",
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で米韓首脳会談の冒頭発言と北朝鮮側への照会状況を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/55b3f6798eb92913e829684806f891f6",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で確認できた公開見出しで、大統領が来年の対話に言及した点を照合。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-coons-iran-war-oversight",
+      "theme": "国際情勢",
+      "title": "次期米上院外交委員長、イラン開戦の経緯を調べる方針",
+      "summary": "米上院外交委員会の次期委員長となる民主党のクリス・クーンズ議員は、12月19日付のReuters報道で、トランプ政権がイランとの戦争に入った経緯を調べる考えを示した。",
+      "whyItMatters": "議会による政権監視の焦点は、武力行使に至る判断をどう検証し、予算を通じてどこまで関与するかにある。",
+      "impact": "米国内では開戦の判断や議会への説明が争点になる。今後は委員会が実際に公聴会などの日程を決めるかが焦点。",
+      "caution": "次期委員長の方針表明。委員会の正式決定や軍事行動を制限する採決とは別。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/",
+          "publishedAt": "2026-12-19T11:03:45Z",
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で読めたインタビューの公開部分で本人の意向と議会の予算権への言及を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-fy2027-budget-coalition-outline",
+      "theme": "日本政治",
+      "title": "与党が来年度の予算編成方針、物価対策と重点投資を明記",
+      "summary": "与党は12月18日、2027年度の予算編成大綱を決めた。現役世代への支援や燃料・光熱費への対応、半導体や防災などへの投資を掲げ、既存基金の国庫返納など歳出の見直しも示した。",
+      "whyItMatters": "前便で伝えた税制改正大綱に加え、与党が来年度予算でどの支出を重視するかを示した。",
+      "impact": "家計向け支援の対象や時期、自治体や事業者が利用できる事業は、政府予算案や制度の詳細で確認できる。",
+      "caution": "与党の編成方針。個別の予算額、支給条件や開始日はここでは確定していない。",
+      "references": [
+        {
+          "name": "自由民主党",
+          "url": "https://www.jimin.jp/news/policy/214885.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "与党の公式発表で決定日、歳出改革と予算上の重点分野を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-lower-house-seat-bill-delayed",
+      "theme": "日本政治",
+      "title": "衆院定数削減法案、参院で21日の審議入り見送り",
+      "summary": "衆議院議員の定数を減らす法案を巡り、自民党は12月18日、参院の特別委員会で21日に審議を始めるよう提案した。立憲民主党は首相出席の予算委員会の集中審議を求め、与野党は審議日程で合意しなかった。",
+      "whyItMatters": "選挙で選ぶ議席の配分に関わる法案で、会期末の23日までに残る審議の日数が少なくなった。",
+      "impact": "有権者に関わる制度変更が進むかは、参院の委員会日程と法案の扱いが次の確認点になる。",
+      "caution": "審議入りを巡る調整段階。定数削減が成立したわけではない。",
+      "references": [
+        {
+          "name": "時事通信（nippon.com掲載）",
+          "url": "https://www.nippon.com/ja/articles/-/59218",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で21日の審議入り見送りと与野党の対応を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "共同通信（熊本日日新聞掲載）",
+          "url": "https://kumanichi.com/articles/2070646",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で会期末の日付と審議日程の調整を照合。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "haneda-liberal-party-plan",
+      "theme": "日本政治",
+      "title": "羽田次郎参院議員が新党「自由党」の立ち上げを表明",
+      "summary": "立憲民主党に離党届を出した羽田次郎参院議員は12月18日、新党「自由党」を立ち上げる考えを表明した。創立メンバーや具体的な政策は設立総会で明らかにする考えを示した。",
+      "whyItMatters": "複数の現職議員が参加すれば、参院で野党がどのように会派や法案対応を組むかに関わる。",
+      "impact": "今後は設立総会で示される参加議員、政策と、実際の国会での協力関係が焦点になる。",
+      "caution": "立ち上げの表明段階。参加人数と政党要件の充足は確定情報として扱わない。",
+      "references": [
+        {
+          "name": "FNN",
+          "url": "https://www.fnn.jp/articles/FNN/1174337",
+          "publishedAt": "2026-12-18T17:40:00+09:00",
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "会見を伝えた公開本文で表明日と政策・構成の発表予定を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "TBS CROSS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3167975?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で会見内容と政党要件に関する本人の見通しを照合。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "heroaca-fifth-film-announced",
+      "theme": "芸能ニュース",
+      "title": "『ヒロアカ』劇場版第5作へ、原作者が初の製作総指揮",
+      "summary": "アニメ『僕のヒーローアカデミア』の完全新作映画の制作が12月19日、ジャンプフェスタで発表された。原作者の堀越耕平が初めて製作総指揮を務める。",
+      "whyItMatters": "これまでに劇場版4作が公開されたシリーズで、原作者が今回の映画制作を統括することになった。",
+      "impact": "今後はキャストや劇場公開時期について、作品公式サイトの発表を確認できる。",
+      "caution": "制作決定の段階。公開日は確認できていない。",
+      "references": [
+        {
+          "name": "アニメ『僕のヒーローアカデミア』公式",
+          "url": "https://www.heroaca.com/news/29107/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "作品公式の公開発表で過去作数と新作映画の制作決定を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "ファミ通.com",
+          "url": "https://www.famitsu.com/article/202612/97963",
+          "publishedAt": "2026-12-19T16:43:00+09:00",
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で発表の場と堀越耕平の製作総指揮を照合。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "shirobako-live-action-cast",
+      "theme": "芸能ニュース",
+      "title": "実写映画『SHIROBAKO』、賀喜遥香が主演",
+      "summary": "12月19日、実写映画『SHIROBAKO』の主要キャストに乃木坂46の5人が決まったと発表された。賀喜遥香が主人公の宮森あおいを演じ、2027年4月23日に全国公開を予定する。",
+      "whyItMatters": "アニメ制作の現場を描いた作品で、アニメ版を手がけたP.A.WORKSが実写版を監修する。",
+      "impact": "原作を知る観客は主要キャストと公開予定日が確認できる。劇場の詳細は今後の案内を待つ。",
+      "caution": "公開日は12月19日の発表時点の予定。",
+      "references": [
+        {
+          "name": "乃木坂46公式",
+          "url": "https://www.nogizaka46.com/s/n46/news/detail/102518?ima=1419&pri1=202612",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式告知で主要キャスト、原作制作会社の監修と公開予定日を確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "シネマトゥデイ",
+          "url": "https://www.cinematoday.jp/news/N0158647?g_clk=trend_pages",
+          "publishedAt": "2026-12-19T21:00:00+09:00",
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で賀喜遥香が演じる役名を照合。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "vivant-chinggis-terrestrial-premiere",
+      "theme": "芸能ニュース",
+      "title": "『VIVANT』チンギス編、20日夜に地上波初放送",
+      "summary": "TBSは12月18日、『VIVANT ―THE ORIGIN STORY―』のチンギス編を20日21時から地上波で初放送すると案内した。連続ドラマに登場したチンギスに焦点を当てる番外編。",
+      "whyItMatters": "本編に登場した人物の過去を扱う関連作が、地上波でも視聴できるようになる。",
+      "impact": "視聴予定の人は20日夜の放送枠を番組表で確認できる。",
+      "caution": "放送時間は番組表の更新で変更される場合がある。",
+      "references": [
+        {
+          "name": "TBSテレビ 告知",
+          "url": "https://topics.tbs.co.jp/article/detail/?id=23320",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "番組の公開告知で地上波初放送と作品の位置付けを確認。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        },
+        {
+          "name": "TBSテレビ 番組表",
+          "url": "https://www.tbs.co.jp/tv/20261220_CA3B.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-19T23:00:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公式番組表で放送日と開始予定時刻を照合。 確認した事実のみを独自の文章にし、見出し・本文・画像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
