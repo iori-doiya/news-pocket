@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "id": "2026-12-21-morning",
+  "issueDate": "2026-12-21",
+  "cutoffAt": "2026-12-20T23:05:00Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "gmo-hosting-reopened-dec20",
+      "theme": "日本経済",
+      "title": "GMOのレンタルサーバー、20日午後に全台再開",
+      "summary": "GMOインターネットは12月20日15時30分ごろ、お名前.comレンタルサーバーとConoHa WINGの全サーバーの再開を完了したと発表した。同日朝の公表では95％だった。",
+      "whyItMatters": "不正アクセスを受けて13日に始まった停止から、すべてのサーバーが再開する段階に進んだ。",
+      "impact": "復元には12日6時より前のバックアップが使われた。運営者は直近の更新内容や注文フォームの動作を確認できる。",
+      "caution": "一部のサイトでは設定などにより表示や動作に問題が残ると同社は説明している。",
+      "references": [
+        {
+          "name": "GMOインターネット",
+          "url": "https://internet.gmo/info/news/6/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-20T23:04:46Z",
+          "usage": "facts-only",
+          "reviewNote": "公式報告で全台再開時刻とバックアップの時点を確認。 公開事実のみを使用し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "kanto-snow-road-notice-dec20",
+      "theme": "日本経済",
+      "title": "関東の大雪で高速道路会社が通行規制に注意喚起",
+      "summary": "NEXCO東日本は12月20日、関東の平野部も含めて21日朝にかけた大雪のおそれを伝え、高速道路で通行止めやチェーン規制があり得るとして外出を控えるよう呼びかけた。",
+      "whyItMatters": "平野部でも積雪や路面凍結が起きれば、通勤や物流に影響する。",
+      "impact": "車で移動する場合は、最新の道路情報で利用区間と規制状況を確認できる。",
+      "caution": "20日時点の予告。路線ごとの現時点の通行可否は道路会社の最新情報による。",
+      "references": [
+        {
+          "name": "NEXCO東日本",
+          "url": "https://www.e-nexco.co.jp/cms_assets/emergency/2026/12/20/261220_%E9%9B%AA%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%8B%E5%89%8D%E5%BA%83%E5%A0%B1%28%E9%80%9A%E8%A1%8C%E6%AD%A2%E3%82%81%E5%8F%AF%E8%83%BD%E6%80%A7%29.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-20T23:04:46Z",
+          "usage": "facts-only",
+          "reviewNote": "20日付の公開資料で対象地域、時間帯、交通規制に関する呼びかけを確認。 公開事実のみを使用し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "openai-intel-mac-support-ending",
+      "theme": "AI",
+      "title": "ChatGPTとCodex、Intel搭載Macの公式サポートを1月に終了へ",
+      "summary": "OpenAIは12月18日、Intel搭載Mac向けのChatGPTデスクトップアプリ、Codex CLI、CodexのIDE拡張の公式サポートを2027年1月15日に終了すると案内した。",
+      "whyItMatters": "旧型Macを業務で使っている場合、更新やサポートを受けられる環境を事前に確認する必要がある。",
+      "impact": "該当する利用者はMacの搭載チップと使用中のアプリを確認し、必要に応じてWeb版などの運用を検討できる。",
+      "caution": "対象は案内に列挙されたIntel搭載Mac向け製品。",
+      "references": [
+        {
+          "name": "OpenAIヘルプ",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-20T23:04:30Z",
+          "usage": "facts-only",
+          "reviewNote": "18日付リリースノートで終了日と対象製品を確認。 公開事実のみを使用し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-pretraining-safeguards-plan",
+      "theme": "AI",
+      "title": "Anthropic、次期Opusで事前学習研究への回答を制限する方針",
+      "summary": "Anthropicは12月18日、次期Claude Opusから、大規模言語モデルの事前学習に関する研究への支援を制限すると発表した。事前学習はモデルに基礎的な能力を身につけさせる初期工程を指す。",
+      "whyItMatters": "研究でAIを使う組織にとって、次のモデルでどの工程を支援できるかが変わる。",
+      "impact": "研究チームが次期モデルへの移行を検討する際には、対象となる作業の範囲を確認する必要がある。",
+      "caution": "次期Opusへの適用方針。発表時点で新モデルの提供開始を示すものではない。",
+      "references": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "publishedAt": null,
+          "accessedAt": "2026-12-20T23:04:46Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表で公表日、対象工程、次期Opusからの適用方針を確認。 公開事実のみを使用し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-video-image-dec16",
+      "theme": "AI",
+      "title": "MetaがMuseの画像・動画生成モデルを更新",
+      "summary": "Metaは12月16日、画像生成向けのMuse Image 2と動画生成向けのMuse Video 2を発表した。指示から画像や動画を作る用途を想定したモデルで、前便で扱った音声・端末向けとは用途が異なる。",
+      "whyItMatters": "広告素材や企画の試作に使う画像・動画を、文章から作れる選択肢が増えた。",
+      "impact": "制作担当者は利用環境や出力条件を確認し、公開前の素材案づくりなどで試せる。",
+      "caution": "12月16日発表の未掲載情報。提供先ごとの利用条件や生成物の使用条件は確認が必要。",
+      "references": [
+        {
+          "name": "Meta",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-20T23:04:46Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表一覧と製品告知でモデル名、発表日、生成対象を確認。 公開事実のみを使用し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "ice-marketaxess-close",
+      "theme": "株式投資",
+      "title": "ICEがMarketAxessの買収を完了、債券の電子取引事業を統合へ",
+      "summary": "取引所などを運営するインターコンチネンタル・エクスチェンジ（ICE）は12月18日、債券の電子取引基盤を運営するMarketAxessの買収を完了した。7月に発表した取引で、株主承認と必要な規制当局の認可を経た。",
+      "whyItMatters": "債券の電子取引基盤が、取引所や市場データを手がけるグループの傘下に入った。",
+      "impact": "金融機関や投資家は、今後のサービス統合や取引・データ事業への影響を確認できる。",
+      "caution": "買収完了の発表。個別サービスの統合時期や手数料変更を示すものではない。",
+      "references": [
+        {
+          "name": "ICE（米SEC提出資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585dex991.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-12-20T23:04:30Z",
+          "usage": "facts-only",
+          "reviewNote": "提出資料の発表文で取引の完了日と手続きを確認。 公開事実のみを使用し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-holiday-truce-pope-dec20",
+      "theme": "国際情勢",
+      "title": "教皇がウクライナの年末年始の停戦を歓迎、恒久和平を呼びかけ",
+      "summary": "ローマ教皇レオ14世は12月20日、ロシアとウクライナが合意した年末年始の時限停戦を歓迎し、恒久的な和平につながることを望むと述べた。Reutersによると、停戦は12月24日から1月8日までの間に48時間ずつ3回を予定する。",
+      "whyItMatters": "前に報じた停戦合意に対し、教皇が実施を前に長期的な和平を求めた。",
+      "impact": "住民の安全や人道支援にどの程度つながるかは、停戦期間中の履行を確認する必要がある。",
+      "caution": "期間限定の停戦。恒久停戦や和平条約が成立した段階ではない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/americas/pope-welcomes-christmas-ceasefires-ukraine-urges-just-lasting-peace-2026-12-20/",
+          "publishedAt": "2026-12-20T11:39:10Z",
+          "accessedAt": "2026-12-20T23:04:30Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で表示された公開報道で教皇の発言と停戦の予定期間を確認。 公開事実のみを使用し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "gsdf-prevention-pm-instruction",
+      "theme": "日本政治",
+      "title": "陸自隊員死亡を受け、首相が再発防止策の早期検討を指示",
+      "summary": "高市首相は12月18日、陸上自衛隊員が私的な訓練に参加した後に死亡した事件を巡り、同様の事案を防ぐ対策を速やかに検討するよう指示したと明らかにした。",
+      "whyItMatters": "防衛省の監察や捜査に加え、首相が組織としての再発防止策を早期に検討するよう求めた。",
+      "impact": "今後は訓練への参加管理や省内の報告体制について、調査がどのような改善につながるかが焦点になる。",
+      "caution": "対策の検討指示。具体策や事件の法的責任は確定していない。",
+      "references": [
+        {
+          "name": "共同通信（熊本日日新聞掲載）",
+          "url": "https://www.kumanichi.com/articles/2070390",
+          "publishedAt": "2026-12-18T19:10:00+09:00",
+          "accessedAt": "2026-12-20T23:04:30Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で首相の発言と検討指示の日付を確認。 公開事実のみを使用し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "m1-2026-gokai-captain-win",
+      "theme": "芸能ニュース",
+      "title": "M-1グランプリ2026、豪快キャプテンが初優勝",
+      "summary": "12月20日に行われたM-1グランプリ2026の決勝で、豪快キャプテンが優勝し、第22代王者となった。2019年結成のコンビで、前回に続いて決勝に出場していた。",
+      "whyItMatters": "過去最多のエントリーがあった大会で、前便までの決勝進出情報から最終結果が出た。",
+      "impact": "優勝後の会見が公開され、大会を見た人はコンビが決勝を振り返る様子も確認できる。",
+      "caution": "大会結果と会見までを掲載。今後の出演予定は別途発表される。",
+      "references": [
+        {
+          "name": "https://www.oricon.co.jp/news/2501165/full/",
+          "url": "https://www.oricon.co.jp/news/2501166/full/?anc=271",
+          "publishedAt": "2026-12-20T22:25:00+09:00",
+          "accessedAt": "2026-12-20T23:04:30Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で読めた公開結果を公開の優勝会見と大会公式のコンビ情報で照合。 公開事実のみを使用し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "the-one-piece-netflix-date",
+      "theme": "芸能ニュース",
+      "title": "新作アニメ『THE ONE PIECE』、2月4日に世界配信へ",
+      "summary": "作品公式は12月17日、原作を新たにアニメ化する『THE ONE PIECE』を2027年2月4日からNetflixで世界配信すると発表した。ゾロ、ナミ、ウソップ、サンジらの声優も公表した。",
+      "whyItMatters": "既存のテレビアニメとは別に制作されるシリーズで、国内外の視聴者が見られる時期が明らかになった。",
+      "impact": "配信を待っていた人は開始日と配信サービスを確認できる。",
+      "caution": "12月17日の発表を掲載。配信時刻や地域ごとの詳細は公式案内を確認。",
+      "references": [
+        {
+          "name": "ONE PIECE.com",
+          "url": "https://one-piece.com/news/83709/index.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-20T23:04:47Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で読めた公式告知をアニメ公式のニュース一覧と照合し、配信日とサービスを確認。 公開事実のみを使用し、見出し・本文・画像の転載なし。"
+        }
+      ]
+    }
+  ]
+}
