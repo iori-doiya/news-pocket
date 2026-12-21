@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "id": "2026-12-22-morning",
+  "issueDate": "2026-12-22",
+  "cutoffAt": "2026-12-21T23:06:09Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "voyager-gpt-ada",
+      "theme": "AI",
+      "title": "OpenAI、選定した研究機関や企業にGPT-Adaへのアクセスを提供",
+      "summary": "OpenAIは12月21日、社内で使う先端モデルを一部の企業や研究機関に提供するVoyagerを発表した。最初のモデルはGPT-Adaで、ソフトウェアや半導体の開発などを想定する。",
+      "whyItMatters": "一部の組織が、公開モデルでは扱いにくい研究開発課題に使えるか検証する機会を得る。",
+      "impact": "対象組織が直接モデルを使う場合と、OpenAIの研究者が実験を代行する場合がある。",
+      "caution": "一般向けChatGPTや公開APIへの追加は発表されていない。",
+      "references": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/voyager/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:26Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "claude-constitution-v2",
+      "theme": "AI",
+      "title": "AnthropicがClaudeの訓練方針を更新、AI同士の協働を明記",
+      "summary": "Anthropicは12月21日、Claudeに求める振る舞いを定める文書を改訂した。複数のAIエージェントが協力する仕事について記述を明確にし、文書をCC0で公開した。",
+      "whyItMatters": "AIに複数工程の仕事を任せる仕組みが増える中、開発元がどんな振る舞いを目指すかを確認できる。",
+      "impact": "Claudeを組み込む開発者は、業務フローの評価項目と公表方針を照らし合わせられる。",
+      "caution": "Anthropicは日常的な挙動が大きく変わる更新ではないと説明している。",
+      "references": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:15Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "sompo-ientry-second-report",
+      "theme": "日本経済",
+      "title": "損保ジャパン、委託先から漏えいの可能性があるデータは最大1162万件",
+      "summary": "損保ジャパンは12月21日、外部委託先のアンケートシステムへの不正アクセスに関する第2報を公表した。漏えいした可能性のあるデータは最大約1162万件で、契約者名などが含まれる。",
+      "whyItMatters": "影響の規模が初報より具体化した。保険の利用者が自身への影響を確認する手掛かりになる。",
+      "impact": "該当するか心配な利用者は公式案内の対象項目や問い合わせ窓口を確認できる。",
+      "caution": "最大件数は精査中で、実人数や漏えい確定件数とは異なる。",
+      "references": [
+        {
+          "name": "損保ジャパン",
+          "url": "https://www.sompo-japan.co.jp/announce/2026/202612_02/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:15Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        },
+        {
+          "name": "FinTech Journal",
+          "url": "https://www.sbbit.jp/article/fj/189509",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:15Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で主要事実を照合。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "japan-monthly-economy-dec21",
+      "theme": "日本経済",
+      "title": "12月の景気判断は据え置き、企業の業況判断を引き上げ",
+      "summary": "政府は12月21日の月例経済報告で、景気全体は緩やかに回復しているとの判断を維持した。企業の業況判断は引き上げたが、内閣府は個人消費に足踏みがみられると説明した。",
+      "whyItMatters": "企業の景況感の改善と、家計の支出の回復には差がある。",
+      "impact": "家計の購買力をみるには今後の賃金と物価、個人消費の指標を合わせて確認する必要がある。",
+      "caution": "政府の現状判断で、今後の回復を確約するものではない。",
+      "references": [
+        {
+          "name": "Reuters（ニューズウィーク日本版）",
+          "url": "https://www.newsweekjapan.jp/articles/-/344005",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:04Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        },
+        {
+          "name": "共同通信",
+          "url": "https://kumanichi.com/articles/2071239",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:04Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で主要事実を照合。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "tokyo-yen-dec21",
+      "theme": "日本経済",
+      "title": "東京市場の円相場、21日は1ドル161円台後半",
+      "summary": "12月21日の東京外国為替市場では、円相場が1ドル161円台後半で推移した。午後に161円90銭台まで円安が進む場面があった。",
+      "whyItMatters": "為替水準は海外から仕入れる企業の費用や、外貨で支払う家計の負担に関わる。",
+      "impact": "円建ての輸入費用や旅行代金は、外貨価格が同じでも決済時の為替によって変わる。",
+      "caution": "日中の相場。各社が実際の請求に用いるレートとは異なる。",
+      "references": [
+        {
+          "name": "TBS CROSS DIG with Bloomberg",
+          "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3170740?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:26Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-close-dec21",
+      "theme": "株式投資",
+      "title": "日経平均は956円高、終値で6万1000円台",
+      "summary": "12月21日の東京株式市場で日経平均の終値は6万1438円76銭だった。前営業日から956円41銭、1.58％上昇した。",
+      "whyItMatters": "前営業日の終値から大きく上がり、日本株の代表指数が6万1000円台で取引を終えた。",
+      "impact": "日経平均に連動する商品の評価額を見る際の当日データになる。",
+      "caution": "指数の動きは個別銘柄の値動きと異なる。",
+      "references": [
+        {
+          "name": "Fisco（Investing.com掲載）",
+          "url": "https://jp.investing.com/news/forex-news/article-1795359",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:05:53Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-close-dec21",
+      "theme": "株式投資",
+      "title": "米S&P500が4営業日続伸、主要3指数そろって上昇",
+      "summary": "米国時間12月21日、S&P500は前営業日比0.66％高の7349.16で取引を終えた。ダウ平均は0.45％、ナスダック総合は0.52％上昇した。",
+      "whyItMatters": "年末の短縮週に入った米市場で、S&P500は4営業日連続の上昇となった。",
+      "impact": "円で米国株を保有する場合の評価額には、指数の値動きに加えて為替も影響する。",
+      "caution": "21日の終値。今後の方向を示すものではない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:03:56Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:03:56Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で主要事実を照合。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "his-major-shareholder-planned",
+      "theme": "株式投資",
+      "title": "HIS、秀インターが議決権11.85％の主要株主になる見込み",
+      "summary": "エイチ・アイ・エスは12月21日、保有株式の一部譲渡により、秀インターの議決権比率が5.53％から11.85％になる予定だと開示した。",
+      "whyItMatters": "譲渡が実行されれば、同社の主要株主の構成が変わる。",
+      "impact": "企業統治を確認する際、総会での議決権の分布を見る材料になる。",
+      "caution": "株式譲渡は予定。HISは経営体制や業績への特筆すべき影響はないとしている。",
+      "references": [
+        {
+          "name": "HIS",
+          "url": "https://www.his.co.jp/news/21069.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:26Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "us-chip-export-bill-house-dec21",
+      "theme": "国際情勢",
+      "title": "米議会が半導体輸出管理法案を可決、大統領の判断へ",
+      "summary": "米下院は現地12月21日、先端半導体の輸出管理を強める法案を331対0で可決した。上院は先に通過しており、法案は大統領へ送られた。",
+      "whyItMatters": "米議会の関与を強め、半導体の所在追跡や同盟国の対中装置輸出規制に関わる措置を含む。",
+      "impact": "日本の半導体製造装置メーカーに関わる具体的な範囲は、成立後の実施規則や日米協議が焦点になる。",
+      "caution": "両院可決の段階。大統領署名や施行は確認していない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+          "publishedAt": "2026-12-21T15:27:30Z",
+          "accessedAt": "2026-12-21T23:04:04Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-power-cuts-dec21",
+      "theme": "国際情勢",
+      "title": "ウクライナで広域停電、ゼレンスキー氏が電力輸入拡大を要請",
+      "summary": "12月21日、ロシアによるエネルギー施設への攻撃を受け、ウクライナのスーミ州やテルノピリ州などで広範な停電が発生した。ゼレンスキー大統領は電力の輸入拡大を求めた。",
+      "whyItMatters": "冬季の停電は暖房や通信など市民生活の基盤に影響する。",
+      "impact": "復旧工事と周辺国からの電力供給が、生活への影響を抑えるうえで焦点になる。",
+      "caution": "影響地域や復旧状況は電力事業者の発表により更新される。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/",
+          "publishedAt": "2026-12-21T20:08:04Z",
+          "accessedAt": "2026-12-21T23:04:15Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        },
+        {
+          "name": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-ato/4197611-widespread-power-outages-affect-sumy-and-ternopil-regions.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:15Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で主要事実を照合。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "us-fisa-renewal-dec20",
+      "theme": "国際情勢",
+      "title": "米議会、国外の通信を対象とする監視権限の短期延長案を可決",
+      "summary": "米上院は12月20日、外国情報監視法702条に基づく権限を一時的に延長する法案を可決した。先に可決した下院に続き議会の審議が終わり、大統領に送られた。",
+      "whyItMatters": "当局が国外の外国人を対象に通信を収集する権限で、安全保障上の必要性と米国内の通信が巻き込まれる懸念が争点だ。",
+      "impact": "延長後も制度を恒久的に継続するか、どのような歯止めを設けるかを議会が争う余地がある。",
+      "caution": "確認できたのは両院可決まで。署名や発効とは別の段階。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/1f4e0091cf103a67c1c2ab66eb9794d5",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:26Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:26Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で主要事実を照合。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "japan-house-seats-hearing-agreement",
+      "theme": "日本政治",
+      "title": "衆院定数削減法案、22日の参院審議入りで与野党合意",
+      "summary": "与野党は12月21日、衆院の比例代表定数を31議席削減する法案を22日に参院の特別委員会で審議することで合意した。野党が求めた首相出席の予算委員会の集中審議も衆参両院で開く方針を確認した。",
+      "whyItMatters": "21日の審議入りは見送られていたが、与野党の調整で新たな審議日程が決まった。",
+      "impact": "成立すれば比例代表で選出する議員数に影響する。次は委員会の質疑と採決の扱いが焦点になる。",
+      "caution": "会期末は23日。審議日程の合意は法案の成立を意味しない。",
+      "references": [
+        {
+          "name": "TBS CROSS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3171765?display=1",
+          "publishedAt": "2026-12-21T13:47:00+09:00",
+          "accessedAt": "2026-12-21T23:03:56Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        },
+        {
+          "name": "共同通信",
+          "url": "https://www.kumanichi.com/articles/2071072",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:03:56Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で主要事実を照合。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "care-fee-panel-dec21",
+      "theme": "日本政治",
+      "title": "2027年度の介護報酬改定、審議会が取りまとめを協議",
+      "summary": "厚生労働省の介護給付費分科会は12月21日、2027年度の介護報酬改定に向けた審議報告の取りまとめを協議した。改定案では介護事業の物価上昇に対応する加算の創設などが議論された。",
+      "whyItMatters": "介護報酬は介護サービスの公定価格であり、事業者の運営やサービス提供体制に関わる。",
+      "impact": "事業者や利用者への具体的な影響は、今後公表される改定の内容や算定条件で判断できる。",
+      "caution": "審議段階の内容。加算の条件や金額を確定したものではない。",
+      "references": [
+        {
+          "name": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126698.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:26Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        },
+        {
+          "name": "介護スクエア BUSINESS",
+          "url": "https://kaigo-square.jp/partner/journal/kaigo-kyufuhi-bunkakai-280-shingi-houkoku",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:26Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で主要事実を照合。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "kohaku-kobayashi-akira",
+      "theme": "芸能ニュース",
+      "title": "小林旭が30年ぶりに紅白へ、88歳で特別企画に出演",
+      "summary": "NHKは12月21日、大みそかの第77回紅白歌合戦に小林旭が特別企画で出演すると発表した。30年ぶりの出場で、代表曲の『熱き心に』を披露する予定。",
+      "whyItMatters": "芸能生活70周年を迎え、88歳で紅白の最年長出場となる。",
+      "impact": "年末の放送を楽しみにしている視聴者は、特別企画での出演と披露曲を確認できる。",
+      "caution": "放送内容は12月21日時点の発表。",
+      "references": [
+        {
+          "name": "ORICON NEWS（BS11掲載）",
+          "url": "https://www.bs11.jp/oricon-news/music/2500326/",
+          "publishedAt": "2026-12-21T11:02:00+09:00",
+          "accessedAt": "2026-12-21T23:04:04Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        },
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/entertainment/news/202612210000578.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:04Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報で主要事実を照合。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "japan-boxoffice-doomsday-dec21",
+      "theme": "芸能ニュース",
+      "title": "国内週末動員で『アベンジャーズ／ドゥームズデイ』が初登場首位",
+      "summary": "興行通信社が12月21日に公表した18～20日の国内映画動員ランキングで、『アベンジャーズ／ドゥームズデイ』が初登場で1位に入った。前週首位の『VIVANT』は2位だった。",
+      "whyItMatters": "年末の新作公開で国内の週末動員首位が入れ替わった。",
+      "impact": "観客が年末の上映作品を探す際、その週に動員が多かった作品が分かる。",
+      "caution": "週末3日間の観客動員順位。累計興収の順位とは異なる。",
+      "references": [
+        {
+          "name": "興行通信社",
+          "url": "https://www.kogyotsushin.com/archives/topics/t8/202612/21153507.php",
+          "publishedAt": null,
+          "accessedAt": "2026-12-21T23:04:15Z",
+          "usage": "facts-only",
+          "reviewNote": "公開された発表・報道の確認可能な範囲で、日付と主要な事実を確認。 本文・画像・見出しは転載せず、事実のみを独自に記述。"
+        }
+      ]
+    }
+  ]
+}
