@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "id": "2026-12-23-morning",
+  "issueDate": "2026-12-23",
+  "cutoffAt": "2026-12-22T23:01:04Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "claude-opus-sonnet-56",
+      "theme": "AI",
+      "title": "ClaudeのOpusとSonnetが5.6に、アプリと開発基盤で提供",
+      "summary": "Anthropicは12月21日、Claude Opus 5.6とSonnet 5.6を一般提供した。両モデルは有料プランのClaudeアプリとClaude Codeで使え、無料のClaudeアプリではSonnet 5.6を提供する。",
+      "whyItMatters": "コード作成や資料分析などで使う主要モデルを更新した。",
+      "impact": "開発者向け基盤の入出力単価はそれぞれ5.5と同じ。業務では既存の課題で品質を比較できる。",
+      "caution": "企業契約では管理者設定により利用可否が異なる。",
+      "references": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:57Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "Anthropic公式発表",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:57Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-financial-services-dec22",
+      "theme": "AI",
+      "title": "金融機関向けChatGPTに企業の絞り込みと資料検索の新機能",
+      "summary": "OpenAIは12月22日、GPT-6.3 Astraを使う金融機関向けChatGPTの更新を公表した。業種や売上成長率などで企業を絞り込む機能と、開示資料の脚注も探せる検索を追加した。",
+      "whyItMatters": "決算資料の確認と企業候補の絞り込みを同じ環境で進められる。",
+      "impact": "金融機関の調査担当者は候補の比較や、決算の根拠資料をたどる作業に使える。",
+      "caution": "金融機関向けの別プラン。データの収録範囲は企業や期間による。",
+      "references": [
+        {
+          "name": "OpenAI 製品ニュース",
+          "url": "https://openai.com/news/product-releases/?display=list",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:59:18Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "OpenAIヘルプ",
+          "url": "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:59:22Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "google-antigravity-oversight",
+      "theme": "AI",
+      "title": "Google AntigravityとGeminiにAIの操作を実行前に確認する機能",
+      "summary": "Google DeepMindは12月21日、AIエージェントの操作を実行前に調べる機能の初期展開を発表した。個人向けAntigravityのAutoモードと、Geminiアプリのコード実行が対象になる。",
+      "whyItMatters": "開発支援AIに作業を任せる際に、コマンド実行などを検査する仕組みが加わる。",
+      "impact": "利用者は自動実行の対象範囲を確認し、作業環境に応じて機能を使える。",
+      "caution": "初期展開のため、対象の操作や利用環境には限りがある。",
+      "references": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:59:04Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "smtb-lifeguide-disclosure",
+      "theme": "日本経済",
+      "title": "三井住友信託銀、年金・積立貯蓄関連で最大約377万件に漏えいの可能性",
+      "summary": "三井住友信託銀行は12月21日、確定拠出年金や積立貯蓄に使うサイトと関連システムが不正アクセスを受けたと発表した。漏えいの可能性がある情報は最大約377万件と報じられた。",
+      "whyItMatters": "企業年金の加入者や積立貯蓄の申込者が、取引とは別に情報への影響を確認する必要がある。",
+      "impact": "サイトの停止中、年金資産の確認などは加入制度に応じて記録関連運営管理機関のサービスを利用できる。",
+      "caution": "件数は漏えいの可能性がある範囲。銀行は発表時点で年金資産への被害や情報の不正利用を確認していない。",
+      "references": [
+        {
+          "name": "三井住友信託銀行",
+          "url": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:59:17Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004263/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:59:17Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "notta-service-restored-dec22",
+      "theme": "日本経済",
+      "title": "文字起こしのNottaが22日朝に再開、影響の調査は継続",
+      "summary": "Nottaは12月22日午前5時24分にサービスを再開した。外部からの攻撃を検知して停止していたが、保存済みの録音や文字起こしは再び確認できるという。",
+      "whyItMatters": "会議や取材の記録に使っていた利用者が、保存データにアクセスできるようになった。",
+      "impact": "停止中に端末で録音したデータもアプリで同期できると案内している。",
+      "caution": "復旧後も情報流出の有無は調査中。",
+      "references": [
+        {
+          "name": "ケータイ Watch",
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2166832.html",
+          "publishedAt": "2026-12-22T12:24:00+09:00",
+          "accessedAt": "2026-12-22T22:58:57Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "labor-shortage-survey-nov-dec22",
+      "theme": "日本経済",
+      "title": "正社員の不足感、11月調査で47ポイント",
+      "summary": "厚生労働省は12月22日、11月の労働経済動向調査を公表した。正社員が不足と答えた事業所の割合から過剰と答えた割合を引くと47ポイントで、パートは27ポイントだった。",
+      "whyItMatters": "雇用形態を問わず、過剰より不足と答えた事業所が多かった。",
+      "impact": "就職や転職の際は、全体の数値に加え、希望する業種の採用状況も確認できる。",
+      "caution": "47ポイントは回答割合の差で、求人の増加率とは異なる。",
+      "references": [
+        {
+          "name": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/keizai/2611/dl/6siryo.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:59:04Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "アドバンスニュース",
+          "url": "https://www.advance-news.co.jp/news/2026/12/post-5310.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:59:04Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-close-dec22",
+      "theme": "株式投資",
+      "title": "日経平均は425円安、4営業日ぶりに反落",
+      "summary": "12月22日の東京株式市場で日経平均は前日比425円16銭安の6万1013円60銭で引けた。東証株価指数（TOPIX）は上昇した。",
+      "whyItMatters": "225銘柄で構成する日経平均と、より幅広い銘柄で構成するTOPIXで方向が分かれた。",
+      "impact": "国内株の投資信託でも、連動する指数によって当日の値動きが異なる。",
+      "caution": "22日の終値の比較。個別銘柄の値動きは各銘柄のデータを確認。",
+      "references": [
+        {
+          "name": "日経平均プロフィル",
+          "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261222&idx=nk225",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:34Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "株探（Yahoo!ファイナンス掲載）",
+          "url": "https://finance.yahoo.co.jp/news/detail/00848a9fef218ba10f8d1432dc869d73f7bf058c",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:34Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-close-dec22",
+      "theme": "株式投資",
+      "title": "米S&P500は5営業日ぶり下落、ナスダックは1.1％安",
+      "summary": "米国時間12月22日、S&P500は前日比約0.4％安の7318.07で引けた。ナスダック総合は約1.1％下落し、ダウ平均は小幅安だった。",
+      "whyItMatters": "半導体株の一部が下落し、前日まで続いていたS&P500の上昇が止まった。",
+      "impact": "米国株の円換算評価は、指数の騰落とドル円相場の両方で変わる。",
+      "caution": "一営業日の終値。今後の動向を示すものではない。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
+          "publishedAt": "2026-12-22T21:24:27Z",
+          "accessedAt": "2026-12-22T22:58:46Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:46Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "zojirushi-fy26-forecast-revision",
+      "theme": "株式投資",
+      "title": "象印が通期の経常利益予想を86億3000万円に引き上げ",
+      "summary": "象印マホービンは12月21日、2026年11月期の連結経常利益予想を71億円から86億3000万円に修正した。前の期の83億円を上回る見通しになった。",
+      "whyItMatters": "高価格帯商品の販売や値上げの寄与が報じられ、従来の減益予想から増益見通しに転じた。",
+      "impact": "投資家は決算発表で、修正した予想と実績の差や収益が改善した要因を確認できる。",
+      "caution": "会社が開示した業績予想で、確定決算とは別。",
+      "references": [
+        {
+          "name": "株探",
+          "url": "https://s.kabutan.jp/news/k202612210003/",
+          "publishedAt": "2026-12-21T15:30:00+09:00",
+          "accessedAt": "2026-12-22T22:58:46Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "Reuters（ニューズウィーク日本版掲載）",
+          "url": "https://www.newsweekjapan.jp/articles/-/344006?display=b",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:46Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "trump-eisenkot-first-talks",
+      "theme": "国際情勢",
+      "title": "米大統領がイスラエル新首相と初の対面会談",
+      "summary": "トランプ米大統領は現地12月22日、イスラエルのガディ・アイゼンコット新首相と初めて対面で協議を始めた。ガザやイラン情勢などが議題に挙がった。",
+      "whyItMatters": "首相交代後の両国の対話で、ガザの復興や地域の緊張緩和をどう進めるかが焦点となる。",
+      "impact": "今後の共同発表や関係国との交渉で、協議が具体策につながるかを確認できる。",
+      "caution": "会談開始を確認した段階。停戦や復興の新たな合意は確認していない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:59:17Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/661aee895953eaab69243c6b619f54e3",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:46Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "china-chip-bill-response-dec22",
+      "theme": "国際情勢",
+      "title": "中国が米半導体規制法案に反発、対抗措置の可能性に言及",
+      "summary": "米議会が先端半導体の輸出管理を強める法案を可決したことを受け、12月22日に中国側が企業の利益を守るため対抗措置を取り得ると警告したとAPが報じた。",
+      "whyItMatters": "議会可決を受けた中国側の対応が新たに表明され、米中の技術貿易を巡る不確実性が増した。",
+      "impact": "関連企業は米国側の署名・施行手続きに加え、中国側が具体的な措置を公表するかを確認できる。",
+      "caution": "対抗措置の内容や開始日は確認できていない。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:57Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "中国国務院新聞弁公室（新華社）",
+          "url": "https://english.scio.gov.cn/m/pressroom/2026-12/22/content_118823331.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:57Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "japan-seat-cut-hearing-began-dec22",
+      "theme": "日本政治",
+      "title": "衆院定数削減法案、参院で審議開始し23日に参考人質疑へ",
+      "summary": "参院の政治改革特別委員会は12月22日、衆院比例代表を31議席減らす法案の審議に入った。委員会の理事会は23日に参考人の意見を聞くことで合意した。",
+      "whyItMatters": "前便で伝えた日程合意から審議に進んだ。自民・維新・国民民主は会期内の成立を目指し、反対する野党側は審議時間の短さなどを問題視している。",
+      "impact": "成立すれば比例代表で選ぶ議員の数に影響する。次に参考人質疑と委員会・本会議の採決を確認できる。",
+      "caution": "22日時点では参院で審議中。",
+      "references": [
+        {
+          "name": "共同通信（熊本日日新聞掲載）",
+          "url": "https://kumanichi.com/articles/2071583",
+          "publishedAt": "2026-12-22T16:57:00+09:00",
+          "accessedAt": "2026-12-22T22:58:57Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "J-CASTニュース",
+          "url": "https://www.j-cast.com/2026/12/22520004.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:57Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "care-insurance-copay-plan-dec22",
+      "theme": "日本政治",
+      "title": "介護保険の2割負担を広げる案、厚労省が最終調整",
+      "summary": "12月22日の報道によると、厚労省は65歳以上の介護サービス利用者で自己負担が2割となる対象を広げる方向で調整している。21日の社会保障審議会の部会に見直しの意見案が示された。",
+      "whyItMatters": "現役世代の保険料負担を抑える狙いがある一方、対象が広がれば利用者の負担増が課題になる。",
+      "impact": "所得基準や負担増を抑える措置が決まれば、利用者と家族が自分の費用を見積もる材料になる。",
+      "caution": "報道時点は調整段階。対象範囲や導入時期は確定していない。",
+      "references": [
+        {
+          "name": "FNN",
+          "url": "https://www.fnn.jp/articles/-/1176124",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:59:04Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "厚生労働省（意見案）",
+          "url": "https://www.mhlw.go.jp/content/12300000/001782695.pdf",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:59:04Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "kohaku-miyuki-nakajima",
+      "theme": "芸能ニュース",
+      "title": "中島みゆきが12年ぶりに紅白へ、特別企画で『慕情』",
+      "summary": "ヤマハミュージックコミュニケーションズは12月22日、中島みゆきが第77回NHK紅白歌合戦の特別企画に出演すると公表した。披露するのはドラマ『やすらぎの郷』のために書いた『慕情』。",
+      "whyItMatters": "中島の紅白出場は12年ぶりで、ドラマを手がけた倉本聰とのゆかりのある楽曲を歌う。",
+      "impact": "視聴者は大みそかの特別企画で披露曲を確認できる。",
+      "caution": "出演と楽曲は12月22日時点の発表。",
+      "references": [
+        {
+          "name": "ヤマハミュージックコミュニケーションズ",
+          "url": "https://www.yamahamusic.co.jp/s/ymc/news/detail/1680?ima=0000",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:46Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "ORICON NEWS（BS11掲載）",
+          "url": "https://www.bs11.jp/oricon-news/music/2501455/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:46Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "jigoku-tbs-drama-theatrical-film",
+      "theme": "芸能ニュース",
+      "title": "『地獄の果てまで連れていく』が劇場版に、佐々木希と渋谷凪咲が続投",
+      "summary": "ソニー・ピクチャーズは12月22日、TBS系のドラマ『地獄の果てまで連れていく』の新作映画を2027年4月9日に公開すると発表した。佐々木希と渋谷凪咲が続投する。",
+      "whyItMatters": "テレビドラマから主要キャストを引き継いだ新作が劇場にかかる。",
+      "impact": "ドラマを見ていた人は公開予定日と主要キャストを確認できる。",
+      "caution": "劇場公開日は発表時点の予定。",
+      "references": [
+        {
+          "name": "ソニー・ピクチャーズ",
+          "url": "https://www.sonypictures.jp/corp/press/2026-12-22",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:59:04Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    },
+    {
+      "id": "futsuno-keionbu-anime-2027",
+      "theme": "芸能ニュース",
+      "title": "『ふつうの軽音部』を2027年7月にアニメ化、A-1 Picturesが制作",
+      "summary": "アニメ『ふつうの軽音部』は12月19日に初のティザー映像を公開した。少年ジャンプ＋の漫画が原作で、2027年7月に放送が始まる予定。映画.comは22日、A-1 Picturesが制作することなどを伝えた。",
+      "whyItMatters": "高校の軽音部を描く漫画が、音楽を伴うテレビアニメとして展開する。",
+      "impact": "原作の読者は公式ページで公開された映像や発表済みのキャストを確認できる。",
+      "caution": "放送局や配信先は今後の公式案内を確認。",
+      "references": [
+        {
+          "name": "アニメ公式",
+          "url": "https://futsunokeionbu.com/news/?id=71969",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:57Z",
+          "usage": "facts-only",
+          "reviewNote": "公開発表または公開報道で、記載した日付と要点を確認。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        },
+        {
+          "name": "映画.com",
+          "url": "https://eiga.com/news/20261222/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-22T22:58:46Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料で関連する事実を照合。 見出し・本文・画像は転載せず、事実を独自に記述。"
+        }
+      ]
+    }
+  ]
+}
