@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "id": "2026-12-24-morning",
+  "issueDate": "2026-12-24",
+  "cutoffAt": "2026-12-23T23:03:36.000Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "openai-gpt56-retirement-dec23",
+      "theme": "AI",
+      "title": "ChatGPTとCodexでGPT-5.6の一部を終了",
+      "summary": "OpenAIは12月23日、対象となる有料ユーザー向けにChatGPTのChatでSol、WorkでSolとTerraの提供を終了したと公表した。Codexでは、対象スレッドで次のメッセージを送る際に、条件を満たせば対応モデルへ切り替わる。",
+      "whyItMatters": "継続中の調査や開発でも、途中から応答を担うモデルが変わることがある。",
+      "impact": "長い作業を再開する前に、利用可能なモデルと引き継がれた前提を確認したい。",
+      "caution": "APIに変更はなく、WorkとCodexのLunaは継続。一部の利用者やデータ所在設定に例外がある。",
+      "references": [
+        {
+          "name": "OpenAI ヘルプセンター",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:49.000Z",
+          "usage": "facts-only",
+          "reviewNote": "12月23日付の公式更新で提供終了、切替条件、例外とAPIの扱いを確認。原文や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-copilot-astra-dec17",
+      "theme": "AI",
+      "title": "GPT-6.3 AstraがMicrosoft Copilotの業務アプリに",
+      "summary": "Microsoftは12月17日、対象ユーザーにGPT-6.3 AstraをCopilot Cowork、Word、Excel、PowerPoint、Copilot Studioで提供開始した。Copilot ChatではFrontierを通じて段階的に展開する。",
+      "whyItMatters": "文書作成や表計算の途中で、作業に使うモデルを選べる場面が増える。",
+      "impact": "職場での利用可否は組織の管理設定と提供地域に左右され、使用量ベースの課金が適用される。",
+      "caution": "Microsoft側の提供情報。ChatGPT本体での提供状況はこの発表の対象外。",
+      "references": [
+        {
+          "name": "Microsoft Copilot Blog",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公式ブログの提供先、Frontier経由の展開、利用条件を確認。文章、画像、性能評価の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "united-arrows-ec-disclosure-dec22",
+      "theme": "日本経済",
+      "title": "ユナイテッドアローズ、通販の情報流出規模を公表",
+      "summary": "ユナイテッドアローズは12月22日の第2報で、通販の管理・分析システムから約542万人分の情報が持ち出されたと明らかにした。調査では、購入時に使ったカードの情報の一部も対象に含まれた。",
+      "whyItMatters": "利用者の多い通販で、12月7日の第1報から被害の規模と対象項目が具体化した。",
+      "impact": "利用者は公式の案内で対象項目を確認できる。不審な連絡や利用明細に注意が必要だ。",
+      "caution": "対象項目は利用者の登録・利用状況で異なる。",
+      "references": [
+        {
+          "name": "ユナイテッドアローズ",
+          "url": "https://store.united-arrows.co.jp/information/vhboig00000004i3.html?areaid=ebBY000",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T23:00:17.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公式の第2報で調査の経緯を確認。本文、顧客情報、画像はいずれも転載していない。"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189556",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T23:00:17.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で対象人数とカード情報の一部が含まれる点を照合。本文と画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "jre-id-second-incident-dec23",
+      "theme": "日本経済",
+      "title": "えきねっとのJRE ID流出、新たに2022人が対象",
+      "summary": "JR東日本は12月23日、えきねっと利用者2022人のJRE IDが流出したと公表した。21日に確認した事象で、18日に公表した事案に続く追加報告。対象者には順次メールで連絡する。",
+      "whyItMatters": "年末の鉄道予約に使うサービスで、利用者が確認すべき新たな対象範囲が判明した。",
+      "impact": "えきねっとは通常通り利用できる。連絡に心当たりがある場合は、公式サイトの案内から確認できる。",
+      "caution": "今回、パスワードやカード情報の漏えいは確認されていない。",
+      "references": [
+        {
+          "name": "JR東日本",
+          "url": "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:32.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表の対象人数、発表日、通知方法、サービス稼働状況を確認。原文と画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "toyota-production-plan-dec23",
+      "theme": "日本経済",
+      "title": "トヨタ、2027年の世界生産を約1000万台で計画",
+      "summary": "トヨタは12月23日、2027年の世界生産を約1000万台とする計画を示した。国内では元町工場の量産ラインを2029年に停止し、改修を経て2033年の再稼働を予定する。",
+      "whyItMatters": "生産規模の見通しと国内拠点の改修計画は、部品供給や工場投資の動きを読む材料になる。",
+      "impact": "取引先にとっては、稼働を継続する拠点や車種ごとの生産配分が次の確認点になる。",
+      "caution": "生産台数と再稼働時期は計画値。",
+      "references": [
+        {
+          "name": "トヨタ自動車",
+          "url": "https://global.toyota/jp/newsroom/corporate/45097942.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:42.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公式発表で元町工場の設備計画を確認し、生産計画は公開報道と照合。本文・画像の転載なし。"
+        },
+        {
+          "name": "ロイター／ニューズウィーク日本版",
+          "url": "https://www.newsweekjapan.jp/articles/-/344253?display=b",
+          "publishedAt": "2026-12-23T13:21:00+09:00",
+          "accessedAt": "2026-12-23T22:58:32.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で2027年の世界生産計画を確認。報道の文章や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-close-dec23",
+      "theme": "株式投資",
+      "title": "日経平均は816円安、終値6万196円",
+      "summary": "12月23日の日経平均株価は前日比816円97銭安の6万196円63銭で取引を終えた。前日の終値は6万1013円60銭だった。",
+      "whyItMatters": "一日の値幅が800円を超え、国内株式の値動きを把握するうえで目立つ取引日となった。",
+      "impact": "日経平均に連動する商品の値動きに関係する一方、個々の銘柄の騰落には差がある。",
+      "caution": "取引終了時点の数字。今後の相場を示すものではない。",
+      "references": [
+        {
+          "name": "松井証券の公開市況",
+          "url": "https://finance.matsui.co.jp/news/652332/index",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:20.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲の終値と前日比を指数公表値と照合。数値だけを使い、本文・表・図は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-close-dec23",
+      "theme": "株式投資",
+      "title": "米主要株価指数がそろって上昇、ナスダックは1.1％高",
+      "summary": "米国の12月23日の取引では、S&P500が0.8％高の7378.44、ダウ工業株30種平均が0.7％高、ナスダック総合が1.1％高で終えた。",
+      "whyItMatters": "日本の取引終了後に動いた米国株の水準を押さえると、翌朝の市場環境を把握しやすい。",
+      "impact": "米国株型の投資信託の円換算額には、株価の変化に加えて為替も影響する。",
+      "caution": "騰落率は公表値の丸めを含む。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+          "publishedAt": "2026-12-23T21:31:31Z",
+          "accessedAt": "2026-12-23T22:58:32.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開相場記事で3指数の終値または前日比を確認し、数値の事実のみ使用。記事表現と画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "escon-forecast-dec23",
+      "theme": "株式投資",
+      "title": "エスコン、2027年3月期の経常利益見通しを280億円に",
+      "summary": "エスコンは12月23日、2027年3月期の連結経常利益予想を200億円から280億円に引き上げた。不動産の売却に伴う利益率などを見直した。",
+      "whyItMatters": "期中の予想変更は、不動産売却で見込む採算が前回発表から変わったことを示す。",
+      "impact": "利益の変化をみる際は、物件売却の寄与と継続する事業の状況を区別すると分かりやすい。",
+      "caution": "会社予想であり、通期決算の確定値ではない。",
+      "references": [
+        {
+          "name": "エスコン適時開示",
+          "url": "https://ufocatch.com/document/TD2026122300134",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:42.000Z",
+          "usage": "facts-only",
+          "reviewNote": "会社の開示資料を掲載するページと株探で経常利益予想の修正を照合。本文・画像の転載なし。"
+        },
+        {
+          "name": "株探",
+          "url": "https://s.kabutan.jp/news/k202612230003/",
+          "publishedAt": "2026-12-23T15:30:00+09:00",
+          "accessedAt": "2026-12-23T22:58:42.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で修正前後の予想額を照合。記事独自の文章・図表・画像は使用していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-china-trade-truce-dec23",
+      "theme": "国際情勢",
+      "title": "米中の貿易休戦、米政権が7月までの延長を発表",
+      "summary": "ベセント米財務長官は12月23日、中国との貿易休戦を6カ月延長し、2027年7月10日までとすると発表した。関税を抑え、レアアースなどを巡る輸出制限を緩める枠組みが対象となる。",
+      "whyItMatters": "関税や重要原材料の規制は、両国にまたがる製造業の部品調達や輸出計画に影響する。",
+      "impact": "日本の製造業も、取引先の調達条件や通関での扱いが実際にどう変わるかが焦点になる。",
+      "caution": "米政権発表の段階。個別品目の扱いは実施文書で確認が必要。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061",
+          "publishedAt": "2026-12-23T21:23:44Z",
+          "accessedAt": "2026-12-23T23:00:05.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で発表主体、延長期限、枠組みの対象を確認。文言や写真は転載していない。"
+        },
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://www.kumanichi.com/articles/2072377",
+          "publishedAt": "2026-12-24T06:03:00+09:00",
+          "accessedAt": "2026-12-23T23:02:43.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で米財務長官が明らかにした延長期限をAPと照合。文章や画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "us-pce-november-dec23",
+      "theme": "国際情勢",
+      "title": "米11月の個人消費支出は前月比0.4％増",
+      "summary": "米商務省の経済分析局が12月23日に公表した11月の個人消費支出は前月比0.4％増えた。同じ発表で示した個人消費支出の物価指数は前月比0.1％上昇し、食品とエネルギーを除く指数は0.2％上がった。",
+      "whyItMatters": "支出額と物価を並べると、米国の家計需要と物価の動きを分けて把握できる。",
+      "impact": "今後の米金融政策を見通す材料の一つで、金利や為替を通じて日本の市場にも関係する。",
+      "caution": "公表時点の推計。後日の改定があり、これだけで金融政策は決まらない。",
+      "references": [
+        {
+          "name": "米商務省経済分析局",
+          "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf#page=1",
+          "publishedAt": "2026-12-23T08:30:00-05:00",
+          "accessedAt": "2026-12-23T22:58:32.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公式統計で名目支出と公表日を確認。指数の前月比は独立報道と照合し、表と画像を転載していない。"
+        },
+        {
+          "name": "The Wall Street Journal／Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-stocks-edge-132130868.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:32.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で物価指数の前月比2種類を照合。数値の事実のみを使用し、本文と画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-ceasefire-extension-dec23",
+      "theme": "国際情勢",
+      "title": "ウクライナ、1月8日以降の停戦延長に応じる姿勢",
+      "summary": "ウクライナのゼレンスキー大統領は12月23日、Axiosの取材に、1月8日より先まで停戦を延長する用意があると述べた。ロシアと延長で合意したことは確認されていない。",
+      "whyItMatters": "年末年始の停戦をその先につなげられるか、交渉姿勢が具体的になった。",
+      "impact": "停戦を延長できるかは、ロシア側の回答と停戦の条件を双方が受け入れられるかにかかる。",
+      "caution": "大統領が示した意向であり、延長の成立や履行を示すものではない。",
+      "references": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:32.000Z",
+          "usage": "facts-only",
+          "reviewNote": "大統領のインタビューの公開範囲で延長に応じる意向を確認。発言の原文・画像は転載していない。"
+        },
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/europe/ukraine-ready-extend-ceasefire-past-holidays-zelenskiy-tells-axios-2026-12-23/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:32.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で発言の時期と趣旨を照合し、当事者による表明として扱った。表現と画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "japan-proportional-seat-law-dec23",
+      "theme": "日本政治",
+      "title": "衆院の比例代表を31議席減らす法律が成立",
+      "summary": "12月23日、参院本会議で衆院の選挙制度を改める法律が可決・成立した。比例代表の定数を176から145に減らし、政党への議席配分方式と小選挙区で落選した候補の比例復活の条件も見直す。",
+      "whyItMatters": "前便では審議段階だった。成立により、有権者の票が議席に結び付く仕組みの変更が決まった。",
+      "impact": "比例の議席数が減る一方、配分方式も変わる。各党への影響は得票と各ブロックの配分で変わる。",
+      "caution": "実際にどの選挙から適用されるかは、公布後の施行規定を確認したい。",
+      "references": [
+        {
+          "name": "衆議院 法案要綱",
+          "url": "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/housei/pdf/222hou3youkou.pdf/%24File/222hou3youkou.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T23:00:26.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公式の法案要綱で定数変更を確認し、成立については当日の公開報道と照合。原文・図表の転載なし。"
+        },
+        {
+          "name": "FNNプライムオンライン",
+          "url": "https://www.fnn.jp/articles/-/1177609",
+          "publishedAt": "2026-12-23T20:41:00+09:00",
+          "accessedAt": "2026-12-23T22:58:20.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で参院可決と成立、制度見直しの範囲を確認。記事表現と画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "japan-fy2027-budget-size-dec23",
+      "theme": "日本政治",
+      "title": "来年度予算案、首相が一般会計151.7兆円の見込みを表明",
+      "summary": "高市首相は12月23日、2027年度予算案の一般会計が151兆7000億円になるとの見通しを示した。国債発行額は39兆5000億円と説明し、25日の閣議決定を予定している。",
+      "whyItMatters": "予算の総額と借入に当たる国債発行の規模が、正式決定に先立って示された。",
+      "impact": "家計への具体的な影響は、社会保障や生活支援などの内訳と、制度ごとの実施時期で決まる。",
+      "caution": "首相が示した案の規模。閣議決定後には国会での審議が控える。",
+      "references": [
+        {
+          "name": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/105/statement/2026/1223kaiken.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "官邸の公開ページで12月23日の会見開催を確認。数値と予定は公開報道で確認し、動画は転載していない。"
+        },
+        {
+          "name": "ロイター／ニューズウィーク日本版",
+          "url": "https://www.newsweekjapan.jp/articles/-/344254",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:42.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で一般会計、国債発行額、閣議決定予定を照合。記事表現と写真の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "japan-care-reimbursement-agreement-dec23",
+      "theme": "日本政治",
+      "title": "介護報酬3.71％引き上げで閣僚合意、2割負担の対象も拡大へ",
+      "summary": "厚生労働相と財務相は12月23日、2027年度改定で介護事業所が受け取る介護報酬を3.71％引き上げることで合意した。サービス利用料の自己負担が2割となる人を増やす方向も示した。 単身者の年収の下限は280万円から240万円へ引き下げ、2027年8月から適用する方針。",
+      "whyItMatters": "前便で扱った負担の見直しが閣僚折衝に進み、事業所への報酬の引き上げ幅が決まった。",
+      "impact": "事業所の経営や職員の処遇に関わる一方、負担区分が変わる世帯では利用料が増える可能性がある。",
+      "caution": "報酬改定率は職員個人の昇給率とは異なる。負担区分の変更時期や詳細は制度改正を確認したい。",
+      "references": [
+        {
+          "name": "厚生労働省 大臣記者会見",
+          "url": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01009.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:32.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開会見で閣僚折衝と自己負担の基準見直し方針を確認。会見の原文・画像は転載していない。"
+        },
+        {
+          "name": "nippon.com掲載の時事通信報道",
+          "url": "https://www.nippon.com/ja/articles/-/59414",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:49.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道の範囲で介護報酬改定と対象拡大を照合。記事の文章と画像は転載していない。"
+        },
+        {
+          "name": "TBS CROSS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3177201?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:49.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で補助金を含む引き上げと基本の報酬改定の違いを照合。本文や画像の転載なし。"
+        }
+      ]
+    },
+    {
+      "id": "kohaku-anime-game-special-dec23",
+      "theme": "芸能ニュース",
+      "title": "紅白にアニメとゲーム音楽の企画、セーラームーンも登場",
+      "summary": "12月23日、大みそかの第77回NHK紅白歌合戦に、日本のアニメやゲームを取り上げる特別企画が加わることが明らかになった。『美少女戦士セーラームーン』が企画に参加する。",
+      "whyItMatters": "通常の出場者発表に続き、例年とは異なる演目を見たい視聴者にも番組の具体像が見えてきた。",
+      "impact": "アニメやゲームの音楽に親しむ視聴者は、当日の放送で複数作品の企画を楽しめる。",
+      "caution": "出演順や演出の詳細は番組の案内を確認したい。",
+      "references": [
+        {
+          "name": "美少女戦士セーラームーン公式",
+          "url": "https://sailormoon-official.com/information/261223kohaku.php",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:20.000Z",
+          "usage": "facts-only",
+          "reviewNote": "作品公式告知で紅白企画への参加を確認し、公開報道で企画全体を照合。画像・文章は転載していない。"
+        },
+        {
+          "name": "MANTANWEB",
+          "url": "https://mantan-web.jp/article/20261223dog00m200067000a.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:20.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道で放送と企画の位置付けを確認。見出し、本文の表現、画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "zelda-film-japan-trailer-dec22",
+      "theme": "芸能ニュース",
+      "title": "実写版『ゼルダの伝説』の予告公開、日本は4月29日から",
+      "summary": "ソニー・ピクチャーズは12月22日、任天堂のゲームを実写化する映画『ゼルダの伝説』の予告を公開し、日本では2027年4月29日から劇場公開すると案内した。",
+      "whyItMatters": "長く続くゲームシリーズの映画化で、国内の観客が公開時期を具体的に把握できるようになった。",
+      "impact": "国内公開の予定が示されたため、上映館や前売り券の案内が次の確認点になる。",
+      "caution": "上映館と上映時間は劇場ごとの発表を確認したい。",
+      "references": [
+        {
+          "name": "ソニー・ピクチャーズ公式チャンネル",
+          "url": "https://www.youtube.com/watch?v=MwsN1yb7rHA",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:42.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公式動画の公開説明欄で公開日と実写作品である点を確認。映像、画像、説明文は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "mirai-no-ko-kamiki-nakai-dec23",
+      "theme": "芸能ニュース",
+      "title": "神木隆之介と中井貴一、春の特別ドラマでダブル主演",
+      "summary": "テレビ朝日系の2027年春の特別ドラマ『ミライの子～時を駆ける約束～』で、神木隆之介と中井貴一がダブル主演を務める。23日の報道で、約13年ぶりの共演と作品の概要が明らかになった。",
+      "whyItMatters": "世代の異なる俳優2人を軸とする春の連続ドラマが、放送に先立って発表された。",
+      "impact": "視聴者にとっては、追加キャストや初回放送日が次の確認点になる。",
+      "caution": "放送枠の細かな日程は今後の番組告知を確認したい。",
+      "references": [
+        {
+          "name": "映画.com",
+          "url": "https://eiga.com/news/20261223/1/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:49.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開記事で主演者、共演間隔と放送時期を確認。見出し・本文の表現・写真は転載していない。"
+        },
+        {
+          "name": "テレビ朝日公式チャンネル",
+          "url": "https://www.youtube.com/watch?v=_vlTJY5Qjd0",
+          "publishedAt": null,
+          "accessedAt": "2026-12-23T22:58:49.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公式動画の公開説明欄で作品名と主演を照合。映像、画像、説明文は転載していない。"
+        }
+      ]
+    }
+  ]
+}
