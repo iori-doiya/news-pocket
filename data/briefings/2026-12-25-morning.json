@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "id": "2026-12-25-morning",
+  "issueDate": "2026-12-25",
+  "cutoffAt": "2026-12-24T23:00:52.000Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "gemini-helium-fairwind-dec23",
+      "theme": "AI",
+      "title": "Google、Gemini Heliumの防御向け提供先を追加",
+      "summary": "Googleは12月23日、Gemini Heliumの発表を更新し、サイバー防御向けの機能を承認済みのFairwind Programアカウントで利用できると明らかにした。",
+      "whyItMatters": "一般用途のHeliumに続き、組織向けの防御用途でも提供条件が具体化した。",
+      "impact": "企業のセキュリティ部門が利用を検討する際は、組織のプログラム参加と利用権限が前提になる。",
+      "caution": "承認済みアカウント向け。一般ユーザーへの提供開始は確認していない。",
+      "references": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:54.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で追加対象と承認条件に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "mistral-discovery-dec22",
+      "theme": "AI",
+      "title": "Mistralが科学研究向けのAIチームを新設",
+      "summary": "Mistral AIは12月22日、科学研究にAIを応用する専門チーム、Mistral Discoveryを発表した。研究者とエンジニアを集め、研究機関との協力や再現性を重視する方針を示した。",
+      "whyItMatters": "研究で使える公開ツールを、現場の研究者と共同で作る取り組みだ。",
+      "impact": "大学や研究機関にとっては、今後公開されるツールの対象分野、利用条件、検証方法が判断材料になる。",
+      "caution": "研究チームの発足。新しい汎用モデルの一般提供は発表していない。",
+      "references": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:58:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で研究チームの発足日と方針に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-holiday-snow-dec24",
+      "theme": "日本経済",
+      "title": "年末の移動に影響も、気象庁が広域の大雪を警戒",
+      "summary": "気象庁は12月24日、25日から27日ごろにかけ、北日本から西日本の日本海側を中心に大雪による交通障害に注意するよう呼びかけた。年末年始にも強い寒気が流れ込む見通しを示した。",
+      "whyItMatters": "帰省や配送が集中する時期に、普段は雪が少ない地域でも移動に影響が出る可能性がある。",
+      "impact": "移動を予定する人は、出発前に最新の気象情報と鉄道・道路の運行情報を確かめたい。",
+      "caution": "降雪と交通への影響は予報。地域別の情報は随時更新される。",
+      "references": [
+        {
+          "name": "気象庁",
+          "url": "https://www.jma.go.jp/jma/press/2612/24a/20261224.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:40.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で対象地域と予報期間に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3181640?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:40.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で対象地域と予報期間に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "ymfg-bank-app-update-dec24",
+      "theme": "日本経済",
+      "title": "山口FGの3銀行、スマホアプリの停止が継続",
+      "summary": "山口フィナンシャルグループは12月24日の更新で、委託先への不正アクセスを受け、傘下3銀行のスマホポータルアプリを停止したまま調査と対策を進めていると案内した。",
+      "whyItMatters": "年末に残高や取引を確認する利用者にとって、アプリの復旧時期が示されていないことは実務上の影響がある。",
+      "impact": "利用者は取引内容に応じ、取引銀行の公式案内で利用できる別の手段を確認したい。",
+      "caution": "停止対象はスマホポータルアプリ。復旧時期は未定。",
+      "references": [
+        {
+          "name": "山口フィナンシャルグループ",
+          "url": "https://www.ymfg.co.jp/news/info20261222-1/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:40.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲でアプリの停止状況と復旧時期に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "北九州銀行",
+          "url": "https://www.kitakyushubank.co.jp/portal/information/archive/016847.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:40.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲でアプリの停止状況と復旧時期に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-retail-bonds-plan-dec24",
+      "theme": "日本経済",
+      "title": "個人向け国債、最低購入額を千円に下げる方針",
+      "summary": "共同通信とテレビ朝日系は12月24日、財務省が個人向け国債の最低購入額を2027年10月募集分から1万円から1000円に引き下げる方針だと報じた。2029年には利息をまとめて受け取る複利型を加える方針も伝えた。",
+      "whyItMatters": "国債を買う際の最低額と利息の受け取り方が変われば、家計での使い分けにも関わる。",
+      "impact": "募集が始まる際には、受取時期や中途換金の条件を既存商品と比較できる。",
+      "caution": "報道で確認した方針。現在募集中の商品には将来の条件を適用できない。",
+      "references": [
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://www.kumanichi.com/articles/2072535",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:58:05.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で購入単位と追加商品の方針に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "メ〜テレ",
+          "url": "https://www.nagoyatv.com/news/keizai.html?id=000557651",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:58:05.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で購入単位と追加商品の方針に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-close-dec24",
+      "theme": "株式投資",
+      "title": "日経平均は418円高、3営業日ぶりに反発",
+      "summary": "12月24日の日経平均株価は6万615円39銭で取引を終えた。前日終値の6万196円63銭から418円76銭上昇した。",
+      "whyItMatters": "前日の下落から反発し、東京市場での株価の水準が切り上がった。",
+      "impact": "指数に連動する商品には当日の値動きが反映される。個別株の動きは業種や銘柄ごとに異なる。",
+      "caution": "数値は東京市場の取引終了時点。",
+      "references": [
+        {
+          "name": "日経平均プロフィル",
+          "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261224&idx=nk225",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:41.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で終値と前日比に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "株探",
+          "url": "https://s.kabutan.jp/news/n202612241033/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:41.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で終値と前日比に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-close-dec24",
+      "theme": "株式投資",
+      "title": "米株はクリスマス前の短縮取引で主要3指数が上昇",
+      "summary": "米国の12月24日の取引で、S&P500は0.7％、ダウ工業株30種平均は0.9％、ナスダック総合は0.6％上昇した。クリスマス前の短縮取引だった。",
+      "whyItMatters": "通常より短い取引で、米主要指数はそろって上昇して休場を迎えた。",
+      "impact": "米国株を含む投信では、取引所の休場日と国内で基準価額が更新される日が異なる場合がある。",
+      "caution": "米株式市場は現地25日が休場。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+          "publishedAt": "2026-12-24T18:26:48Z",
+          "accessedAt": "2026-12-24T22:57:41.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で短縮取引と3指数の騰落に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "shimamura-q3-dec24",
+      "theme": "株式投資",
+      "title": "しまむら、11月までの9カ月で純利益が増加",
+      "summary": "しまむらの2027年2月期第3四半期決算では、2026年11月20日までの9カ月の連結純利益が371億4600万円となり、前年同期の351億4700万円を上回った。24日に決算が報じられた。",
+      "whyItMatters": "前年と同じ期間を比べることで、衣料品販売を手がける同社の利益の変化を把握できる。",
+      "impact": "通期決算を見る際は、今回の累計に含まれない年末商戦の実績も確認点になる。",
+      "caution": "第3四半期までの累計。通期の確定値とは異なる。",
+      "references": [
+        {
+          "name": "しまむら 決算短信",
+          "url": "https://www.shimamura.gr.jp/assets-c/uploads/74_03_tanshin.pdf#page=9",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:58:05.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で決算短信の純利益と対象期間に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-russia-ceasefire-start-dec24",
+      "theme": "国際情勢",
+      "title": "ウクライナのクリスマス停戦が始まり、双方が違反を主張",
+      "summary": "米国が仲介したロシアとウクライナの48時間のクリスマス停戦が始まった。12月24日、双方は相手方が停戦に違反したと主張した。前便で扱った年始以降の延長意向に続き、実際の停戦開始後の動きが明らかになった。",
+      "whyItMatters": "期限付きの合意を現場で守れるかが、追加の停戦や今後の交渉に関わる。",
+      "impact": "民間人の安全に直結するため、双方の発表に加えて確認できる被害や停戦の継続状況が焦点となる。",
+      "caution": "違反の主体や件数には当事国の主張が含まれる。長期停戦の成立は確認されていない。",
+      "references": [
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:40.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で停戦の開始と双方の主張に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/?intcid=CNI-00-10aaa3a",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:40.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で停戦の開始と双方の主張に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-chip-bill-signing-intent-dec24",
+      "theme": "国際情勢",
+      "title": "米大統領、先端半導体の輸出管理法案に署名する意向",
+      "summary": "トランプ米大統領は12月24日、先端計算用半導体が中国などに渡るのをさらに制限する法案に署名する意向を表明した。議会はすでに可決しており、中国政府は反発している。",
+      "whyItMatters": "米議会の可決に続き、大統領が対応を明らかにした。米中の貿易摩擦を抑える取り決めが延長される一方、先端技術をめぐる対立は続く。",
+      "impact": "日本企業にとっては、米国技術を含む製品の輸出や取引先への影響を判断するうえで、最終規定が重要になる。",
+      "caution": "確認できたのは署名する意向。署名の完了や個別規制の適用開始は確認していない。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:53.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で大統領の署名意向と法案の段階に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/?intcid=CNR-02-0623",
+          "publishedAt": "2026-12-24T13:32:00-05:00",
+          "accessedAt": "2026-12-24T22:57:53.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で大統領の署名意向と法案の段階に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-budget-tax-revenue-dec24",
+      "theme": "日本政治",
+      "title": "来年度予算案、政府与党に税収99.8兆円の見込みを提示",
+      "summary": "高市首相は12月24日の政府与党政策懇談会で、2027年度予算案の税収を99兆8000億円と見込むと説明した。危機管理や成長分野への国内投資を促すため、新設する特別会計などを含む投資枠に13兆1000億円を充てる方針も示した。",
+      "whyItMatters": "前日に示された一般会計の総額に加え、税収の見込みと重点分野への配分が具体化した。",
+      "impact": "家計や企業への効果は、予算の成立後に各支援策の対象や開始時期が確定してから判断できる。",
+      "caution": "24日時点では政府与党への提示。首相は25日の閣議決定を予定していると述べた。",
+      "references": [
+        {
+          "name": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/105/actions/202612/24yotou_kondankai.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:53.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で税収の見通しと投資枠、今後の手続きに関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "aichi-governor-ldp-split-dec24",
+      "theme": "日本政治",
+      "title": "愛知知事選、自民本部と県議団で支援先が分かれる可能性",
+      "summary": "2027年2月の愛知県知事選を巡り、自民党本部が23日に新人の萱野稔人氏を推薦したい意向を県選出の国会議員に伝えたと、24日に報じられた。一方、党の県議団は現職の大村秀章氏を支持すると決めた。",
+      "whyItMatters": "国政政党の本部と県議団で異なる立場が示され、県内での支援体制が選挙の焦点の一つになった。",
+      "impact": "有権者は正式な推薦の決定や立候補の手続きに加え、各候補の県政での優先課題を比較できる。",
+      "caution": "党本部の意向と県議団の決定は手続きの段階が異なる。",
+      "references": [
+        {
+          "name": "東海テレビ／FNN",
+          "url": "https://www.fnn.jp/articles/-/1178156",
+          "publishedAt": "2026-12-24T17:00:00+09:00",
+          "accessedAt": "2026-12-24T22:58:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で党本部と県議団それぞれの立場に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://smart.asahi.com/v/article/ASVDR3GTCVDREQFE001M.php",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:58:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で党本部と県議団それぞれの立場に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gurunai-gochi-finale-dec24",
+      "theme": "芸能ニュース",
+      "title": "年末のゴチ最終戦、倉科カナと増田貴久が卒業",
+      "summary": "日本テレビ系『ぐるぐるナインティナイン』の12月24日放送で、企画「ゴチになります！」の年間成績が確定し、倉科カナと増田貴久の2人が番組内の企画を離れることになった。",
+      "whyItMatters": "出演者が交代する毎年の最終戦で、翌年のレギュラー編成が変わる。",
+      "impact": "次回シリーズで新たに加わる出演者は、番組側の発表で確認できる。",
+      "caution": "結果は12月24日放送分。",
+      "references": [
+        {
+          "name": "MANTANWEB",
+          "url": "https://mantan-web.jp/article/20261224dog00m200125000a.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:53.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で番組の最終結果に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "ORICON NEWS／BS11",
+          "url": "https://www.bs11.jp/oricon-news/entertainment/2502289/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:57:53.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で番組の最終結果に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "aibou-new-year-cast-dec24",
+      "theme": "芸能ニュース",
+      "title": "『相棒』元日特番に及川光博、上地雄輔らの出演も発表",
+      "summary": "テレビ朝日系『相棒 season25』の2027年元日スペシャルについて、12月24日にゲスト出演者が報じられた。及川光博が神戸尊役で登場し、上地雄輔や板尾創路らも出演する。",
+      "whyItMatters": "長寿シリーズの元日特番で、歴代の相棒を演じた及川光博が再び登場する。",
+      "impact": "放送は1月1日午後9時からの予定で、年始の視聴予定を立てる目安になる。",
+      "caution": "放送内容や時刻は番組の最新案内を確認したい。",
+      "references": [
+        {
+          "name": "テレビ朝日公式予告",
+          "url": "https://www.youtube.com/watch?v=zP-0Dsix6Ws",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:58:05.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で放送予定とゲスト出演に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "シネマトゥデイ",
+          "url": "https://www.cinematoday.jp/news/N0158718",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T22:58:05.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で放送予定とゲスト出演に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "prism-trailer-cast-dec24",
+      "theme": "芸能ニュース",
+      "title": "髙橋海人の主演映画『プリズム』、予告と新キャストを公開",
+      "summary": "映画『プリズム』の本予告とポスターが12月24日に公開され、安達祐実、中尾明慶、増田昇太の出演が明らかになった。髙橋海人が主演し、映画祭への選出は前の便で伝えている。",
+      "whyItMatters": "今回は映画祭への出品に続き、国内の観客が作品の内容や出演陣を具体的に知る材料が増えた。",
+      "impact": "劇場での鑑賞を検討する人には、予告や各劇場の上映案内が判断材料になる。",
+      "caution": "国内公開は2027年3月5日予定。",
+      "references": [
+        {
+          "name": "映画.com",
+          "url": "https://secure.eiga.com/news/20261224/5/",
+          "publishedAt": "2026-12-24T08:00:00+09:00",
+          "accessedAt": "2026-12-24T23:00:06.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で予告、新出演者、劇場公開予定に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "Real Sound",
+          "url": "https://realsound.jp/movie/2026/12/post-2626088.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-24T23:00:06.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で予告、新出演者、劇場公開予定に関する情報を確認。確認した事実のみを使用し、文章・画像・映像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
