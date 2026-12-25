@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "id": "2026-12-26-morning",
+  "issueDate": "2026-12-26",
+  "cutoffAt": "2026-12-25T23:07:55.000Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "kimi-flash-rollout-dec25",
+      "theme": "AI",
+      "title": "MoonshotのKimi K3.2 Flash、Webやアプリへ順次展開",
+      "summary": "Moonshot AIは12月22日に発表したKimi K3.2 Flashについて、25日の更新でWeb、モバイル、Kimi Work、Kimi Codeへの段階提供を案内した。文書からの情報抽出や分類を想定し、画像と動画の入力にも対応する。",
+      "whyItMatters": "日常的なファイル処理に向いたモデルを、Kimiの複数の利用環境で選べるようになる。",
+      "impact": "文書の整理に使う場合は、自分のアプリでの提供状況と契約プランごとの上限が確認点になる。",
+      "caution": "APIの提供開始は今回の更新とは別。処理速度は利用条件によって異なる。",
+      "references": [
+        {
+          "name": "Moonshot AI 公式更新",
+          "url": "https://www.kimi.com/en/product-updates/weekly-update-2026-12-22",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:26.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で提供先と段階展開を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "Moonshot AI 料金案内",
+          "url": "https://www.kimi.com/resources/kimi-k3-2-flash-pricing",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:26.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で提供先と段階展開を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "tokyo-cpi-dec25",
+      "theme": "日本経済",
+      "title": "東京都区部の12月物価、生鮮食品を除いて3.1％上昇",
+      "summary": "総務省が12月25日に公表した東京都区部の12月中旬速報では、生鮮食品を除く消費者物価指数が前年同月比3.1％上がった。総合も3.1％上昇し、生鮮食品とエネルギーを除いた指数は2.6％上昇した。",
+      "whyItMatters": "エネルギーを除いても前年比で上昇しており、値上がりの広がりを見る材料になる。",
+      "impact": "家計が実際に感じる負担は、食費や光熱費など、購入品目にどれだけ支出するかで異なる。",
+      "caution": "東京都区部の中旬速報で、全国の12月の結果は別に公表される。",
+      "references": [
+        {
+          "name": "総務省統計局／e-Stat",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040541437#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:06.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で地域別速報の3指数を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japanpost-bank-remittance-incident-dec25",
+      "theme": "日本経済",
+      "title": "ゆうちょ銀行のWeb国際送金が停止、利用者情報の流出を公表",
+      "summary": "ゆうちょ銀行は12月25日、Web国際送金サービスへの不正アクセスを24日に把握し、同日にサービスを一時停止したと発表した。同行が流出を確認した対象は送金人379人と受取人360人。対象者には郵送などで個別に連絡する。",
+      "whyItMatters": "海外への送金が必要な利用者に影響し、受取人側の情報も調査対象になっている。",
+      "impact": "利用者は銀行の公式案内で停止範囲を確認できる。個別連絡を装う不審な連絡にも注意したい。",
+      "caution": "発表時点で不正な国際送金と他サービスへの影響は確認されておらず、調査は継続中。",
+      "references": [
+        {
+          "name": "ゆうちょ銀行",
+          "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:15.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で停止日、対象人数、個別連絡を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "TBS CROSS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3185840?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:15.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で停止日、対象人数、個別連絡を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "west-japan-expressway-snow-dec25",
+      "theme": "日本経済",
+      "title": "大雪で通行止めのおそれ、NEXCO西日本が対象区間を案内",
+      "summary": "NEXCO西日本は12月25日18時時点の発表で、26日から西日本の広い範囲で予想される大雪を受け、通行止めの可能性がある高速道路区間を案内した。前便の広域の気象見通しに続き、道路管理者が移動への影響を具体的に示した。",
+      "whyItMatters": "年末の帰省や配送で、予定の変更や運行の遅れが生じる可能性がある。",
+      "impact": "車での移動予定がある人は出発前に交通情報を確認し、不要不急の外出は道路管理者の呼びかけに従いたい。",
+      "caution": "可能性区間の案内は通行止めの実施を意味しない。規制は随時更新される。",
+      "references": [
+        {
+          "name": "NEXCO西日本",
+          "url": "https://www.w-nexco.co.jp/important_notice/2026/12/post_5.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:15.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で道路管理者の25日夕方の予告を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-close-dec25",
+      "theme": "株式投資",
+      "title": "日経平均は370円安、半導体株が重荷",
+      "summary": "12月25日の東京市場で、日経平均株価は前日比370円35銭安の6万245円4銭で取引を終えた。年末で商いが細る中、半導体関連株の下落が指数を押し下げた。",
+      "whyItMatters": "日経平均への影響が大きい銘柄の値動きは、市場全体の銘柄数の増減とは異なる動きを生む。",
+      "impact": "指数連動の投資信託などには当日の値動きが反映される。保有商品や個別株の動きは構成銘柄によって異なる。",
+      "caution": "数値は25日終値。",
+      "references": [
+        {
+          "name": "ロイター／ニューズウィーク日本版",
+          "url": "https://www.newsweekjapan.jp/articles/-/344507",
+          "publishedAt": "2026-12-25T15:57:00+09:00",
+          "accessedAt": "2026-12-25T23:04:55.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で終値、前日比、市況を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "株探",
+          "url": "https://s.kabutan.jp/news/n202612250897/",
+          "publishedAt": "2026-12-25T15:32:00+09:00",
+          "accessedAt": "2026-12-25T23:04:55.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で終値、前日比、市況を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "j-front-q3-dec25",
+      "theme": "株式投資",
+      "title": "J.フロント、3〜11月の最終利益は254億円",
+      "summary": "三協立山は12月25日、2027年5月期通期の連結経常利益予想を従来の約3.3倍に引き上げた。欧州とタイの子会社での販売数量増加や、アルミ地金の調達コストが当初想定を下回ったことなどを理由に挙げた。",
+      "whyItMatters": "9カ月累計と直近3カ月を分けると、直近の増益率が累計を上回ったことが分かる。",
+      "impact": "年末年始を含む通期決算では、残りの期間に利益の伸びが続いたかが確認点になる。",
+      "caution": "累計と四半期単独では比較期間が異なる。",
+      "references": [
+        {
+          "name": "株探",
+          "url": "https://s.kabutan.jp/news/k202612250021/",
+          "publishedAt": "2026-12-25T15:30:00+09:00",
+          "accessedAt": "2026-12-25T23:05:51.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で決算期間と連結最終利益を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "sankyo-tateyama-outlook-dec25",
+      "theme": "株式投資",
+      "title": "三協立山が通期の経常利益予想を引き上げ",
+      "summary": "三協立山は12月25日、通期の業績予想を修正した。公開された修正内容では、連結経常利益の見込みを従来の約3.3倍に引き上げた。",
+      "whyItMatters": "従来公表していた見通しからの上振れ幅が大きく、会社が想定する通期の利益水準が変わった。",
+      "impact": "次の決算では、利益改善がどの事業に由来するか、通期実績が修正予想に沿うかが確認点になる。",
+      "caution": "会社の見通しであり、確定した利益ではない。",
+      "references": [
+        {
+          "name": "三協立山 ニュースリリース",
+          "url": "https://www.st-grp.co.jp/news/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:26.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で業績予想の公表、経常利益の修正幅と会社が示した理由を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "株探",
+          "url": "https://s.kabutan.jp/news/k202612250029/",
+          "publishedAt": "2026-12-25T16:00:00+09:00",
+          "accessedAt": "2026-12-25T23:07:35.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で業績予想の公表、経常利益の修正幅と会社が示した理由を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-christmas-truce-monitor-dec25",
+      "theme": "国際情勢",
+      "title": "ウクライナ停戦、米軍は大規模な長距離攻撃の報告なしと発表",
+      "summary": "12月25日、米軍はクリスマス停戦中に大規模な長距離攻撃の報告はなかったと説明した。一方、ウクライナとロシアの当局は前線付近で死傷者が出たと発表した。",
+      "whyItMatters": "前便で伝えた双方の違反主張に加え、米軍による監視の結果と、前線付近の被害の報告が出た。",
+      "impact": "長距離攻撃の抑制と前線住民の安全は別の指標であり、追加の停戦を評価する際は両方を見る必要がある。",
+      "caution": "死傷の状況は当局発表に基づく。",
+      "references": [
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:26.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で米軍の発表と当局による被害報告を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:26.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で米軍の発表と当局による被害報告を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-maritime-orders-dec24",
+      "theme": "国際情勢",
+      "title": "台湾、中国の台湾東方での海上活動を受け航行船に注意喚起",
+      "summary": "中国が台湾東方で法執行活動と救難訓練を始めたことを受け、台湾の港湾当局は12月24日、周辺を航行する船舶に中国側の航行指示に従わないよう呼びかけた。台湾側は中国に周辺海域を管轄する権限がないとの立場を示した。",
+      "whyItMatters": "双方の管轄権に対する立場の違いが、実際に航行する船に向けた案内に表れた。",
+      "impact": "周辺海域を使う海運事業者には、当局の航行情報や運航への実際の影響が焦点になる。",
+      "caution": "日本向け航路への具体的な影響は確認していない。",
+      "references": [
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/china/china-launches-maritime-enforcement-east-taiwan-2026-12-24/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:59.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で海上活動と台湾当局の対応を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "中央通訊社／Focus Taiwan",
+          "url": "https://focustaiwan.tw/politics/202612240009",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:07:35.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で海上活動と台湾当局の対応を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "eisenkot-us-democrats-calls-dec24",
+      "theme": "国際情勢",
+      "title": "イスラエル首相、米民主党の上下院幹部とガザを協議",
+      "summary": "イスラエルのアイゼンコット首相は12月24日、米民主党のジェフリーズ下院議員、シューマー上院議員とそれぞれ電話で協議した。双方の発表によると、ガザの人道状況やヨルダン川西岸などが議題となった。",
+      "whyItMatters": "次期議会を前に、イスラエルの新首相が米政権に加え、議会民主党とも直接対話を始めた。",
+      "impact": "米国では対外支援の予算や法案に議会も関わる。協議後に支援や外交方針がどう扱われるかが焦点になる。",
+      "caution": "電話協議であり、新たな支援や政策が決まったとの発表は確認していない。",
+      "references": [
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/us/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-reset-ties-2026-12-25/",
+          "publishedAt": "2026-12-25T02:55:37Z",
+          "accessedAt": "2026-12-25T23:05:51.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で会談相手と議題を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-holds-phone-call-with-incoming-us-house-speaker-hakeem-jeffries/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:51.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で会談相手と議題を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-budget-cabinet-dec25",
+      "theme": "日本政治",
+      "title": "来年度予算案を閣議決定、一般会計は151兆6587億円",
+      "summary": "政府は12月25日、2027年度当初予算案と2026年度第2次補正予算案を閣議決定した。来年度の一般会計歳出は151兆6587億円。今年度の第2次補正案は約14.1兆円で、燃料価格対策に使う基金への積み増しを盛り込んだ。",
+      "whyItMatters": "前便で扱った政府・与党への提示から、国会に提出する政府案を固める段階に進んだ。補正案は今年度中の支出を追加する。",
+      "impact": "家庭や事業者に関わる燃料価格対策は、今後の国会審議と制度の実施条件が確認点になる。",
+      "caution": "閣議決定は政府内の決定。予算成立には国会での議決が必要。",
+      "references": [
+        {
+          "name": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:04:55.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で閣議決定と来年度一般会計の確定した政府案を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "ロイター／ニューズウィーク日本版",
+          "url": "https://www.newsweekjapan.jp/articles/-/344463?display=b",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:04:55.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で閣議決定と来年度一般会計の確定した政府案を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "財務省",
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/hosei261225b.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:59.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で閣議決定と来年度一般会計の確定した政府案を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-growth-strategy-cabinet-dec25",
+      "theme": "日本政治",
+      "title": "政府が成長戦略を決定、17分野で官民投資を計画",
+      "summary": "政府は12月25日、日本成長戦略実行計画と地域未来戦略実現フレームを閣議決定した。今後おおむね5年間を集中投資期間とし、17の戦略分野で官民合わせて160兆円程度の投資を想定する。",
+      "whyItMatters": "投資を呼び込む分野と期間の目安を政府が示した。官民投資の想定額には、民間が行う投資も含まれる。",
+      "impact": "企業や就職を考える人は、関心分野で実際に始まる事業や立地、人材育成の具体策を追うと影響を把握しやすい。",
+      "caution": "160兆円は官民投資の想定で、確保済みの政府予算額ではない。",
+      "references": [
+        {
+          "name": "内閣府",
+          "url": "https://www5.cao.go.jp/keizai1/danwa/261225_yosandanwa.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:15.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で決定日、対象分野数、想定投資額を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gsdf-monitoring-initial-dec25",
+      "theme": "日本政治",
+      "title": "陸自隊員死亡の初期監察、防衛相への報告に不備",
+      "summary": "陸上自衛隊員が私的な訓練とされる会合の後に死亡した事案で、小泉防衛相は12月25日、特別防衛監察の初期報告を受けたと明らかにした。陸上幕僚監部や防衛省の内部部局から大臣に上がった報告には、重要な情報がすべて反映されていなかったという。",
+      "whyItMatters": "既報の再発防止の指示に続き、どの段階で組織内の情報共有に問題があったかについて初期結果が示された。",
+      "impact": "隊員の安全をめぐる重大事案が上層部に伝わる仕組みや、報告基準の見直しが焦点になる。",
+      "caution": "監察の初期報告。刑事責任や監察の最終判断とは別。",
+      "references": [
+        {
+          "name": "共同通信／ライブドアニュース",
+          "url": "https://news.livedoor.com/article/detail/33156234/",
+          "publishedAt": "2026-12-25T19:03:00+09:00",
+          "accessedAt": "2026-12-25T23:05:59.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で初期報告と報告体制の問題を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "FNNプライムオンライン",
+          "url": "https://www.fnn.jp/articles/-/1179231",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:59.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で初期報告と報告体制の問題を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "kohaku-running-order-dec25",
+      "theme": "芸能ニュース",
+      "title": "紅白の曲順公表、最後はMrs. GREEN APPLE",
+      "summary": "12月25日、第77回NHK紅白歌合戦の曲順が公表された。最後に歌う大トリはMrs. GREEN APPLE、紅組の最後はMISIA。両組の最初の出演はAぇ! groupとCUTIE STREETとなる。",
+      "whyItMatters": "個別の出演や企画発表に続き、大みそかの番組全体の進行が確認できるようになった。",
+      "impact": "見たい出演者がいる視聴者は、番組の曲順一覧からおおよその登場順を把握できる。",
+      "caution": "曲順から個別の出演時刻までは確定できない。",
+      "references": [
+        {
+          "name": "MANTANWEB",
+          "url": "https://mantan-web.jp/article/20261225dog00m200012000a.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:06.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で曲順と各組の最初・最後の出演者を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "マイナビニュース",
+          "url": "https://news.mynavi.jp/article/20261225-5599535/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:06.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で曲順と各組の最初・最後の出演者を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "sukiyaki-film-opens-dec25",
+      "theme": "芸能ニュース",
+      "title": "映画『SUKIYAKI 上を向いて歩こう』が劇場公開",
+      "summary": "12月25日、映画『SUKIYAKI 上を向いて歩こう』が国内で公開された。瀬々敬久監督が、作曲家の中村八大らを軸に、坂本九が歌った楽曲の誕生を描く。同日、作品のサウンドトラックも発売された。",
+      "whyItMatters": "昭和の楽曲がどのような時代と人のつながりから生まれたかを、劇映画として描く作品が公開を迎えた。",
+      "impact": "鑑賞を検討する人は劇場ごとの上映時刻を確認できる。サウンドトラックの収録内容は発売元が案内している。",
+      "caution": "劇中の描写には映画ならではの演出が含まれる。",
+      "references": [
+        {
+          "name": "東宝 映画公式サイト",
+          "url": "https://sukiyaki.toho-movie.jp/news/index.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:26.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で劇場公開日、監督、作品の題材と関連発売を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        },
+        {
+          "name": "ユニバーサル ミュージック",
+          "url": "https://www.universal-music.co.jp/nakamura-hachidai/news/2026-12-25/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-25T23:05:26.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道で劇場公開日、監督、作品の題材と関連発売を確認。公開範囲にある事実を参照し、表現・画像・映像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
