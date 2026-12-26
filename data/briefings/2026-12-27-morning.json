@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "id": "2026-12-27-morning",
+  "issueDate": "2026-12-27",
+  "cutoffAt": "2026-12-26T23:01:44.000Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "claude-3d-builds-beta-dec21",
+      "theme": "AI",
+      "title": "Claudeで部品の3Dモデルを作るベータ機能",
+      "summary": "Anthropicは12月21日、会話で指定した形状を3DモデルにするClaude 3D Buildsのベータ提供を始めた。Pro、Max、Ultraが対象で、Web、デスクトップ、iOS、AndroidのClaudeで使える。",
+      "whyItMatters": "先に掲載したClaude 5.6のモデル発表とは別に、Claude上で形状を確認し、制作に使うファイルを取り出せる機能が加わった。",
+      "impact": "収納部品などの試作を検討する際、完成形を画面で確かめてから材料や寸法を調整できる。",
+      "caution": "ベータ機能。強度や寸法は用途に応じて検証が必要。",
+      "references": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:59:03.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で提供先・プラン・制作機能を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "jr-hokkaido-snow-suspension-dec26",
+      "theme": "日本経済",
+      "title": "北海道の暴風雪で列車550本が運休、札幌圏にも影響",
+      "summary": "JR北海道は12月26日20時時点で、暴風雪による運休が計550本に上ると発表した。特急59本、新千歳空港方面の快速エアポート114本が含まれ、札幌圏では運行中の列車を除き同日終日の運転見合わせを案内した。",
+      "whyItMatters": "降雪の予報から実際の交通障害に進み、帰省や空港への移動に影響が出た。",
+      "impact": "翌日以降の移動では、乗る予定の列車と乗り継ぎの運行状況を鉄道会社の最新情報で確認したい。",
+      "caution": "550本は26日20時時点の集計。翌日の運転状況は別途更新される。",
+      "references": [
+        {
+          "name": "STV札幌テレビ",
+          "url": "https://www.stv.jp/news/stvnews/kiji/st24ffbbbe1301493786a82ccdc0debe6f.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:59:03.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で運休本数・対象列車・集計時点を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-employment-nov-dec25",
+      "theme": "日本経済",
+      "title": "11月の求人倍率は1.20倍、失業率は2.5％",
+      "summary": "政府が12月25日に公表した11月の雇用統計では、ハローワークの求職者1人当たりの有効求人が1.20件となり、前月より0.01ポイント上がった。完全失業率も前月から0.1ポイント上がり、2.5％だった。いずれも季節調整値。",
+      "whyItMatters": "求人倍率と失業率は、求人窓口での需給と、労働市場全体での失業をそれぞれ示す。今回は両方が小幅に上昇した。",
+      "impact": "求人の探しやすさは地域や職種で異なる。希望職の求人数や正社員の求人倍率と合わせると状況を把握しやすい。",
+      "caution": "全国の月次指標。ハローワークの求人倍率は民間求人サイトの掲載数を集計したものではない。",
+      "references": [
+        {
+          "name": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/newpage_78177.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:59:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で公表日・求人倍率・失業率を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "ロイター／ニューズウィーク日本版",
+          "url": "https://www.newsweekjapan.jp/articles/-/344458",
+          "publishedAt": "2026-12-25T08:40:00+09:00",
+          "accessedAt": "2026-12-26T22:59:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で公表日・求人倍率・失業率を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "keidanren-winter-bonus-dec25",
+      "theme": "日本経済",
+      "title": "大手170社の冬の賞与、加重平均で104万9991円",
+      "summary": "経団連が12月25日に発表した年末賞与の集計では、大手170社の妥結額が加重平均で104万9991円となった。前年の公表値より4.49％上昇した。会社ごとに同じ重みで計算した単純平均は95万7765円だった。",
+      "whyItMatters": "平均の計算方法で水準は変わる。業種別では増減方向も異なり、大手全体で平均が伸びても各職場に同じ動きが出るとは限らない。",
+      "impact": "就職や転職で待遇を比べる際は、この集計に加え、会社ごとの月給・賞与算定条件・支給実績を確認すると比較しやすい。",
+      "caution": "原則として従業員500人以上の主要業種の大手企業を対象とした集計。",
+      "references": [
+        {
+          "name": "経団連",
+          "url": "https://www.keidanren.or.jp/policy/2026/072.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:58:33.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で集計社数と賞与の平均・前年公表値との比較を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "yaman-profit-forecast-dec25",
+      "theme": "株式投資",
+      "title": "ヤーマン、通期純利益の予想を7億4000万円に修正",
+      "summary": "ヤーマンは12月25日、2026年12月期の連結純利益の予想を3億5000万円から7億4000万円に引き上げた。売上高の予想も275億円から301億円に見直した。",
+      "whyItMatters": "期末を前に会社の想定が変わり、売上高と純利益の両方で前回予想を上回る見通しとなった。",
+      "impact": "決算では、修正値に対して実際の売上高と利益がどこまで達したかを確認できる。",
+      "caution": "会社予想であり、確定した業績ではない。",
+      "references": [
+        {
+          "name": "ヤーマンの適時開示／有報キャッチャー",
+          "url": "https://ufocatch.com/document/TD2026122500188",
+          "publishedAt": "2026-12-25T15:30:00+09:00",
+          "accessedAt": "2026-12-26T22:58:42.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で会社の開示日と修正前後の利益・売上高を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "株探",
+          "url": "https://s.kabutan.jp/news/n202612250956/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:58:42.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で会社の開示日と修正前後の利益・売上高を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "marumae-q1-dec25",
+      "theme": "株式投資",
+      "title": "マルマエ、9〜11月の経常利益が約18億円に",
+      "summary": "マルマエが12月25日に発表した2027年8月期第1四半期決算で、9〜11月の連結経常利益は約18億円となり、前年同期の約2.8倍になった。売上高に対する営業利益の割合も前年同期の16.0％から24.8％に上がった。",
+      "whyItMatters": "経常利益だけでなく営業利益率が改善したことで、本業の採算が前年同期からどう変わったかも把握できる。",
+      "impact": "四半期の利益率には製品構成や出荷時期が関わる。上期決算で改善の継続を確認できる。",
+      "caution": "対象は9〜11月の3カ月。通期の実績とは異なる。",
+      "references": [
+        {
+          "name": "株探",
+          "url": "https://s.kabutan.jp/news/k202612250022/",
+          "publishedAt": "2026-12-25T15:30:00+09:00",
+          "accessedAt": "2026-12-26T22:59:19.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で決算期、経常利益、営業利益率を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "マルマエ 決算短信",
+          "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261225/20261225503743.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:58:52.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で決算期、経常利益、営業利益率を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "kyiv-strikes-after-truce-dec26",
+      "theme": "国際情勢",
+      "title": "クリスマス停戦が終了、キーウに再び攻撃",
+      "summary": "ウクライナ当局によると、48時間のクリスマス停戦が終わった後の12月26日、ロシアによる攻撃でキーウに死傷者が出た。前便では停戦中の監視結果を伝えたが、今回は期限後に首都への攻撃が再開した。",
+      "whyItMatters": "短期停戦が終わった後に、首都の住民に再び被害が出た。次の停戦協議では期限の延長や合意の履行が焦点となる。",
+      "impact": "現地の人道支援や避難、生活インフラの状況を把握するうえで、被害の続報と追加合意の有無が重要になる。",
+      "caution": "被害は当局発表に基づく。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0",
+          "publishedAt": "2026-12-26T08:32:47Z",
+          "accessedAt": "2026-12-26T22:58:42.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で停戦終了後の首都への攻撃と被害を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "AFP通信",
+          "url": "https://www.afp.com/en/russian-missiles-target-kyiv-after-christmas-truce-ends",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:58:42.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で停戦終了後の首都への攻撃と被害を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "serbia-blasts-us-response-dec25",
+      "theme": "国際情勢",
+      "title": "セルビア工場爆発、米大統領はロシア関与への判断を示さず",
+      "summary": "12月12日のセルビアの爆発物工場での爆発をめぐり、トランプ米大統領は24日、ロシアが関与したのか問われ、判断できないとの趣旨を述べたとAP通信が25日に報じた。ロシア政府は関与を否定している。",
+      "whyItMatters": "死者の出た事件の責任をめぐり、米大統領の発言と、当事国の捜査で立証される事実を区別する必要がある。",
+      "impact": "今後はセルビア当局が示す捜査結果や、米政府が外交上の対応を取るかが確認点となる。",
+      "caution": "米大統領の発言で原因が確定したわけではない。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/583b23ec4ef260ee358d07103f3134a4",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:58:52.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で米大統領の発言とロシア側の否定を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/europe/death-toll-serbia-explosives-blast-rises-20-russia-denies-involvement-2026-12-22/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:58:52.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で米大統領の発言とロシア側の否定を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "bangladesh-hasina-return-statement-dec26",
+      "theme": "国際情勢",
+      "title": "バングラデシュのハシナ元首相が帰国の意向を表明",
+      "summary": "国外に滞在するバングラデシュのハシナ元首相は12月26日、28日に帰国する意向を改めて示した。欠席裁判で死刑判決を受けており、政府側は令状や司法手続きが適用されると述べた。",
+      "whyItMatters": "2024年に政権を失った元首相の帰国をめぐり、本人の意向と現政権側の対応が対立している。",
+      "impact": "実際の帰国の有無と当局の対応が、今後の国内政治や社会情勢を判断する材料になる。",
+      "caution": "帰国は本人の表明。実行は確認されていない。",
+      "references": [
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it-2026-12-26/",
+          "publishedAt": "2026-12-26T11:56:50Z",
+          "accessedAt": "2026-12-26T22:59:19.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で元首相の表明と政府側の説明を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/5cd12d293e8804191896e0fa318c16e8",
+          "publishedAt": "2026-12-26T02:38:26Z",
+          "accessedAt": "2026-12-26T23:01:25.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で元首相の表明と政府側の説明を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-us-host-nation-cost-deal-dec25",
+      "theme": "日本政治",
+      "title": "在日米軍の駐留費、日米が次の5年の負担で実質合意",
+      "summary": "外務省は12月25日、在日米軍の駐留経費をめぐる次期特別協定などの内容で、日米の外務・防衛当局が実質合意したと発表した。日本の負担は2027〜2031年度の5年間で最大約1兆6600億円。協定期間後に支払う新司令部庁舎関連費まで含めると、最大約1兆8800億円となる。",
+      "whyItMatters": "複数年度にわたる日本側の負担が明示された。二つの金額は費用を数える期間が異なる。",
+      "impact": "今後は特別協定の正式な手続きと、年度ごとの予算で実際の支出がどう計上されるかが焦点になる。",
+      "caution": "今回確認したのは実質合意。年度ごとの支出額とは異なる。",
+      "references": [
+        {
+          "name": "外務省",
+          "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04679.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:59:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で合意の段階、期間、負担額の内訳を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "防衛省",
+          "url": "https://www.mod.go.jp/j/approach/zaibeigun/us_keihi/pdf/pinup_20261225.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:59:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で合意の段階、期間、負担額の内訳を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-tax-reform-outline-cabinet-dec25",
+      "theme": "日本政治",
+      "title": "税制改正大綱を閣議決定、家事支援の税制創設と短期転売対策",
+      "summary": "政府は12月25日、2027年度税制改正の大綱を閣議決定した。家事支援サービスやベビーシッターに関する税制を設ける方針を示したほか、対象となる新築マンションの超短期売買について、譲渡所得にかかる所得税・住民税の合計税率を39％から52％に引き上げる方針を盛り込んだ。",
+      "whyItMatters": "与党の取りまとめを経て、政府として法案に盛り込む方向が示された。施策の対象と実施時期は今後の法案で確認できる。",
+      "impact": "家事や育児の支援サービスを使う世帯や、短期間で不動産を売却する人に関係する。大綱の段階では適用条件を個別に確認する必要がある。",
+      "caution": "閣議決定したのは大綱。制度の適用には法改正などの手続きが必要。",
+      "references": [
+        {
+          "name": "財務省 税制改正大綱",
+          "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/20261225taikou.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:59:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で大綱の決定日と記載された税制措置を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "財務省 大綱の概要",
+          "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/09taikou_gaiyou.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:59:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で大綱の決定日と記載された税制措置を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-power-gx-strategy-dec21",
+      "theme": "日本政治",
+      "title": "政府のパワーGX戦略、燃料調達と電力供給の方針を整理",
+      "summary": "政府は12月21日、エネルギーの供給を安定させながら脱炭素を進めるパワーGX戦略を取りまとめた。原油などの調達先の多角化や、AIの普及に伴う電力需要を見据えた供給力確保を検討する。内閣官房は25日にポイント資料の掲載内容を一部訂正した。",
+      "whyItMatters": "燃料の輸入が滞るリスクと、国内で増える電力需要への備えを同時に扱う方針。今後の関連施策を読む材料になる。",
+      "impact": "事業者や家庭への影響は、電源への投資、送配電網の整備、負担の仕組みがどのように具体化するかで変わる。",
+      "caution": "戦略の取りまとめであり、個別事業や料金の決定ではない。",
+      "references": [
+        {
+          "name": "内閣官房 GX実行会議",
+          "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/index.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:59:19.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で取りまとめ日、会議の議題、訂正の告知を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/105/actions/202612/21gx.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:59:19.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で取りまとめ日、会議の議題、訂正の告知を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "netflix-sakamoto-romance-dec25",
+      "theme": "芸能ニュース",
+      "title": "坂元裕二脚本のNetflix新作、河合優実と岡田将生が主演",
+      "summary": "Netflixは12月25日、坂元裕二が脚本、土井裕泰が監督を務める日本発の恋愛ドラマを発表した。主演は河合優実と岡田将生で、2028年にNetflixで世界配信する予定。",
+      "whyItMatters": "日本の脚本家・監督・俳優による新作が、制作決定の段階から世界向けの配信作品として発表された。",
+      "impact": "視聴者にとっては、今後公表される作品名や具体的な配信時期が確認点となる。",
+      "caution": "作品名と配信開始日は発表時点で未定。",
+      "references": [
+        {
+          "name": "Netflix",
+          "url": "https://about.netflix.com/en/news/untitled-japanese-romance-series-2028",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:58:52.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で制作発表、制作陣、主演、配信予定年を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "映画.com",
+          "url": "https://secure.eiga.com/news/20261226/3/",
+          "publishedAt": "2026-12-26T08:00:00+09:00",
+          "accessedAt": "2026-12-26T22:58:52.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で制作発表、制作陣、主演、配信予定年を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "world-trigger-reboot-date-dec19",
+      "theme": "芸能ニュース",
+      "title": "『ワールドトリガー』の新制作版、2027年10月放送へ",
+      "summary": "東映アニメーションは12月19日のイベントで、アニメ『ワールドトリガー1stシーズン』の黒トリガー争奪編を2027年10月からテレビ朝日系で放送すると発表し、特報を公開した。26日の報道でも放送時期と特報の公開を確認した。",
+      "whyItMatters": "再制作プロジェクトの放送時期と、どのエピソードから描くかが具体化した。",
+      "impact": "シリーズを追ってきた視聴者は、放送開始日や配信情報の続報を確認できる。",
+      "caution": "発表は12月19日。放送の具体的な日時は今後の案内を確認したい。",
+      "references": [
+        {
+          "name": "東映アニメーション",
+          "url": "https://corp.toei-anim.co.jp/ja/press/press815000909226104924857.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:58:52.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で元の発表日、放送時期、対象エピソードを確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "映画.com",
+          "url": "https://eiga.com/news/20261226/9/",
+          "publishedAt": "2026-12-26T15:00:00+09:00",
+          "accessedAt": "2026-12-26T22:58:52.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で元の発表日、放送時期、対象エピソードを確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "disney-oswald-trailer-dec26",
+      "theme": "芸能ニュース",
+      "title": "実写とアニメを組み合わせた『オズワルド』の予告公開",
+      "summary": "12月26日、ディズニープラスの新作ドラマ『オズワルド』の予告公開が報じられた。ミッキーマウス以前に生まれたキャラクターを主役に、ジョン・ファヴロー監督が実写と2Dアニメーションを組み合わせて描く。全3話で、2027年2月17日から日米で配信予定。",
+      "whyItMatters": "ディズニー初期のキャラクターが、新しい映像形式で再び作品の中心に据えられた。",
+      "impact": "日本での配信開始日が示されたため、視聴を検討する人は配信時刻などをサービスの案内で確認できる。",
+      "caution": "配信日は発表時点の予定。",
+      "references": [
+        {
+          "name": "シネマトゥデイ",
+          "url": "https://www.cinematoday.jp/news/N0158778",
+          "publishedAt": "2026-12-26T11:11:00+09:00",
+          "accessedAt": "2026-12-26T22:59:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で予告公開、全話数、日米配信予定を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        },
+        {
+          "name": "Real Sound",
+          "url": "https://realsound.jp/movie/2026/12/post-2629709.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-26T22:59:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で予告公開、全話数、日米配信予定を確認。確認した事実だけを使い、文章・画像・映像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
