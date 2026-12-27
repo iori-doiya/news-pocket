@@ -1,0 +1,325 @@
+{
+  "version": 1,
+  "id": "2026-12-28-morning",
+  "issueDate": "2026-12-28",
+  "cutoffAt": "2026-12-27T23:01:20.000Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "benesse-learning-alternatives-dec26",
+      "theme": "日本経済",
+      "title": "ベネッセ、デジタル教材停止中の代替コンテンツを案内",
+      "summary": "ベネッセは12月24日に一部会員サイトで不正アクセスを検知し、個人・学校向けデジタルサービスを安全確認のため停止した。26日には、こどもちゃれんじや進研ゼミの各講座で停止中に使える学習コンテンツを案内した。",
+      "whyItMatters": "冬休み中に教材を利用する家庭や学校が、代わりの学習手段を確認できる。",
+      "impact": "受講者は講座別のヘルプデスクから利用できる教材と復旧情報を確認できる。",
+      "caution": "漏えいの有無や全面再開日は、確認した会社発表では明らかにされていない。",
+      "references": [
+        {
+          "name": "ベネッセ",
+          "url": "https://company.benesse.co.jp/notice/post.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-27T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "会社の停止告知と講座別FAQの公開本文で、停止範囲と代替教材の案内を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "進研ゼミヘルプデスク",
+          "url": "https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help",
+          "publishedAt": "2026-12-26T04:39:00Z",
+          "accessedAt": "2026-12-27T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "会社の停止告知と講座別FAQの公開本文で、停止範囲と代替教材の案内を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "year-end-online-services-pauses-dec27",
+      "theme": "日本経済",
+      "title": "年末年始の予防停止、企業の専用サイトや自治体サービスにも",
+      "summary": "共同通信は12月27日、年末年始の不正アクセス被害に備え、企業や自治体がオンラインサービスを一時停止すると報じた。ソフトバンクは一部法人向けサービスについて、29日から1月3日を目安とする停止を事前に告知している。",
+      "whyItMatters": "連休中は管理体制が通常時と異なる。契約や料金の確認に使う窓口が一時的に利用できなくなる。",
+      "impact": "利用者は年内に必要な手続きを済ませ、契約先の告知で個別の停止時間を確認できる。",
+      "caution": "公表されたのは予防措置。停止の対象・期間はサービスごとに異なる。",
+      "references": [
+        {
+          "name": "ソフトバンク",
+          "url": "https://www.softbank.jp/business/news/2026/1223-02",
+          "publishedAt": null,
+          "accessedAt": "2026-12-27T22:59:29.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道と企業の告知で対象と予定期間を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://kumanichi.com/articles/2073481",
+          "publishedAt": "2026-12-27T06:59:00Z",
+          "accessedAt": "2026-12-27T22:59:29.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開報道と企業の告知で対象と予定期間を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "hokuriku-obama-transport-dec27",
+      "theme": "日本経済",
+      "title": "北陸道とJR小浜線、27日に帰省の足へ影響",
+      "summary": "12月27日、北陸道は車の接触事故で金津－加賀間の上下線が通行止めとなった。JR小浜線は雪の重みで竹が線路に倒れ、敦賀－東舞鶴間で運転を見合わせた。",
+      "whyItMatters": "前日までの大雪への警戒に続き、福井県周辺で実際に道路と鉄道の両方に影響が出た。",
+      "impact": "帰省や配送で同地域を通る場合は、道路管理者と鉄道会社の最新情報を出発前に確認したい。",
+      "caution": "27日の日中に確認された状況。道路事故の原因は調査中だった。",
+      "references": [
+        {
+          "name": "福井テレビ／FNN",
+          "url": "https://www.fnn.jp/articles/-/1179660",
+          "publishedAt": "2026-12-27T02:00:00Z",
+          "accessedAt": "2026-12-27T22:59:28.000Z",
+          "usage": "facts-only",
+          "reviewNote": "福井テレビと北陸放送の公開本文で道路区間、運転見合わせ区間を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "北陸放送／ライブドアニュース",
+          "url": "https://news.livedoor.com/article/detail/33165844/",
+          "publishedAt": "2026-12-27T04:02:00Z",
+          "accessedAt": "2026-12-27T22:59:28.000Z",
+          "usage": "facts-only",
+          "reviewNote": "福井テレビと北陸放送の公開本文で道路区間、運転見合わせ区間を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "smfg-yes-bank-additional-stake-dec27",
+      "theme": "株式投資",
+      "title": "三井住友FGの追加出資を複数社報道、イエス銀は30日に取締役会",
+      "summary": "12月27日、ロイターや共同通信などは三井住友FGがインドのイエス銀行の株式を追加取得し、過半を保有する案を検討していると報じた。イエス銀行は30日に資金調達案を取締役会で議論すると公表した。",
+      "whyItMatters": "追加取得が実現すれば、インドの拠点や顧客基盤を活用した事業拡大につながる可能性がある。",
+      "impact": "取締役会後は、調達方法、三井住友側の取得比率、当局手続きの有無が確認点になる。",
+      "caution": "報道間で最終出資比率に差がある。買収合意や取得完了は確認していない。",
+      "references": [
+        {
+          "name": "ロイター／ニューズウィーク日本版",
+          "url": "https://www.newsweekjapan.jp/articles/-/344552",
+          "publishedAt": "2026-12-27T14:42:00Z",
+          "accessedAt": "2026-12-27T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で複数社の取材結果と取締役会の議題を照合し、各社で異なる取得見通しは確定値として扱っていない。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "ブルームバーグ／TBS CROSS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3187409?display=1",
+          "publishedAt": "2026-12-27T14:34:00Z",
+          "accessedAt": "2026-12-27T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で複数社の取材結果と取締役会の議題を照合し、各社で異なる取得見通しは確定値として扱っていない。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "us-chip-bill-without-signature-dec27",
+      "theme": "国際情勢",
+      "title": "米半導体輸出規制法案、トランプ氏が署名方針を撤回",
+      "summary": "トランプ米大統領は12月27日、先端半導体の輸出規制を見直す議会可決済みの法案に署名せず、拒否権も行使しない方針を示した。24日には署名する意向を示していた。",
+      "whyItMatters": "議会は先端技術の流出を防ぐため規制強化で一致した。大統領は、中国との関係に悪影響があると主張している。",
+      "impact": "米国製半導体を扱う企業には、対象となる製品と輸出手続きがどのように変わるかが確認点となる。",
+      "caution": "27日時点の表明。成立日と個々の規制の適用開始は正式な公表で確認が必要。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+          "publishedAt": "2026-12-27T21:54:10Z",
+          "accessedAt": "2026-12-27T22:57:46.000Z",
+          "usage": "facts-only",
+          "reviewNote": "AP・ロイターの検索で取得できた公開配信文で発言と議会可決を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+          "publishedAt": "2026-12-27T21:39:55Z",
+          "accessedAt": "2026-12-27T22:57:56.000Z",
+          "usage": "facts-only",
+          "reviewNote": "AP・ロイターの検索で取得できた公開配信文で発言と議会可決を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "china-us-trade-probes-completed-dec27",
+      "theme": "国際情勢",
+      "title": "中国商務部、米国の通商措置に関する調査2件を終了",
+      "summary": "中国商務部は12月27日、米国の措置が供給網と環境関連製品の貿易に与える影響を調べた2件の調査を終えたと発表した。結論は後日公表するという。調査は3月に始まり、9月に期限を延長していた。",
+      "whyItMatters": "米中は貿易摩擦を抑える暫定合意を延長したが、今回の調査を受けた中国の具体的な対応は残っている。",
+      "impact": "米中双方で取引する企業にとっては、調査結果の公表と、対象品目や措置が示されるかが次の確認点になる。",
+      "caution": "調査終了の発表。追加関税や貿易制限の決定は確認していない。",
+      "references": [
+        {
+          "name": "中国商務部",
+          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_fbaaf51cf0b84caa83dee6e48b2c063b.html",
+          "publishedAt": "2026-12-27T08:59:00Z",
+          "accessedAt": "2026-12-27T22:59:29.000Z",
+          "usage": "facts-only",
+          "reviewNote": "中国商務部の公開発表とロイターの検索で取得した公開配信文で調査の段階を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+          "publishedAt": "2026-12-27T10:15:30Z",
+          "accessedAt": "2026-12-27T22:59:29.000Z",
+          "usage": "facts-only",
+          "reviewNote": "中国商務部の公開発表とロイターの検索で取得した公開配信文で調査の段階を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "senior-medical-copay-deferral-dec24",
+      "theme": "日本政治",
+      "title": "高齢者医療の3割負担拡大、対象と時期は越年協議へ",
+      "summary": "自民党と日本維新の会は12月24日、70歳以上で医療費の窓口負担が3割になる対象をどこまで広げ、いつ始めるかについて、年内の結論を見送ることで合意した。現役世代の保険料を軽くする狙いで進めてきた協議を継続する。",
+      "whyItMatters": "医療費の負担が増える高齢者の範囲と、現役世代の保険料への効果が争点。年内に実施条件を示す当初の方針から進め方が変わった。",
+      "impact": "現在の自己負担割合は年齢・所得で異なる。対象となる所得基準と施行時期が具体化するまでは、世帯ごとの負担増は判断できない。",
+      "caution": "与党の実務者協議での合意。制度変更には法案の具体化と国会審議が必要。",
+      "references": [
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://www.kumanichi.com/articles/2072408",
+          "publishedAt": "2026-12-24T00:55:00Z",
+          "accessedAt": "2026-12-27T23:00:56.000Z",
+          "usage": "facts-only",
+          "reviewNote": "共同通信とFNN系報道の公開本文で、対象と時期の結論を持ち越したことを照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "FNNプライムオンライン／ライブドアニュース",
+          "url": "https://news.livedoor.com/article/detail/33157410/",
+          "publishedAt": "2026-12-24T03:58:00Z",
+          "accessedAt": "2026-12-27T23:00:56.000Z",
+          "usage": "facts-only",
+          "reviewNote": "共同通信とFNN系報道の公開本文で、対象と時期の結論を持ち越したことを照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "openai-sound-chatgpt-work-codex-dec23",
+      "theme": "AI",
+      "title": "ChatGPTのWorkとCodexに音声素材の生成機能",
+      "summary": "OpenAIは12月23日、ChatGPTのWorkとCodexのプロジェクトで、指示文から効果音、環境音、ナレーションなどを生成して組み合わせられる機能を発表した。Webとデスクトップの有料プランへ順次提供する。",
+      "whyItMatters": "動画や試作品の素材を作る工程が、制作中のプロジェクト内で完結しやすくなる。",
+      "impact": "プレゼンや動画の仮素材を作る際は、自分の環境で機能が有効かを確認できる。",
+      "caution": "段階提供。ChatGPTでは高い推論設定が必要で、発表時点でAPI提供はない。",
+      "references": [
+        {
+          "name": "OpenAI リリースノート",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": null,
+          "accessedAt": "2026-12-27T22:59:16.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公式リリースノートの公開本文で、提供先・利用条件・APIの扱いを確認。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-copilot-claude-56-dec22",
+      "theme": "AI",
+      "title": "Microsoft 365のCopilotにClaude 5.6系が順次追加",
+      "summary": "Microsoftは12月22日、AnthropicのClaude Opus 5.6とClaude Sonnet 5.6を法人向けCopilotの対象利用者に順次提供すると発表した。Copilot ChatやStudio、Word、Excel、PowerPointなどが対象に含まれる。",
+      "whyItMatters": "既報のモデル発表に加え、Microsoft製品の作業画面で両モデルを選べる導入経路が示された。",
+      "impact": "組織は使える機能やデータ保持の条件を確認したうえで、管理者が利用可否を設定できる。",
+      "caution": "地域や契約組織で利用可否が異なる。Opusは組織によってデータ保持への明示的な同意が必要。",
+      "references": [
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+          "publishedAt": null,
+          "accessedAt": "2026-12-27T22:59:29.000Z",
+          "usage": "facts-only",
+          "reviewNote": "Microsoft公式公開本文で対象アプリ、段階提供と管理者設定を確認。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "kuramoto-last-drama-cast-dec27",
+      "theme": "芸能ニュース",
+      "title": "倉本聰の最後の脚本をドラマ化、本木雅弘と吉岡秀隆が出演",
+      "summary": "12月27日、テレビ朝日が倉本聰の最後の脚本を映像化したドラマ『神様からの遺言』を2027年春に2夜連続で放送すると発表した。本木雅弘が主演し、吉岡秀隆が共演する。",
+      "whyItMatters": "長くテレビドラマを手がけた倉本が最後に書いた作品の放送形態と主要キャストが明らかになった。",
+      "impact": "視聴を考えている人は、局からの正式な放送日・配信案内を確認できる。",
+      "caution": "具体的な放送日時は確認した発表では未公表。",
+      "references": [
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/entertainment/news/202612260000775.html",
+          "publishedAt": "2026-12-26T20:00:00Z",
+          "accessedAt": "2026-12-27T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "日刊スポーツとReal Soundの公開記事で発表日、放送時期、出演者を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "Real Sound",
+          "url": "https://realsound.jp/movie/2026/12/post-2629461.html",
+          "publishedAt": "2026-12-26T20:00:00Z",
+          "accessedAt": "2026-12-27T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "日刊スポーツとReal Soundの公開記事で発表日、放送時期、出演者を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "real-world-stage-cancellation-dec27",
+      "theme": "芸能ニュース",
+      "title": "舞台『リアルワールド』は全公演中止、1月8日から払い戻し",
+      "summary": "東京芸術劇場は12月27日、2027年1月12日に東京で開幕する予定だった舞台『リアルワールド』の全公演を中止すると発表した。制作や演出面の調整に時間を要したことを理由に挙げた。",
+      "whyItMatters": "桐野夏生の小説をジョン・マルコヴィッチが脚色・演出する企画で、東京以外の公演も中止の対象になった。",
+      "impact": "購入済みチケットは1月8日から払い戻しが始まる。購入先や会場ごとの案内が確認先となる。",
+      "caution": "払い戻し方法は購入窓口によって異なる。",
+      "references": [
+        {
+          "name": "東京芸術劇場",
+          "url": "https://www.geigeki.jp/news/20261227/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-27T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "劇場の公開告知と公演特設サイトで中止範囲、払い戻し開始日、制作陣を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "舞台公式サイト",
+          "url": "https://www.realworld-stage.jp/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-27T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "劇場の公開告知と公演特設サイトで中止範囲、払い戻し開始日、制作陣を照合。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    },
+    {
+      "id": "kokuho-tv-edit-director-dec27",
+      "theme": "芸能ニュース",
+      "title": "映画『国宝』のテレビ版、李相日監督が再編集の狙いを説明",
+      "summary": "12月27日に公開された取材で、李相日監督は映画『国宝』のテレビ放送に追加する場面について、前編の終わりに余韻を持たせる狙いなどを説明した。日本テレビは12月4日に拡大版での放送を発表済みで、1月2日と3日の夜に前後編を放送する。",
+      "whyItMatters": "劇場で上映された版とテレビで放送される版の違いについて、監督自身の説明が加わった。",
+      "impact": "初めて観る人も劇場で観た人も、前後編の放送時間を局の番組案内で確認できる。",
+      "caution": "放送予定は日本テレビの発表に基づく。",
+      "references": [
+        {
+          "name": "シネマトゥデイ",
+          "url": "https://www.cinematoday.jp/news/N0158754",
+          "publishedAt": "2026-12-26T21:00:00Z",
+          "accessedAt": "2026-12-27T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "監督取材の公開本文と日本テレビの公式番組案内を照合し、放送告知日と監督の説明日を区別。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        },
+        {
+          "name": "日本テレビ",
+          "url": "https://kinro.ntv.co.jp/article/detail/2026120402",
+          "publishedAt": null,
+          "accessedAt": "2026-12-27T22:59:02.000Z",
+          "usage": "facts-only",
+          "reviewNote": "監督取材の公開本文と日本テレビの公式番組案内を照合し、放送告知日と監督の説明日を区別。 事実を独自の表現で記述し、見出し・本文・画像の転載は行っていない。"
+        }
+      ]
+    }
+  ]
+}
