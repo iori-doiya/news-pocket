@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "id": "2026-12-29-morning",
+  "issueDate": "2026-12-29",
+  "cutoffAt": "2026-12-28T23:06:36.000Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "us-cuba-strikes-un-dec28",
+      "theme": "国際情勢",
+      "title": "米国がキューバを攻撃、国連事務総長が緊張緩和を要求",
+      "summary": "12月28日、米国がキューバを攻撃した。米政権は安全保障上の脅威への対応だと主張し、キューバ側は米国への攻撃計画を否定して国連の緊急会合を要請した。グテーレス国連事務総長は攻撃を非難した。",
+      "whyItMatters": "武力行使の正当性を巡って両国の主張が対立し、国連が外交による解決を呼びかけている。 米議会の民主党幹部は事前協議が不十分だったと主張し、新議会で追加の軍事行動を抑える方針を示した。",
+      "impact": "現地の安全や渡航への影響に加え、安全保障理事会で各国がどのような対応を取るかが焦点となる。",
+      "caution": "脅威の内容は米政権の主張。国連事務総長の見解と安保理の決定は区別する。",
+      "references": [
+        {
+          "name": "国連",
+          "url": "https://www.un.org/sg/fr/node/401528",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        },
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/",
+          "publishedAt": "2026-12-28T16:53:33Z",
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/da87cb60597ba79caf5ae149faf7d02a",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:06:36.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-new-blackouts-dec28",
+      "theme": "国際情勢",
+      "title": "ウクライナで新たな停電、年末停戦を前に被害続く",
+      "summary": "AP通信は12月28日、ロシアの攻撃でウクライナで4人が死亡し、新たな停電が生じたと報じた。年末に予定される停戦を前に、住民生活への影響が続いている。",
+      "whyItMatters": "攻撃停止の取り決めが実際に守られるかは、電力の復旧や住民の安全にも関わる。",
+      "impact": "今後は停戦が始まったかどうかと、停電地域で復旧が進むかが確認点になる。",
+      "caution": "死者数は報道時点。予定される停戦の履行は別途確認が必要。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-education-minister-replacement-dec28",
+      "theme": "日本政治",
+      "title": "関文科相が辞任、髙階恵美子氏が後任に就任",
+      "summary": "高市首相は12月28日、関文部科学相の辞任について会見した。その後、髙階恵美子・元厚生労働副大臣に文部科学相の辞令を交付した。",
+      "whyItMatters": "教育や研究政策を担う省の責任者が、次の通常国会を前に交代した。",
+      "impact": "学校や研究機関に関わる政策では、新大臣が予算案や制度見直しをどう説明するかが確認点になる。",
+      "caution": "大臣の交代であり、個別政策の変更は確認した会見では示されていない。",
+      "references": [
+        {
+          "name": "首相官邸 新着情報",
+          "url": "https://www.kantei.go.jp/jp/news/202612/index.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:08.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        },
+        {
+          "name": "首相官邸 首相会見",
+          "url": "https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:22.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "miyazaki-election-higashikokubaru-dec27",
+      "theme": "日本政治",
+      "title": "宮崎県知事選で東国原英夫氏、現職を破り再登板へ",
+      "summary": "12月27日投開票の宮崎県知事選で、元知事の東国原英夫氏が、5選を目指した現職を破って当選した。知事への復帰は16年ぶりとなる。",
+      "whyItMatters": "県政の責任者が交代し、新知事の政策が次年度の予算編成などで問われる。",
+      "impact": "県民や県内事業者にとっては、選挙で掲げた施策が就任後の事業や予算案にどう反映されるかが焦点になる。",
+      "caution": "当選は開票結果。個別公約の実施は今後の予算や手続きによる。",
+      "references": [
+        {
+          "name": "宮崎県選挙管理委員会",
+          "url": "https://www.pref.miyazaki.lg.jp/documents/113304/113304_20261228003234-1.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:22.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        },
+        {
+          "name": "宮崎放送",
+          "url": "https://newsdig.tbs.co.jp/articles/mrt/3187687?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:22.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "sagamihara-case-execution-dec28",
+      "theme": "日本政治",
+      "title": "相模原の障害者施設事件、確定した死刑を執行",
+      "summary": "法務省は12月28日、相模原市の障害者施設で2016年に19人が死亡した事件で死刑が確定した植松聖死刑囚の刑を執行した。相模原市も執行を受けて市長コメントを公表した。",
+      "whyItMatters": "事件から約10年がたち、司法手続きに大きな節目が訪れた。施設利用者の安全と障害者への差別の問題は引き続き残る。",
+      "impact": "制度面では障害者施設の安全対策や、事件を受けた自治体の取り組みが引き続き確認点となる。",
+      "caution": "刑の執行は確定判決に基づく。新しい刑事判決の言い渡しではない。",
+      "references": [
+        {
+          "name": "相模原市",
+          "url": "https://www.city.sagamihara.kanagawa.jp/_res/projects/default_project/_page_/001/036/711/1228/02.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3187919?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "boj-december-opinions-dec28",
+      "theme": "日本経済",
+      "title": "日銀の12月会合、利上げの進め方を巡る意見を公表",
+      "summary": "日銀は12月28日、17〜18日の金融政策決定会合で出た主な意見を公表した。追加利上げに前向きな意見がある一方、ペースは経済や物価の状況に応じて判断すべきとの意見が示された。",
+      "whyItMatters": "利上げの有無だけでなく、どんな経済状況を確認しながら政策を進めるかが分かる。",
+      "impact": "住宅ローンの変動金利や預金金利への波及を見る際は、日銀の決定と金融機関の改定時期をそれぞれ確認したい。",
+      "caution": "公表したのは前回会合での意見。次回の利上げを決めた発表ではない。",
+      "references": [
+        {
+          "name": "日本銀行",
+          "url": "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        },
+        {
+          "name": "TBS CROSS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3189049?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-industrial-output-nov-dec28",
+      "theme": "日本経済",
+      "title": "11月の鉱工業生産、前月比0.2％上昇",
+      "summary": "経済産業省が12月28日に公表した速報では、11月の鉱工業生産は季節調整済みで前月比0.2％上昇した。前月を上回ったのは2カ月ぶりで、半導体製造装置などが増えた。",
+      "whyItMatters": "製造業全体の動きを見る指標だが、半導体関連など個別の品目による寄与も大きい。",
+      "impact": "製造業の景況を判断する際は、次月以降も増産が続くか、他の業種にも広がるかが確認点になる。",
+      "caution": "速報値は後日改定されることがある。",
+      "references": [
+        {
+          "name": "政府統計 e-Stat",
+          "url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&stat_infid=000040558934&toukei_kind=6",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        },
+        {
+          "name": "大和総研",
+          "url": "https://www.dir.co.jp/report/research/economics/japan/20261228_026292.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "fujifilm-bi-offline-activation-restored-dec28",
+      "theme": "日本経済",
+      "title": "富士フイルムBI、ソフトのオフライン認証を復旧",
+      "summary": "富士フイルムビジネスイノベーションは12月28日13時、ファイルを使うソフトのライセンス認証・解除機能が復旧したと案内した。同社は18日の不正アクセス公表後、停止・制限したサービスを順次再開している。",
+      "whyItMatters": "年末に業務用ソフトを設定し直す企業では、復旧した機能と再利用時の手順を確認する必要がある。",
+      "impact": "同社はBIダイレクト登録者に、ライセンス操作の前にパスワード変更の案内を確認するよう求めている。",
+      "caution": "一部機能の復旧。全サービスの再開や情報流出の確定を示すものではない。",
+      "references": [
+        {
+          "name": "富士フイルムBI 障害情報",
+          "url": "https://www.fujifilm.com/fb/ja/support/software/swactivation",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:54.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        },
+        {
+          "name": "富士フイルムBI 復旧案内",
+          "url": "https://www.fujifilm.com/fb/ja/news/14942",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:54.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-close-dec28",
+      "theme": "株式投資",
+      "title": "日経平均は5万9947円、東証プライムでは値上がり銘柄が優勢",
+      "summary": "12月28日の東京市場で、日経平均は前営業日比297円77銭安の5万9947円27銭で引けた。一方、東証プライムでは値上がり931銘柄、値下がり552銘柄だった。",
+      "whyItMatters": "指数は構成銘柄とその重みに左右されるため、相場全体の値上がり銘柄数と方向が異なることがある。",
+      "impact": "指数に連動する商品と個別株を比較する際は、対象指数や構成の違いに注目すると値動きを理解しやすい。",
+      "caution": "数値は28日の取引終了時点。",
+      "references": [
+        {
+          "name": "ロイター／ニューズウィーク日本版",
+          "url": "https://www.newsweekjapan.jp/articles/-/344605",
+          "publishedAt": "2026-12-28T07:07:00Z",
+          "accessedAt": "2026-12-28T23:04:07.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nomura-laser-digital-sale-dec28",
+      "theme": "株式投資",
+      "title": "野村HD、デジタル資産子会社の譲渡で英マレックスと合意",
+      "summary": "野村ホールディングスは12月28日、機関投資家向けデジタル資産事業を手がけるレーザー・デジタルの全株式を英マレックスに譲渡することで合意したと発表した。関係当局の承認などを経て、2027年上半期の完了を見込む。",
+      "whyItMatters": "野村グループの同事業の持ち方が変わる。会社は取引後も既存の協力関係を維持する方針を示した。",
+      "impact": "今後の確認点は承認と譲渡の完了、協業の具体策、決算で示される影響。",
+      "caution": "譲渡額は非公表。完了時期は会社の見通し。",
+      "references": [
+        {
+          "name": "ロイター／Yahoo!ファイナンス",
+          "url": "https://finance.yahoo.co.jp/news/detail/bd1184442e2705cf9d044942a073f5351df77188",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:22.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "ant-ling-33-flash-dec26",
+      "theme": "AI",
+      "title": "Ant GroupがLing-3.3-flashのモデル重みを公開",
+      "summary": "Ant Groupは12月26日、Ling-3.3-flashをMITライセンスで公開したと発表した。公開モデルは文章、画像、動画を扱い、開発者が自身の環境で利用できる。",
+      "whyItMatters": "公開された重みを使い、自社で動かす選択肢と、提供元のAPIを使う選択肢を比較できる。",
+      "impact": "用途に応じて、APIの対応入力や料金と、自前で動かす際の計算資源を見比べられる。",
+      "caution": "ホスト版APIと公開モデルでは対応入力が異なる。公表ベンチマークは利用環境での性能を保証しない。",
+      "references": [
+        {
+          "name": "Ant Group発表／Business Wire",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ant-group-open-sources-ling-070000399.html",
+          "publishedAt": "2026-12-26T07:00:00Z",
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        },
+        {
+          "name": "AI Bench Index",
+          "url": "https://aibenchindex.com/releases",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "openrouter-3d-api-alpha-dec24",
+      "theme": "AI",
+      "title": "OpenRouter、文章や画像から3D素材を作るAPIを試験提供",
+      "summary": "OpenRouterは12月24日、文章や参照画像から3D素材を生成するAPIのアルファ版を案内した。依頼は非同期で処理され、生成物はGLB形式で取得できる。",
+      "whyItMatters": "開発者はWebやアプリの試作品に使う3D素材の生成を、制作工程に組み込める。",
+      "impact": "利用前に、契約で利用できる処理地域や、モデルごとの対応入力と最新料金を確認できる。",
+      "caution": "試験提供のため、料金、対応モデルや仕様は変更され得る。",
+      "references": [
+        {
+          "name": "OpenRouter 公式ドキュメント",
+          "url": "https://www.openrouter.ai/docs/guides/overview/multimodal/3d-generation",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:05:03.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        },
+        {
+          "name": "AREX",
+          "url": "https://www.arex-research.com/articles/19234d66-cfdd-43a8-8124-157efe88122c",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkan-film-awards-dec27",
+      "theme": "芸能ニュース",
+      "title": "日刊スポーツ映画大賞、西川美和監督作が作品賞",
+      "summary": "12月27日に発表された日刊スポーツ映画大賞では、西川美和監督の『わたしの知らない子どもたち』が作品賞を受賞した。主演男優賞は横浜流星、石原裕次郎賞は『ゴジラ－0.0』だった。",
+      "whyItMatters": "年間の主要な国内映画賞の結果が出そろい、作品と俳優それぞれの評価が明らかになった。",
+      "impact": "年末年始に日本映画を選ぶ際は、作品賞や演技賞の結果を参考にできる。",
+      "caution": "日刊スポーツ主催の賞。",
+      "references": [
+        {
+          "name": "日刊スポーツ映画大賞",
+          "url": "https://www.nikkansports.com/entertainment/award/ns-cinema/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:21.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        },
+        {
+          "name": "映画.com",
+          "url": "https://eiga.com/news/20261228/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:07.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "aonojou-release-date-dec28",
+      "theme": "芸能ニュース",
+      "title": "奈緒主演『あをの情』、4月23日公開へ",
+      "summary": "12月28日、奈緒主演の映画『あをの情』が2027年4月23日に公開されることが報じられた。疎遠になった二人の女性を描く作品で、公開日の発表と合わせて特報映像も解禁された。",
+      "whyItMatters": "主演作の公開時期が具体化し、作品の題材を伝える映像も公開された。",
+      "impact": "鑑賞を予定する人は、上映館や前売りの案内が出る時期を確認できる。",
+      "caution": "公開日は発表時点の予定。",
+      "references": [
+        {
+          "name": "映画.com",
+          "url": "https://eiga.com/news/20261228/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-28T23:04:07.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開情報の取得範囲で発表内容、数字または手続きの段階を確認し、複数の出典を付した記事は共通する事実を照合。見出しや本文の表現・画像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
