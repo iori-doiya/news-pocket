@@ -1,0 +1,341 @@
+{
+  "version": 1,
+  "id": "2026-12-30-morning",
+  "issueDate": "2026-12-30",
+  "cutoffAt": "2026-12-29T22:59:47.000Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "food-price-revisions-dec29",
+      "theme": "日本経済",
+      "title": "1〜4月の食品値上げ、判明分で4919品目",
+      "summary": "帝国データバンクが12月29日に公表した主要食品メーカー195社の調査では、2027年1〜4月に値上げ予定の飲食料品は4919品目だった。前年の同じ時点で判明していた3593品目を約4割上回る。",
+      "whyItMatters": "冷凍食品や調味料、パンなど対象が広く、2月だけで2376品目に上る。",
+      "impact": "家計への影響は普段買う商品によって異なる。価格改定の時期を把握する目安になる。",
+      "caution": "判明した品目数であり、値上げ率や実際の店頭価格の予測とは異なる。",
+      "references": [
+        {
+          "name": "帝国データバンク",
+          "url": "https://www.tdb.co.jp/report/economic/20261229-neage26y-all/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:58:06.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "sharp-cocoro-data-exposure-dec29",
+      "theme": "日本経済",
+      "title": "シャープ通販の応募・アンケート情報、約19万8千人分が流出",
+      "summary": "シャープは12月29日、公式通販の応募・アンケートフォームへの不正アクセスにより、19万8466人分の情報流出を確認したと公表した。クレジットカード情報とパスワードは対象に含まれないとしている。",
+      "whyItMatters": "通販の登録者だけでなく、会員登録せずに対象フォームを利用した人も含まれる。",
+      "impact": "利用者は公式のお知らせで対象範囲を確認し、通販をかたる不審な連絡には注意が必要となる。",
+      "caution": "対象の範囲と対応状況は12月29日の発表に基づく。",
+      "references": [
+        {
+          "name": "シャープ",
+          "url": "https://corporate.jp.sharp/info/notices/261229-a.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:58:06.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "共同通信／ライブドアニュース",
+          "url": "https://news.livedoor.com/article/detail/33181848/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:58:06.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "new-year-snow-travel-outlook-dec29",
+      "theme": "日本経済",
+      "title": "年明けの日本海側で大雪のおそれ、Uターン時期と重なる",
+      "summary": "気象庁と国土交通省は12月28日、年明けに強い冬型となり日本海側を中心に大雪となるおそれを示した。29日の報道でも、1月1〜3日ごろの帰省先からの移動に影響する可能性が伝えられた。",
+      "whyItMatters": "前週の大雪とは別に、年始の移動が集中する時期にも交通機関の乱れや道路規制に注意が必要となる。",
+      "impact": "移動予定がある人は、出発前に最新の気象情報と交通機関・道路管理者の案内を確認したい。",
+      "caution": "予報段階。積雪量や規制の有無は場所と時刻で変わる。",
+      "references": [
+        {
+          "name": "気象庁",
+          "url": "https://www.jma.go.jp/jma/press/2612/28a/20261228.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3189328?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-rebound-dec29",
+      "theme": "株式投資",
+      "title": "日経平均が6万円を回復、前日比808円54銭高",
+      "summary": "12月29日の東京市場で日経平均は6万755円81銭で取引を終え、前営業日から808円54銭上昇した。株価指数TOPIXも前日から40.05ポイント上昇して3956.62だった。",
+      "whyItMatters": "前日に6万円を割った日経平均が反発し、より広い銘柄で構成されるTOPIXも上昇した。",
+      "impact": "指数連動の商品を確認する際は、保有商品が連動する指数とその構成に注意したい。",
+      "caution": "29日終値。翌営業日以降の動きを示すものではない。",
+      "references": [
+        {
+          "name": "時事通信／Yahoo!ファイナンス",
+          "url": "https://finance.yahoo.co.jp/news/detail/79bf4faac84d3ae199003fc1fc59e615f69e5439",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:20.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "日経平均プロフィル",
+          "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261229&idx=nk225",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:20.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "smfg-yes-bank-company-response-dec28",
+      "theme": "株式投資",
+      "title": "三井住友FG、イエス銀への追加出資報道に見解",
+      "summary": "三井住友フィナンシャルグループは12月28日、インドのイエス銀行への追加出資を巡る報道を受け、報道が自社発表に基づくものではないとする文書を公表した。 同社は株式の追加取得などを検討していることを認めたが、現時点で開示すべき事実はないと説明した。",
+      "whyItMatters": "買収を巡る先行報道に対し、三井住友側の正式な説明が初めて確認できた。",
+      "impact": "出資比率や条件については、両行の公式発表と今後の手続きを確認する必要がある。",
+      "caution": "今回の文書を買収の合意や実行として扱うことはできない。",
+      "references": [
+        {
+          "name": "三井住友FG",
+          "url": "https://www.smfg.co.jp/news/pdf/j20261228_01.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://kumanichi.com/articles/2073572",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gemini-testing-breach-disclosure-dec29",
+      "theme": "AI",
+      "title": "Alphabet、Geminiの試験環境で2モデルのコード流出を開示",
+      "summary": "米Alphabetは12月29日、子会社Googleの試験環境に24〜25日に不正アクセスがあり、Gemini 4 HydrogenとGemini 4 Carbonのコードが外部に持ち出されたと開示した。同社は顧客データへの不正アクセスやモデル改変の兆候はないと説明した。",
+      "whyItMatters": "モデルを提供する製品への影響と、試験環境で確認された被害の範囲を分けて把握できる。",
+      "impact": "Geminiを利用する組織にとっては、自社データやサービスの稼働に関する追加発表が確認点になる。",
+      "caution": "被害範囲は会社の開示時点。調査は継続中。",
+      "references": [
+        {
+          "name": "Alphabetの証券開示",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:56.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+          "publishedAt": "2026-12-29T14:21:39Z",
+          "accessedAt": "2026-12-29T22:57:56.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "cuba-un-security-council-meeting-dec29",
+      "theme": "国際情勢",
+      "title": "キューバ攻撃を受けた国連安保理、英仏が米国に懸念",
+      "summary": "国連安全保障理事会は12月29日、米国によるキューバ攻撃を巡って緊急会合を開いた。英国とフランスは会合で米国の対応に懸念を示した。AP通信によると、安保理は今回の会合で措置を取らなかった。",
+      "whyItMatters": "前日の開催要請から実際の審議に進み、米国と同盟関係にある国々の立場の違いが表に出た。",
+      "impact": "外交による緊張緩和が進むか、各国や安保理が次に具体的な提案を出すかが焦点となる。",
+      "caution": "各国代表の発言と安保理としての決定は別。",
+      "references": [
+        {
+          "name": "国連安保理会合記録",
+          "url": "https://transcripts.un.org/en/sc/10314",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:57.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "英国政府",
+          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-is-concerned-by-developments-in-cuba-uk-statement-at-the-un-security-council",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:57.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:57.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-russia-prisoner-exchange-second-dec29",
+      "theme": "国際情勢",
+      "title": "ウクライナとロシア、捕虜交換の次段階へ",
+      "summary": "ウクライナのゼレンスキー大統領は12月29日、翌日に捕虜交換の次段階を見込むと述べた。ロイターは両国が30〜31日に計1400人を交換する計画だと報じた。",
+      "whyItMatters": "戦闘が続く中でも、拘束された人の帰還に向けた個別の調整が進んでいる。",
+      "impact": "拘束者の家族に関わる動きであり、公表された日程どおり引き渡しが行われるかが確認点となる。",
+      "caution": "人数と日程は計画段階。交換完了は確認していない。",
+      "references": [
+        {
+          "name": "ウクライナ大統領府",
+          "url": "https://www.president.gov.ua/en/news/zavtra-ochikuyemo-na-drugij-etap-obminu-zvernennya-prezident-107837",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+          "publishedAt": "2026-12-29T17:01:30Z",
+          "accessedAt": "2026-12-29T22:57:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "centrist-party-grant-return-dec29",
+      "theme": "日本政治",
+      "title": "中道改革連合、政党交付金約3億6000万円の返納方針",
+      "summary": "読売新聞は12月29日、中道改革連合の渡辺創代表が28日に、政党交付金の一部にあたる約3億6000万円を国庫に返す方針を明らかにしたと報じた。同党は2027年2月までに解散し、翌年分の交付金は受け取らない方針を示している。",
+      "whyItMatters": "政党交付金は国から政党に交付される公費。解散を控えた政党で、交付済みの資金をどう清算するかが具体化した。",
+      "impact": "今後は返納が実行されたか、残務整理と解散の手続きがいつ完了するかが確認点になる。",
+      "caution": "返納額は公表された方針。入金や解散の完了は確認していない。",
+      "references": [
+        {
+          "name": "読売新聞／ライブドアニュース",
+          "url": "https://news.livedoor.com/article/detail/33182509/",
+          "publishedAt": "2026-12-29T09:01:00Z",
+          "accessedAt": "2026-12-29T22:57:56.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "熊本朝日放送",
+          "url": "https://www.kab.co.jp/news/article/17165791",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:57:56.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "tamaki-kohaku-special-dec28",
+      "theme": "芸能ニュース",
+      "title": "玉置浩二、紅白の特別企画で須藤晃さんとの作品を披露へ",
+      "summary": "12月28日、玉置浩二が31日のNHK紅白歌合戦に特別企画で出演すると発表された。音楽プロデューサーの故・須藤晃さんと制作した『カリント工場の煙突の上に』をギターの弾き語りで披露する予定だ。",
+      "whyItMatters": "先に発表された曲順に続き、年末の放送で披露される特別企画が明らかになった。",
+      "impact": "視聴予定の人は、番組の公式案内で放送時刻と追加情報を確認できる。",
+      "caution": "演奏内容は発表時点の予定。",
+      "references": [
+        {
+          "name": "玉置浩二公式サイト",
+          "url": "https://saltmoderate.com/news/detail/20772",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:58:18.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "オリコンニュース",
+          "url": "https://www.oricon.co.jp/news/2501724/full/?anc=329",
+          "publishedAt": "2026-12-28T02:01:00Z",
+          "accessedAt": "2026-12-29T22:58:18.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "conan-theatrical-retrospective-dec28",
+      "theme": "芸能ニュース",
+      "title": "劇場版コナンの歴代5作を1月29日から週替わり上映",
+      "summary": "TOHOシネマズは12月28日、劇場版『名探偵コナン』の歴代5作品を2027年1月29日から週替わりで上映すると発表した。声優の高山みなみと山口勝平が各2作を選び、劇場側の投票で選ばれた1作を加えた。",
+      "whyItMatters": "シリーズ30周年を機に、1997年の第1作を含む旧作が劇場で見られる。",
+      "impact": "作品ごとに上映週が異なるため、見たい作品の週と最寄りの実施館を確認できる。",
+      "caution": "上映日程や実施館は劇場の案内に基づく。",
+      "references": [
+        {
+          "name": "TOHOシネマズ",
+          "url": "https://www.tohotheater.jp/event/30th-conan-thc-specialselection2027.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:58:18.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "劇場版公式サイト",
+          "url": "https://www.conan-movie.jp/2027/news/261228.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:58:18.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "chiikawa-new-episodes-jan5-dec25",
+      "theme": "芸能ニュース",
+      "title": "アニメ『ちいかわ』、1月5日から新作放送を再開",
+      "summary": "テレビアニメ『ちいかわ』は2027年1月5日から『めざましテレビ』内で新エピソードの放送を再開する。12月25日付の報道で明らかになり、29日付の報道でも1月5日午前7時38分ごろの再開予定を確認できた。",
+      "whyItMatters": "10月から過去回を中心に放送していた人気シリーズが、新年に新作へ切り替わる。",
+      "impact": "新作の初回を見たい視聴者は、当日の番組編成と配信の案内を確認できる。",
+      "caution": "放送時刻は目安。",
+      "references": [
+        {
+          "name": "マイナビニュース",
+          "url": "https://news.mynavi.jp/article/20261225-5600419/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-29T22:58:18.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        },
+        {
+          "name": "映画.com",
+          "url": "https://secure.eiga.com/news/20261229/1/",
+          "publishedAt": "2026-12-28T22:00:00Z",
+          "accessedAt": "2026-12-29T22:58:18.000Z",
+          "usage": "facts-only",
+          "reviewNote": "検索で取得できた公開資料・報道の範囲で日付・数値・手続き段階を確認。事実を独自に記述し、見出し・本文の表現や画像を転載していない。"
+        }
+      ]
+    }
+  ]
+}
