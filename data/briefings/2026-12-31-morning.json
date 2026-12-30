@@ -1,0 +1,355 @@
+{
+  "version": 1,
+  "id": "2026-12-31-morning",
+  "issueDate": "2026-12-31",
+  "cutoffAt": "2026-12-30T23:04:51.000Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "qwen-image-35-dec30",
+      "theme": "AI",
+      "title": "Alibaba、生成と編集を一つにしたQwen-Image-3.5を公開",
+      "summary": "Alibabaは12月30日、画像生成と編集に対応するQwen-Image-3.5を発表した。1回のリクエストで最大10枚の参照画像を受け付け、透過背景付きの画像も生成できる。",
+      "whyItMatters": "商品素材や広告の試作で、複数の参照画像を使った調整や背景除去にかかる作業を減らせる可能性がある。",
+      "impact": "開発者はAlibaba CloudのModel Studioで対応する入力形式、提供地域、料金を確認できる。",
+      "caution": "編集精度や一貫性の説明は提供元による。",
+      "references": [
+        {
+          "name": "Qwen",
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:41.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "Alibaba Cloud",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:41.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "aws-bedrock-managed-agents-openai-dec28",
+      "theme": "AI",
+      "title": "AWSがOpenAIモデル向けエージェント基盤のプレビューを解説",
+      "summary": "AWSは12月28日、Amazon Bedrock Managed Agents for OpenAIのプレビューについて技術解説を公開した。Codexの実行基盤を利用し、複数の処理にまたがるAIエージェントの進行やセッションの状態をBedrockで管理する。",
+      "whyItMatters": "AWS上で業務向けエージェントを作るとき、セッション管理を自前で実装する範囲を減らせる。",
+      "impact": "開発者は利用可能なAWSリージョンや権限設定、モデル推論と関連リソースの料金を確認できる。",
+      "caution": "対象リージョンが限られるプレビュー。ChatGPTやCodexアプリの機能追加とは別。",
+      "references": [
+        {
+          "name": "AWS公式ブログ",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:03:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "AWSドキュメント",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:03:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "shogakukan-id-incident-dec29",
+      "theme": "日本経済",
+      "title": "小学館IDで不正アクセス、影響の可能性は推計約228万人",
+      "summary": "小学館は12月29日、小学館IDと関連サービスで不正アクセスがあり、一部の利用者情報が外部へ出たおそれがあると公表した。影響を受けた可能性がある利用者は推計約228万人で、漏えいの有無や範囲を調査している。",
+      "whyItMatters": "電子書籍など複数のサービスに関わる共通IDの問題で、利用者は対象サービスを確認する必要がある。",
+      "impact": "利用者は公式のお知らせで調査の進展を確認し、小学館を名乗る不審な連絡に注意したい。",
+      "caution": "約228万人は影響の可能性がある人数の概算。",
+      "references": [
+        {
+          "name": "小学館",
+          "url": "https://www.shogakukan.co.jp/news/477810",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:41.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "小学館 公表資料",
+          "url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:41.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-bank-mortgage-rates-jan-dec30",
+      "theme": "日本経済",
+      "title": "1月の住宅ローン、3行が10年固定型の優遇金利を引き下げ",
+      "summary": "大手銀行は12月30日、2027年1月の住宅ローン金利を発表した。共同通信によると、三菱UFJ、みずほ、三井住友信託の3行が10年固定型の最優遇金利を引き下げる一方、りそな銀行は変動型を引き上げる。",
+      "whyItMatters": "固定型と変動型で改定の方向が異なり、銀行による違いもある。",
+      "impact": "新規借り入れや借り換えを検討する人は、適用金利と手数料を契約条件ごとに比較できる。",
+      "caution": "最優遇金利には条件があり、既存契約の金利改定とは別。",
+      "references": [
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://www.kumanichi.com/articles/2074373",
+          "publishedAt": "2026-12-30T08:26:00Z",
+          "accessedAt": "2026-12-30T23:02:41.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "idemitsu-inquiry-system-incident-dec30",
+      "theme": "日本経済",
+      "title": "出光興産の問い合わせ管理システムで不正アクセス",
+      "summary": "出光興産は12月30日、グループの問い合わせ管理システムで不正アクセスを確認したと公表した。管理していた情報が外部に出た可能性を調べており、一部の問い合わせデータは削除され、復旧できないという。",
+      "whyItMatters": "問い合わせを送った利用者に加え、安全データシートのダウンロードに関係する利用者も対象範囲を確認する必要がある。",
+      "impact": "利用者は同社が公表する調査結果と、問い合わせや資料取得に関する案内を確認できる。",
+      "caution": "第一報の時点では流出の有無を調査中。二次被害は確認されていないとの説明。",
+      "references": [
+        {
+          "name": "出光興産",
+          "url": "https://www.idemitsu.com/jp/information/2026/261230.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:41.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "smfg-yes-bank-agreement-dec30",
+      "theme": "株式投資",
+      "title": "三井住友銀行、イエス銀行の子会社化に向け契約",
+      "summary": "三井住友銀行は12月30日、インドのイエス銀行との間で、株式の追加取得と現地拠点の合併に関する契約を結んだ。公開買い付けと増資の引き受けなどを通じ、出資比率を24.9％から62％以上に引き上げる計画だ。",
+      "whyItMatters": "これまでの検討段階から契約締結に進み、取得目標と取引方法が正式に示された。",
+      "impact": "今後はイエス銀行の株主と当局の承認、公開買い付けの進捗が確認点になる。",
+      "caution": "2027年中の完了を予定。契約締結時点では子会社化は完了していない。",
+      "references": [
+        {
+          "name": "三井住友FG・三井住友銀行",
+          "url": "https://www.smfg.co.jp/news/pdf/j20261230_01.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:22.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nikkei-year-end-close-dec30",
+      "theme": "株式投資",
+      "title": "日経平均の年末終値は6万1060円、年間で21％超上昇",
+      "summary": "12月30日の大納会で、日経平均は前営業日比304円65銭高の6万1060円46銭で今年の取引を終えた。ロイターによると、2026年を通じた上昇率は21％を超えた。",
+      "whyItMatters": "年内の最終取引を終え、前日からの変化と年間の変化の両方が確定した。",
+      "impact": "国内株を保有する人は、年末の運用成績を比較する際に、自分の商品が連動する指数を確認できる。",
+      "caution": "株価と年間騰落は30日終値時点。",
+      "references": [
+        {
+          "name": "ロイター／ニューズウィーク日本版",
+          "url": "https://www.newsweekjapan.jp/articles/-/344777",
+          "publishedAt": "2026-12-30T07:18:00Z",
+          "accessedAt": "2026-12-30T23:02:12.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-post-rakuten-impairment-dec30",
+      "theme": "株式投資",
+      "title": "日本郵政、楽天グループ株の評価損718億円を計上へ",
+      "summary": "日本郵政は12月30日、保有する楽天グループ株の価格下落を受け、2026年10〜12月期に718億2700万円の有価証券評価損を特別損失として計上すると発表した。通期の連結業績予想は据え置いた。",
+      "whyItMatters": "保有株式の価値下落を会計に反映するため、四半期の損益を見るうえで影響が大きい。",
+      "impact": "決算発表では、評価損を含む最終利益と、本業の損益を分けて確認できる。",
+      "caution": "評価損の計上であり、株式を売却したという発表ではない。",
+      "references": [
+        {
+          "name": "日本郵政 適時開示",
+          "url": "https://tdnet-pdf.kabutan.jp/20261230/140120261230504996.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:03:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://kumanichi.com/articles/2074396",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-russia-pow-swap-first-day-dec30",
+      "theme": "国際情勢",
+      "title": "ウクライナとロシア、捕虜を350人ずつ交換",
+      "summary": "ウクライナとロシアは12月30日、捕虜をそれぞれ350人引き渡した。前日に伝えられた2日間の交換計画の初日分で、ウクライナのゼレンスキー大統領は350人の帰還を確認した。",
+      "whyItMatters": "交渉で合意した帰還が実施に移り、家族にとって具体的な進展となった。",
+      "impact": "次は追加の引き渡しが実行されるか、年末の一時停戦が守られるかが確認点になる。",
+      "caution": "350人ずつは30日の実施分。追加分の予定と区別する。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116",
+          "publishedAt": "2026-12-30T08:40:40Z",
+          "accessedAt": "2026-12-30T23:02:22.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "ロイター／Investing.com",
+          "url": "https://www.investing.com/news/world-news/russian-air-attack-strikes-buildings-in-kyiv-mayor-says-5106894",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:22.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "cuba-us-regional-summit-dec30",
+      "theme": "国際情勢",
+      "title": "米大統領、中南米首脳との会合でキューバ攻撃を擁護",
+      "summary": "ロイターによると、トランプ米大統領は12月30日、中南米の同盟国首脳との会合でキューバ攻撃を擁護した。政権は協議の可能性に言及しているが、キューバのディアスカネル大統領は威圧の下での協議を拒む立場を示している。",
+      "whyItMatters": "国連安保理で英仏が懸念を示した後、米政権は地域の首脳にも自国の立場を説明した。",
+      "impact": "協議に向けた接触が正式な交渉につながるか、周辺国が外交的な仲介に動くかが焦点となる。",
+      "caution": "会合での発言と正式な協議開始は区別する。",
+      "references": [
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "Moneycontrol",
+          "url": "https://www.moneycontrol.com/world/white-house-hails-cuba-strike-as-trump-hosts-regional-leaders-article-14113391.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "noto-shika-shelter-housing-damage-dec30",
+      "theme": "日本政治",
+      "title": "志賀原発30キロ圏で住宅全半壊約1万4千件、屋内退避に課題",
+      "summary": "共同通信は12月30日、2024年の能登半島地震で志賀原発の30キロ圏内にある住宅約1万4千件が全半壊したとの集計を報じた。原子力災害時、原発からおおむね5〜30キロの圏内では、放射線を避けるため建物内にとどまる屋内退避が基本となる。",
+      "whyItMatters": "地震で建物が損傷した場合、原子力災害時に自宅で安全を確保できるという前提が崩れる可能性がある。",
+      "impact": "自治体の防災計画では、自宅にとどまれない場合の退避先や移動手段をどう確保するかが課題になる。",
+      "caution": "件数は共同通信による集計。政府が新たな退避ルールを決めたという発表ではない。",
+      "references": [
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://www.kumanichi.com/articles/2074260",
+          "publishedAt": "2026-12-29T20:01:00Z",
+          "accessedAt": "2026-12-30T23:03:11.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "内閣府 原子力防災",
+          "url": "https://www8.cao.go.jp/genshiryoku_bousai/shiryou/okunaitaihi.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:03:20.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-record-awards-winners-dec30",
+      "theme": "芸能ニュース",
+      "title": "日本レコード大賞はMrs. GREEN APPLE、最優秀新人賞はモナキ",
+      "summary": "12月30日の第68回日本レコード大賞で、Mrs. GREEN APPLEの『Brand New』が大賞を受賞した。オリコンによると、同グループは史上初の4年連続受賞。最優秀新人賞にはモナキが選ばれた。",
+      "whyItMatters": "事前に公表された候補から、大賞と最優秀新人賞が生放送で決まった。",
+      "impact": "視聴者は、今年の受賞作品や新人賞の結果を番組の見逃し配信などで確認できる。",
+      "caution": "大賞と最優秀新人賞は異なる部門。",
+      "references": [
+        {
+          "name": "オリコンニュース／BS11",
+          "url": "https://www.bs11.jp/oricon-news/music/2503447/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:22.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "オリコンニュース",
+          "url": "https://www.oricon.co.jp/news/2503446/full/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:22.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "yoshida-takuro-kohaku-special-dec30",
+      "theme": "芸能ニュース",
+      "title": "吉田拓郎が32年ぶり紅白出演、歌唱場面をラジオでも同時放送",
+      "summary": "12月30日、吉田拓郎が大みそかのNHK紅白歌合戦に特別企画で出演することが発表された。紅白への出演は32年ぶり。『人生を語らず』の歌唱場面はニッポン放送の番組でも同時放送される予定だ。",
+      "whyItMatters": "既報の出演者や企画に加え、放送前日にテレビとラジオをまたぐ出演が明らかになった。",
+      "impact": "当日の視聴・聴取には、NHKとニッポン放送それぞれの番組案内を確認できる。",
+      "caution": "内容は発表時点の予定。",
+      "references": [
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/entertainment/news/202612300001477.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "THE FIRST TIMES",
+          "url": "https://www.thefirsttimes.jp/news/0000949508/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:02:30.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "ryuji-prime-video-release-dec30",
+      "theme": "芸能ニュース",
+      "title": "柳楽優弥主演『RYUJI 竜二』、Prime Videoで有料配信開始",
+      "summary": "映画.comによると、柳楽優弥主演の映画『RYUJI 竜二』が12月30日にPrime Videoでレンタル・購入配信を開始した。劇場公開に続き、自宅で視聴する選択肢が加わった。",
+      "whyItMatters": "年末に映画館へ行けない人も、配信で作品を視聴できるようになった。",
+      "impact": "視聴時は、レンタルと購入で異なる料金や視聴期限を作品ページで確認できる。",
+      "caution": "レンタル・購入配信としての案内。",
+      "references": [
+        {
+          "name": "映画.com",
+          "url": "https://eiga.com/news/20261230/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-30T23:03:20.000Z",
+          "usage": "facts-only",
+          "reviewNote": "取得できた公開資料または報道の範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
