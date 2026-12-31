@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "id": "2027-01-01-morning",
+  "issueDate": "2027-01-01",
+  "cutoffAt": "2026-12-31T23:06:29.000Z",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "freelancer-work-injury-report-jan01",
+      "theme": "日本政治",
+      "title": "個人事業者の業務中の死傷、元日から報告制度が始まる",
+      "summary": "1月1日から、労働者と同じ場所で作業する一人親方などの個人事業者が、仕事に起因するけがや病気で死亡または4日以上休業した場合、労働基準監督署への報告が必要になる。",
+      "whyItMatters": "雇用契約のある労働者以外の災害も、一定の条件で行政が把握できるようになる。",
+      "impact": "仕事を発注する事業者や作業場所の管理者は、事故時に誰が電子申請で報告するかを確認する必要がある。",
+      "caution": "対象と報告者は現場や契約の関係により異なる。",
+      "references": [
+        {
+          "name": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/anzen/anzeneisei03_00004.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:13.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "鳥取労働局",
+          "url": "https://jsite.mhlw.go.jp/tottori-roudoukyoku/newpage_02937.html",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:13.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "defense-special-income-tax-jan01",
+      "theme": "日本政治",
+      "title": "防衛特別所得税が元日から適用、復興分は1.1％に",
+      "summary": "1月1日以後に生じる所得には、防衛特別所得税が適用される。国税庁によると、源泉徴収する際に所得税額の1％を防衛分として加え、復興特別所得税の税率は2.1％から1.1％に下げる。",
+      "whyItMatters": "2026年度税制改正で決まった措置が適用段階に入り、所得税に上乗せされる税の内訳が変わる。",
+      "impact": "給与などの源泉徴収では、所得税に上乗せする両税の税率の合計は引き続き2.1％となる。",
+      "caution": "1％は給与額そのものにかかる税率ではなく、源泉徴収すべき所得税額に対する割合。",
+      "references": [
+        {
+          "name": "国税庁",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1000.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:38.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "国税庁 源泉徴収の案内",
+          "url": "https://www.nta.go.jp/publication/pamph/gensen/2026kaisei.pdf#page=8",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:38.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "jr-hokkaido-blizzard-service-plan-dec31",
+      "theme": "日本経済",
+      "title": "北海道の暴風雪に備え、快速エアポート減便や特急運休を計画",
+      "summary": "JR北海道は12月31日、暴風雪が見込まれる年始の運転計画を案内した。快速エアポートの間引き運転や一部特急の運休を盛り込んだ。札幌管区気象台は、元日から2日にかけて宗谷を中心に猛吹雪に厳重な警戒を呼びかけている。",
+      "whyItMatters": "前便の広域の大雪見通しに加え、空港アクセスを含む具体的な列車への影響が示された。",
+      "impact": "帰省先からの移動や航空便への乗り継ぎを予定する人は、列車ごとの運行情報を確認したい。",
+      "caution": "計画は気象状況に応じて変更される。",
+      "references": [
+        {
+          "name": "JR北海道",
+          "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261230_KO_snow.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:00.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "北海道放送／TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3191212?display=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:00.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "mynaportal-eapplications-maintenance-dec28",
+      "theme": "日本経済",
+      "title": "マイナポータルの一部電子申請、年末年始明けも停止へ",
+      "summary": "デジタル庁は12月28日、マイナポータル経由の電子申請と法人設立等ワンストップサービスについて、1月4日までの計画停止後もメンテナンスを続けると発表した。25日の不正アクセス公表を受けた予防措置を含む。",
+      "whyItMatters": "通常の年末年始の停止期間を過ぎても、手続きによってオンライン申請を利用できない状態が続く。",
+      "impact": "申請期限が近い人や事業者は、担当機関の案内で郵送や窓口などの代替手段を確認できる。",
+      "caution": "再開は1月の早い時期を目指すとしており、具体日は公表されていない。",
+      "references": [
+        {
+          "name": "デジタル庁",
+          "url": "https://www.digital.go.jp/press/20261228_01",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:00.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-new-adults-population-jan01",
+      "theme": "日本経済",
+      "title": "元日の18歳人口は110万人、総務省が推計",
+      "summary": "総務省統計局は12月31日、2027年1月1日現在の18歳人口を110万人と推計した。2008年生まれが対象で、前年の推計から1万人増えた。",
+      "whyItMatters": "新たに成人となる年代の規模を、前年と同じ基準で比較できる。",
+      "impact": "進学や就職を控える年代の規模として、教育や若年雇用の動きを読む際の参考になる。",
+      "caution": "元日を基準とする人口推計。自治体の成人式参加者数とは異なる。",
+      "references": [
+        {
+          "name": "総務省統計局",
+          "url": "https://www.stat.go.jp/data/jinsui/topics/pdf/topics150.pdf#page=1",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:13.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://kumanichi.com/articles/2074577",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:13.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-year-end-dec31",
+      "theme": "株式投資",
+      "title": "S&P500は2026年に約6.1％上昇、最終日は下落",
+      "summary": "米株式市場は現地12月31日に2026年の取引を終えた。S&P500は最終日に下落し、年間では約6.1％上昇した。AP通信とロイターの年末集計はおおむね一致する。",
+      "whyItMatters": "年末の1日の値動きと、年間を通じた上昇率の両方が確定した。",
+      "impact": "米国株の指数に連動する商品では、円換算すると為替の動きによって成績が異なる。",
+      "caution": "指数の値動き。個別銘柄や投資信託の実績とは異なる。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+          "publishedAt": "2026-12-31T22:06:24Z",
+          "accessedAt": "2026-12-31T23:04:00.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:00.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "fed-december-minutes-dec30",
+      "theme": "株式投資",
+      "title": "米FRBの12月議事要旨、追加利上げを見込む参加者が多数",
+      "summary": "米連邦準備制度理事会は12月30日、8〜9日の金融政策会合の議事要旨を公表した。ロイターによると、多くの参加者はインフレへの警戒から、2027年にも追加の利上げが必要とみていた。",
+      "whyItMatters": "米国株や債券の評価に影響する金利について、前回会合時点の当局者の見方が分かる。",
+      "impact": "市場で政策金利の見通しが変わると、債券利回りや為替、株式の評価にも波及し得る。",
+      "caution": "議事要旨は過去の会合の記録。今後の政策金利を決定したものではない。",
+      "references": [
+        {
+          "name": "FRB",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:39.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:39.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "sk-hynix-asml-equipment-dec30",
+      "theme": "株式投資",
+      "title": "SKハイニックス、ASMLの製造装置を65億3000万ユーロで取得へ",
+      "summary": "韓国のSKハイニックスは12月30日、オランダのASMLからメモリー半導体の生産に用いる露光装置を取得すると開示した。契約額は65億3000万ユーロで、装置は2028年までに順次導入する計画。",
+      "whyItMatters": "製造ラインに必要な装置を先に確保する大規模な設備投資となる。",
+      "impact": "今後の確認点は装置の納入と新工場への導入が計画どおり進むかどうか。",
+      "caution": "契約額や支払いは納入条件や日程により変わり得る。",
+      "references": [
+        {
+          "name": "SK hynixのSEC提出資料",
+          "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:52.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "ロイター",
+          "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:52.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-new-year-truce-and-second-swap-dec31",
+      "theme": "国際情勢",
+      "title": "ウクライナとロシア、年末の一時停戦に入り捕虜交換を継続",
+      "summary": "AP通信によると、ウクライナとロシアは12月31日、年末年始の48時間の一時停戦に入った。前日に続き、捕虜を双方350人ずつ引き渡したと当局が説明した。",
+      "whyItMatters": "前便で伝えた初日分に続き、追加の帰還が実施され、停戦も開始段階に進んだ。",
+      "impact": "住民の安全には、停戦の合意が現地で守られるかが重要となる。",
+      "caution": "散発的な違反の報告があり、一時停戦は恒久的な和平合意ではない。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a",
+          "publishedAt": "2026-12-31T07:45:02Z",
+          "accessedAt": "2026-12-31T23:03:49.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "un-secretary-general-caretaker-transition-jan01",
+      "theme": "国際情勢",
+      "title": "グテレス氏が退任、国連は暫定トップに引き継ぎ",
+      "summary": "グテレス国連事務総長は12月31日に任期を終えた。安保理が後任で合意できず、国連総会が承認したキャサリン・ポラード氏が暫定で2カ月間の指揮を執る。",
+      "whyItMatters": "主要国間の対立で通常の選出が進まず、期限付きの体制で国連の運営を続けることになった。",
+      "impact": "紛争や人道問題への対応を続けながら、安保理が後任の推薦に合意できるかが焦点となる。",
+      "caution": "暫定の承認であり、通常任期の後任選出とは別。",
+      "references": [
+        {
+          "name": "AP通信",
+          "url": "https://apnews.com/article/0f15911af66bf8e17f5c923582916725",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:39.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "AP通信 年末報道",
+          "url": "https://apnews.com/article/beb1a6df4eab2ab4e82f7cd784f725e7",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:39.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "east-china-sea-drilling-satellite-report-dec31",
+      "theme": "国際情勢",
+      "title": "東シナ海の共同開発区域近く、試掘の可能性を衛星データで報道",
+      "summary": "共同通信は12月31日、日中の東シナ海共同開発区域から約2キロの地点で、中国が2026年2月にガス田を試掘したとみられると報じた。米国の気象衛星が検知した熱源などを研究機関と分析したという。",
+      "whyItMatters": "境界が画定していない海域での資源開発は、日中間の協議と海洋権益に関わる。",
+      "impact": "日本政府の追加説明や、中国側の反応、共同開発を巡る協議の進展が確認点になる。",
+      "caution": "12月31日は報道日。試掘とみられる動きは2月。",
+      "references": [
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://www.kumanichi.com/articles/2074618",
+          "publishedAt": "2026-12-31T12:00:00Z",
+          "accessedAt": "2026-12-31T23:04:14.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "qwen-audio-four-streaming-dec30",
+      "theme": "AI",
+      "title": "Qwen-Audio-4、文字起こし中に話者を区別する機能",
+      "summary": "Alibaba Cloudは12月30日、Qwen-Audio-4のストリーミング音声認識モデルを案内した。音声を受け取りながら文字へ変換し、必要に応じて誰が話したかを区別した出力もできる。",
+      "whyItMatters": "会議や問い合わせ対応で、文字起こしを後から話者ごとに整理する手間を減らせる可能性がある。",
+      "impact": "開発者はModel Studioの案内で対応言語、利用条件や機能の設定を確認できる。",
+      "caution": "別途発表された画像モデルとは異なる音声機能。実運用での精度は利用環境による。",
+      "references": [
+        {
+          "name": "Alibaba Cloud Model Studio",
+          "url": "https://docs.bailian.console.aliyun.com/en/model-studio/newly-released-models",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:00.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "minicpm-o-55-open-weights-dec29",
+      "theme": "AI",
+      "title": "OpenBMB、音声と映像を扱うMiniCPM-o 5.5の重みを公開",
+      "summary": "OpenBMBは12月29日、MiniCPM-o 5.5のモデル重みと導入資料を公開したと発表した。先行提供したAPIに加え、音声と映像を受け取りながら応答するモデルを自分の環境で動かす選択肢を案内した。",
+      "whyItMatters": "クラウドAPIと自前環境のどちらで音声・映像処理を試すかを選べる。",
+      "impact": "開発者は配布形式や必要なメモリーを確認し、会話と映像入力を組み合わせた試作を検討できる。",
+      "caution": "APIは12月23日発表。公開資料の性能評価は開発元による。",
+      "references": [
+        {
+          "name": "OpenBMB公式リポジトリ",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:48.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "OpenBMB導入資料",
+          "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5/deploy",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:48.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "kohaku-white-team-wins-dec31",
+      "theme": "芸能ニュース",
+      "title": "紅白歌合戦は白組が3年連続で勝利",
+      "summary": "12月31日放送の第77回NHK紅白歌合戦では白組が勝利した。複数の公開報道によると、白組の勝利は3年連続で、Mrs. GREEN APPLEが最後の歌唱を務めた。",
+      "whyItMatters": "前便では出演の発表を扱い、今回は番組が終わって勝敗が確定した。",
+      "impact": "見逃した視聴者は、放送局の配信案内で視聴期間を確認できる。",
+      "caution": "勝敗は番組内の審査結果。",
+      "references": [
+        {
+          "name": "スポーツ報知／ライブドアニュース",
+          "url": "https://news.livedoor.com/article/detail/33196618/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:03:49.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "オリコンニュース",
+          "url": "https://home.estart.jp/news/category/%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%A1/detail/474362?g=oriconnews",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:03:49.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "cdtv-new-year-75-acts-dec31",
+      "theme": "芸能ニュース",
+      "title": "CDTVの年越し特番、75組の出演順と歌唱曲を発表",
+      "summary": "TBSの年越し音楽特番『CDTVライブ！ライブ！』は12月31日、75組の出演順や歌唱曲を公表した。番組は31日23時45分から年をまたいで放送され、乃木坂46、HANA、M!LKなどが出演者に名を連ねた。",
+      "whyItMatters": "年越しの長時間番組で、出演者だけでなく時間帯ごとの構成が明らかになった。",
+      "impact": "放送後に見返す場合は、番組側の配信案内や対象区間を確認できる。",
+      "caution": "出演順は放送前に公表されたもの。",
+      "references": [
+        {
+          "name": "TBS",
+          "url": "https://www.tbs.co.jp/cdtv_livelive/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:00.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        },
+        {
+          "name": "オリコンニュース／BS11",
+          "url": "https://www.bs11.jp/oricon-news/music/2503519/",
+          "publishedAt": null,
+          "accessedAt": "2026-12-31T23:04:00.000Z",
+          "usage": "facts-only",
+          "reviewNote": "公開資料・報道の取得できた範囲で日付と事実関係を確認。事実を独自の表現で記述し、見出し・本文の表現や画像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
