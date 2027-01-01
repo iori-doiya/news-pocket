@@ -1,0 +1,473 @@
+{
+  "version": 1,
+  "id": "2027-01-02-morning",
+  "issueDate": "2027-01-02",
+  "cutoffAt": "2027-01-02T08:03:03+09:00",
+  "producer": "ChatGPT ニュースポケット毎日更新",
+  "review": {
+    "kind": "chatgpt-web",
+    "factsChecked": false,
+    "automatedEvidenceChecked": true,
+    "originalWriting": true,
+    "sourceTermsChecked": true,
+    "noRestrictedText": true
+  },
+  "items": [
+    {
+      "id": "noto-three-years-rebuilding",
+      "theme": "日本政治",
+      "title": "能登地震から3年、仮設暮らしはなお1万2千人余り",
+      "summary": "2024年元日の能登半島地震から3年となった1月1日、石川県は輪島市で地震と同年9月の奥能登豪雨の犠牲者を追悼した。FNNによると、仮設住宅での生活を続ける人はなお1万2千人余りに上る。",
+      "whyItMatters": "復旧の進み具合を考える際、道路や店舗の再開とともに、被災者が長く暮らせる住宅を得られたかが重要になる。災害公営住宅の供給や自宅再建の支援は、地域の人口流出や住民同士のつながりにも関わる。",
+      "impact": "住宅再建を進める世帯は、県が案内する修繕や建て替えの支援に加え、住む予定の市町の公営住宅の募集時期を確認できる。",
+      "caution": "仮設入居者数は集計時点や対象地域で変わる。",
+      "references": [
+        {
+          "name": "石川県",
+          "url": "https://www.pref.ishikawa.lg.jp/fukkyuufukkou/souzoutekifukkousuishin/r9-tuitoushikikaisai.html",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "追悼式の主催と対象となる二つの災害を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "FNN",
+          "url": "https://www.fnn.jp/articles/-/1181652",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "式の実施と仮設住宅で暮らす人数の報道を照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "石川県 住宅再建支援",
+          "url": "https://www.pref.ishikawa.lg.jp/fukkyuufukkou/seikatusaikensien/sumaisaiken.html",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "再建支援の窓口と制度を公開案内で確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "nexco-new-year-snow-restrictions",
+      "theme": "日本経済",
+      "title": "年始の大雪、高速道路各社が予防的な通行止め候補を案内",
+      "summary": "NEXCO西日本は1月2日午前0時時点の案内で、管内に予防的な通行止めの可能性がある区間を示した。中日本も2日以降の規制候補を案内している。帰省から戻る車や年始の物流への影響が懸念される。",
+      "whyItMatters": "予防的通行止めは、積雪で車が動けなくなる前に流入を止める措置。高速道路と並行する国道が同時に規制される場合は、すぐに使える迂回路が限られる。",
+      "impact": "車での移動や配送を予定している場合は、出発前に経路全体の道路情報を確認する。規制の見込みがある場合は、移動や納品の時刻を見直す余地がある。",
+      "caution": "候補区間と実際に規制中の区間は道路会社の最新情報で確認してほしい。",
+      "references": [
+        {
+          "name": "NEXCO西日本",
+          "url": "https://www.w-nexco.co.jp/important_notice/2027/01/111800.html",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "2日午前0時時点の規制見込みと運送事業者への案内を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "NEXCO中日本",
+          "url": "https://www.c-nexco.co.jp/topics/?id=1783&pageID=26",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "2日以降の予防措置と一般道への接続上の注意を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "気象庁",
+          "url": "https://www.jma.go.jp/jma/press/2612/31b/20261231.html",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "降雪による交通障害の見通しを一次資料で確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "japan-post-october-rate-plan",
+      "theme": "日本経済",
+      "title": "通常はがき120円、手紙140円へ値上げ方針と報道",
+      "summary": "共同通信と朝日新聞は1月1日、日本郵便が通常はがきを85円から120円に、50グラム以下の定形郵便を110円から140円に引き上げる方針だと報じた。共同通信によると、10月の実施を目指し、年賀はがきとレターパックは据え置く方針という。",
+      "whyItMatters": "事業者が全国で同じ郵便サービスを提供する費用には配達網の維持や人件費が含まれる。利用者側では、請求書や案内状など定期的な郵送が多いほど負担増が積み上がる。",
+      "impact": "小規模事業者や団体は、郵送件数をもとに下期の予算への影響を試算できる。手元の切手やはがきの扱いは、日本郵便の正式案内で確認したい。",
+      "caution": "報道段階の方針。実施日や手持ちの郵便用品の取扱いは正式発表を待つ。",
+      "references": [
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://www.kumanichi.com/articles/2074706",
+          "publishedAt": "2027-01-01T14:18:00+09:00",
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で現行額、見直し額、実施目標と据え置き対象を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://smart.asahi.com/v/article/ASW1131X9W11ULFA004M.php",
+          "publishedAt": "2027-01-01T18:36:00+09:00",
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公開範囲で値上げ額と時期の報道を照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "subaru-impreza-japan-production-end",
+      "theme": "日本経済",
+      "title": "スバル、国内向けインプレッサの生産を夏ごろ終了へ",
+      "summary": "スバルは1月1日、インプレッサの日本仕様車を2027年夏ごろに生産終了すると発表した。国内市場で長く販売されてきた車種で、生産終了時期と、販売店で個々の仕様を注文できる期限は別に確認が必要になる。",
+      "whyItMatters": "量販モデルの国内向け生産終了は、新車の選択肢や販売店の商品構成に関わる。終了の対象が日本仕様であることは、世界での車名や製品展開を判断するうえでも重要だ。",
+      "impact": "購入を検討している人は、希望する仕様の受注状況や在庫を販売店で確認できる。保有車の整備や部品手配は、個別にディーラーへ確認したい。",
+      "caution": "生産終了時期は夏ごろの見込み。販売店ごとの在庫や受注可否は変動する。",
+      "references": [
+        {
+          "name": "Car Watch",
+          "url": "https://car.watch.impress.co.jp/docs/news/2167800.html",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公開本文で発表主体、日本仕様の対象、終了時期を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "スバ学",
+          "url": "https://community.subaru.jp/announcements/ck98eodpnekwbv96",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公式コミュニティで国内向け生産終了の案内を照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "us-canada-auto-tariff-35",
+      "theme": "国際情勢",
+      "title": "米、カナダ製乗用車の追加関税を35％へ引き上げ",
+      "summary": "トランプ米大統領は米国時間12月31日、カナダ製乗用車にかかる関税を25％から35％に引き上げ、主要自動車部品にも35％を適用する布告に署名した。米国・メキシコ・カナダ協定の優遇要件を満たす車両や部品では、米国外で付加された価値に関税をかける。",
+      "whyItMatters": "大統領が通商拡大法232条の権限を使った措置で、北米に分散する組立・部品の供給網に波及する。協定の要件を満たすか、米国由来部分がどの程度あるかで負担が異なる。",
+      "impact": "カナダで生産して米国へ輸出する日本メーカーも対象になり得る。次は米商務省が発動日を示す官報の告示と、各社の価格・調達方針を確認したい。",
+      "caution": "署名は済んだ。ホワイトハウスは商務省告示の公表後1週間以内に発効すると説明している。",
+      "references": [
+        {
+          "name": "米ホワイトハウス",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "布告への署名、税率、協定の取扱いと発効手続きを確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://kumanichi.com/articles/2074671",
+          "publishedAt": "2027-01-01T08:44:00+09:00",
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "日本メーカーへの波及と発効日が未定との報道を照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "gaza-january-first-strikes",
+      "theme": "国際情勢",
+      "title": "元日のガザで攻撃、パレスチナ側が20人以上死亡と発表",
+      "summary": "1月1日、イスラエル軍がガザ地区の複数地点を攻撃した。ロイターはパレスチナ側当局者の情報として、少なくとも20人が死亡したと伝えた。イスラエル軍は攻撃でハマスなどの戦闘員を殺害したと説明している。",
+      "whyItMatters": "アイゼンコット首相の就任後で最も多い1日の死者数と報じられた。軍が説明する作戦の対象と、医療当局が集計する住民を含む人的被害の両方を確認する必要がある。",
+      "impact": "現地住民にとっては住まいや医療へのアクセスに直結する。今後は被害集計の更新と、国際機関の人道支援の活動状況が焦点になる。",
+      "caution": "死者数は当局や報道の集計時点で異なる。軍の説明は当事者の発表。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公開本文でパレスチナ側の死者集計とイスラエル軍の説明を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/3146a7e926615db6aff7d5af380fd843",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公開見出しと冒頭で同日の攻撃を照合。死者数は集計時点で異なる。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "uk-generational-tobacco-sales-ban",
+      "theme": "国際情勢",
+      "title": "英国、2009年以降に生まれた人へのたばこ販売を禁止",
+      "summary": "英国では1月1日、2009年1月1日以降生まれの人にたばこ製品などを販売することを禁じる法律が施行された。対象世代は成人後も購入可能な年齢層に入らず、販売できる世代が年々限られる仕組みだ。",
+      "whyItMatters": "一定年齢に達すれば購入できる従来の制度を世代で区切り、若い世代の喫煙開始を減らそうとする公衆衛生策。英国政府はすでに喫煙している成人への禁煙支援も続ける。",
+      "impact": "英国で対象商品の販売に関わる店は、購入者の年齢だけでなく生年月日を確かめる必要がある。今後は年齢確認の運用と若年喫煙率への効果が注目される。",
+      "caution": "この措置の中心は対象者への販売規制。電子たばこの個別規制とは区別する。",
+      "references": [
+        {
+          "name": "英国政府",
+          "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "施行日、対象の生年月日、販売が制限される品目を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "同日の施行と対象世代を公開報道で照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "digital-workforce-benefit-account-2027",
+      "theme": "日本政治",
+      "title": "就業者向け支援金の先行導入へ、口座登録で申請を省く方針",
+      "summary": "古川デジタル相は1月1日の年頭所感で、就業者負担軽減支援金の給付に公金受取口座を原則使い、口座登録済みの対象者は申請を省けると説明した。デジタル庁の予算資料では、2027年度に先行導入し、2029年度に本格導入する目標を示している。",
+      "whyItMatters": "公金受取口座は、行政からの給付を受け取るためにあらかじめ登録する口座。国が自治体へ給付システムと算定ツールを提供することで、住民側の申請と自治体側の確認作業を減らす考えだ。",
+      "impact": "対象になり得る人は、給付要件や時期が公表されたら自分が該当するかを先に確認したい。口座の登録だけで受給資格が決まるわけではない。",
+      "caution": "年頭所感と予算資料が示す実施方針。個別の支給日や対象要件は今後の正式案内を確認。",
+      "references": [
+        {
+          "name": "デジタル庁",
+          "url": "https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "大臣所感で公金受取口座の利用と申請省略の方針を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "デジタル庁 予算資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f4f6b57f-7779-4950-bbb5-07a265cb1d8f/b087c9c1/20261225_policies_budget_outline_02.pdf#page=5",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "先行導入と本格導入を分けたシステム整備計画を照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "grok-5-limited-beta",
+      "theme": "AI",
+      "title": "Grok 5、開発や長い作業向けに限定ベータ",
+      "summary": "SpaceX Super Intelligenceは米国時間12月31日、文章と画像を入力できる新モデルGrok 5をベータ公開した。APIは一部の法人チームが対象で、テキストを出力する。通常料金の半額となるベータ料金も公表した。",
+      "whyItMatters": "プログラムの作成や外部ツールを伴う長い作業を想定したモデルで、入力と出力を合わせて57万6000トークンを扱えるとする。モデルが一度に参照しやすい資料の量が増える一方、長い入力には別の料金帯がある。",
+      "impact": "開発チームは、自社のアカウントが対象か、普段の入力長でいくらかかるかを別々に確認できる。比較する場合は、自社のコードや業務文書での結果も判断材料になる。",
+      "caution": "ベータ段階。APIの利用対象とGrok画面での利用条件は別に確認する。性能評価は発表資料による。",
+      "references": [
+        {
+          "name": "SpaceX Super Intelligence",
+          "url": "https://spacexsi.com/news",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:43+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公式ニュース一覧でモデル名と発表日を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "Grok API公式ドキュメント",
+          "url": "https://docs.grok.com/developers/models/grok-5-beta",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:43+09:00",
+          "usage": "facts-only",
+          "reviewNote": "対象、入出力、長さ制限、ベータ料金を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "Impress Watch",
+          "url": "https://www.watch.impress.co.jp/docs/news/2168844.html",
+          "publishedAt": "2027-01-01T18:59:00+09:00",
+          "accessedAt": "2027-01-02T08:00:43+09:00",
+          "usage": "facts-only",
+          "reviewNote": "国内報道で限定公開と価格の扱いを照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "river-1-base-open-weights",
+      "theme": "AI",
+      "title": "River AI、大規模な基盤モデルの重みを公開",
+      "summary": "River AIは12月31日、言語モデルRiver-1-Baseの学習済みの重みをHugging Faceで公開した。開発元によると、約2.66兆のパラメータのうち、処理するトークンごとに使うのは約528億。公開されたのは追加学習の土台になる基盤版だ。",
+      "whyItMatters": "入力に応じてモデルの一部を動かす設計では、モデル全体の規模と各入力に使う計算量に差がある。重みの公開により、研究者や事業者は独自のデータを使った追加学習を検討できる。",
+      "impact": "組織内で試す際は、用途に合った追加学習の費用に加えて、重みを置くメモリーや計算機の規模を見積もる必要がある。配布を伴う場合は派生モデルの命名条件も確認したい。",
+      "caution": "性能や学習コストは開発元の報告。商用利用や派生モデルの配布には公開ライセンスの条件がある。",
+      "references": [
+        {
+          "name": "River AI",
+          "url": "https://river.ai/river-1-base",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公式発表でモデル規模と重み公開、派生配布条件を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "Hugging Face／River AI",
+          "url": "https://huggingface.co/riverai-org/River-1-Base",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公開モデルカードで基盤版の仕様と配布を照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-mai-cyber-2-flash-preview",
+      "theme": "AI",
+      "title": "Microsoftのセキュリティ点検用AI、東日本でもプレビュー",
+      "summary": "Microsoftは12月31日、セキュリティ担当者向けのAIモデルMAI Cyber 2 Flashを案内した。既存のMDASHプレビューで対象の設定を使う利用者には、東日本、フランス中部、米国西部の3リージョンで順次切り替えが適用される。",
+      "whyItMatters": "セキュリティ点検向けのAIでは精度に加え、複数のシステムを継続的に調べるための費用も重要になる。同社は社内の試験で処理費用を抑えられたとしている。",
+      "impact": "企業のセキュリティ担当者は、利用中のリージョンとプレビューの対象条件を確認できる。結果を運用に組み込む場合は、人が指摘内容を確認する工程と合わせて評価したい。",
+      "caution": "社内評価の結果は利用環境によって変わる。今後の提供地域の拡大は予定。",
+      "references": [
+        {
+          "name": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "発表日、プレビューの条件、提供地域と社内測定の位置づけを確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "Microsoft AI",
+          "url": "https://microsoft.ai/models/mai-cyber-2-flash/",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "製品ページでモデル名とセキュリティ用途を照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "byd-geely-2026-sales",
+      "theme": "株式投資",
+      "title": "BYDの2026年販売は約460万台、吉利は約312万台",
+      "summary": "中国の自動車メーカー2社の2026年販売実績が1月1日に明らかになった。ロイターによると、BYDは世界で約460万台を販売し、前年とほぼ同水準だった。吉利汽車は約312万台で、前年比約3％増となった。",
+      "whyItMatters": "BYDの12月単月は前年同月より約15％増えたが、通年で見ると伸びは小さい。月次の増減と年間の競争環境を分けて見ると、海外販売や価格競争が業績にどう響くかを追いやすい。",
+      "impact": "自動車セクターを見る際は、台数に加え、国内外の構成や1台当たりの収益性が決算でどう動くかを確認したい。日本メーカーと競合する市場でも販売構成の違いが参考になる。",
+      "caution": "販売台数は利益を示さない。吉利の今年の目標は実績と区別する。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01/",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公開本文でBYDの開示に基づく月次・通年販売と吉利の通年販売を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "CnEVPost",
+          "url": "https://cnevpost.com/2027/01/01/geely-sales-dec-2026-sets-2027-sales-target/",
+          "publishedAt": "2027-01-01T10:25:00Z",
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "吉利の通年販売台数と前年比、目標との違いを照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "korea-exports-2026-chip-demand",
+      "theme": "株式投資",
+      "title": "韓国の2026年輸出は約1.19兆ドル、半導体が押し上げ",
+      "summary": "韓国が1月1日に発表した貿易統計によると、2026年の輸出額は約1兆1900億ドルに達した。12月の輸出は1413億ドルで、前年同月の2倍を超えた。韓国メディアやロイターは、半導体の輸出増を主な要因としている。",
+      "whyItMatters": "半導体輸出の伸びは、データセンターなどが使う部品の需要を見る材料になる。輸出額は数量に加えて、半導体の価格や製品構成にも左右される。",
+      "impact": "半導体関連企業を見る際は、輸出全体の伸びを出発点に、各社決算で価格と出荷数量がどう動いたかを照合できる。日本の製造装置・素材企業への波及は個別の受注で確認したい。",
+      "caution": "金額は米ドル建て。国全体の輸出実績から個別企業の利益や株価は確定しない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+          "publishedAt": "2027-01-01T01:05:45Z",
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "韓国政府の貿易統計に基づく12月の輸出額と半導体の寄与を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "Aju Press",
+          "url": "https://m.ajupress.com/view/20270101094709051",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "政府発表に基づく通年額と伸びを韓国報道で照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "hengda-property-unit-bankruptcy",
+      "theme": "株式投資",
+      "title": "中国恒大の本土不動産子会社に破産宣告",
+      "summary": "広州の裁判所は12月31日、中国恒大集団の中核事業会社、恒大地産集団に破産を宣告した。1月1日にロイターなどが裁判所の公告を伝えた。子会社は中国本土で住宅開発や不動産販売を担っていた。",
+      "whyItMatters": "親会社には香港の裁判所が2024年に清算を命じており、今回は本土で住宅開発を担った子会社の手続きが進んだ。債権回収や個別の住宅事業を把握するうえで、どの法人についての判断かが重要になる。",
+      "impact": "中国の不動産に関わる企業を確認する際は、どの事業や債権に関わるかを開示で追いたい。今後の債権者への配分や住宅引き渡しは、それぞれの手続きに左右される。",
+      "caution": "今回の宣告だけで個別案件の引き渡しや債権の回収額は決まらない。",
+      "references": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/china-court-declares-evergrandes-main-property-unit-bankrupt-2027-01-01/",
+          "publishedAt": "2027-01-01T02:16:15Z",
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "裁判所公告に基づく宣告日、対象法人、香港の清算との違いを確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "共同通信／熊本日日新聞",
+          "url": "https://kumanichi.com/articles/2074719",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "裁判所と本土の事業会社が対象であることを照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "asuka-saito-new-year-announcement",
+      "theme": "芸能ニュース",
+      "title": "齋藤飛鳥が元日に結婚を公表",
+      "summary": "元乃木坂46で俳優の齋藤飛鳥が1月1日、自身の公式サイトなどで結婚を公表した。本人は活動を続けていく意向も伝えた。",
+      "whyItMatters": "グループ卒業後も俳優として活動する中で、本人が公表した節目の知らせ。出演予定については、番組や作品側からの発表を確認できる。",
+      "impact": "これからの出演作やイベントは、本人の公式サイトや各作品の告知で確認できる。",
+      "caution": "本人が公開した範囲の情報に限る。",
+      "references": [
+        {
+          "name": "ORICON NEWS",
+          "url": "https://www.oricon.co.jp/news/2503690/full/?anc=304",
+          "publishedAt": "2027-01-01T06:03:00+09:00",
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "記事の公開範囲で本人発表の日時と活動継続の意向を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "THE FIRST TIMES",
+          "url": "https://www.thefirsttimes.jp/news/0000950130/",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公式サイトで公表したという事実を別媒体で照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    },
+    {
+      "id": "john-yoko-one-to-one-imax-opening",
+      "theme": "芸能ニュース",
+      "title": "ジョン・レノンとオノ・ヨーコの映画、IMAXで先行公開",
+      "summary": "ドキュメンタリー映画『ジョン・レノン＆オノ・ヨーコ：One to One』は1月1日、日本でIMAX版の先行上映が始まった。通常版は1月29日から順次公開される予定だ。",
+      "whyItMatters": "二人の活動を当時の映像でたどる作品で、コンサート映像が構成の軸になっている。先行版と通常版は公開時期が異なるため、鑑賞できる劇場や日程も変わる。",
+      "impact": "元日の公開はIMAX上映館が対象。近くに対象館がない場合は、1月29日以降の通常版の公開館を確認できる。",
+      "caution": "劇場や上映回ごとのスケジュールは各劇場の案内を確認。",
+      "references": [
+        {
+          "name": "ユニバーサル ミュージック",
+          "url": "https://www.universal-music.co.jp/john-lennon/news/2026-09-01/",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公式案内で先行上映と通常版の日程、作品の概要を確認。事実とリンクのみを使用し、本文・画像は転載していない。"
+        },
+        {
+          "name": "ソニーミュージック",
+          "url": "https://www.sonymusic.co.jp/artist/yokoono/info/589705",
+          "publishedAt": null,
+          "accessedAt": "2027-01-02T08:00:38+09:00",
+          "usage": "facts-only",
+          "reviewNote": "公式の直近案内で公開日程を照合。事実とリンクのみを使用し、本文・画像は転載していない。"
+        }
+      ]
+    }
+  ]
+}
